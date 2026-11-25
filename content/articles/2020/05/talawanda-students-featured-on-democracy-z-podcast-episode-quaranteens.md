@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["Local", "News", "School"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/talawanda-students-featured-on-democracy-z-podcast-episode-quaranteens.jpg"
 draft: false
 review_required: false
 date: 2020-05-08

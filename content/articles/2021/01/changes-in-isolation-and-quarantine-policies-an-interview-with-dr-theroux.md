@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["Covid"]
-cover: "/media/noImage.png"
+cover: "/media/changes-in-isolation-and-quarantine-policies-an-interview-with-dr-theroux.jpg"
 draft: false
 review_required: false
 date: 2021-01-12

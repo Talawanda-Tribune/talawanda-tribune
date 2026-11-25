@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/talawanda-considers-later-start-time.jpg"
 draft: false
 review_required: false
 date: 2016-02-16

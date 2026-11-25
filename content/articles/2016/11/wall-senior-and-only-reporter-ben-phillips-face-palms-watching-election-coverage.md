@@ -4,7 +4,7 @@ authors: ["Ben Phillips"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/wall-senior-and-only-reporter-ben-phillips-face-palms-watching-election-coverage.png"
 draft: false
 review_required: false
 date: 2016-11-09

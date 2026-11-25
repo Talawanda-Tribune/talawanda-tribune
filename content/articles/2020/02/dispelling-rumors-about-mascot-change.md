@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["mascot"]
-cover: "/media/noImage.png"
+cover: "/media/dispelling-rumors-about-mascot-change.jpg"
 draft: false
 review_required: false
 date: 2020-02-06

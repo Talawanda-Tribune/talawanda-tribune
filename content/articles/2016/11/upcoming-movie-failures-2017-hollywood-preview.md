@@ -4,7 +4,7 @@ authors: ["Nik Craig"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/upcoming-movie-failures-2017-hollywood-preview.jpg"
 draft: false
 review_required: false
 date: 2016-11-30

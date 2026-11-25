@@ -4,7 +4,7 @@ authors: ["Ella Cope"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/talawanda-drama-presents-brothers-grimm-spectaculathon.jpg"
 draft: false
 review_required: false
 date: 2016-10-28

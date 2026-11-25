@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/the-daca-program-and-its-effect-on-talawanda.jpg"
 draft: false
 review_required: false
 date: 2017-09-13

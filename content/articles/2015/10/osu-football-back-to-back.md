@@ -4,7 +4,7 @@ authors: ["Tyler Rothert"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/osu-football-back-to-back.jpg"
 draft: false
 review_required: false
 date: 2015-10-20

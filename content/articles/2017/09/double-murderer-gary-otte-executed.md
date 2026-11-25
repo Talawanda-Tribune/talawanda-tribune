@@ -4,7 +4,7 @@ authors: ["Joseph Adkins"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/double-murderer-gary-otte-executed.jpg"
 draft: false
 review_required: false
 date: 2017-09-15

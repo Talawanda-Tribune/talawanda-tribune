@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/talawanda-teacher-confessions.jpg"
 draft: false
 review_required: false
 date: 2017-05-18

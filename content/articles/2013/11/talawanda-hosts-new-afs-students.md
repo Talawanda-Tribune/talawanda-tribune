@@ -4,7 +4,7 @@ authors: ["Lauren Flum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/talawanda-hosts-new-afs-students.jpg"
 draft: false
 review_required: false
 date: 2013-11-22

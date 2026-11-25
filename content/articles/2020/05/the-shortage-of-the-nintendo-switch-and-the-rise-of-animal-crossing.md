@@ -4,7 +4,7 @@ authors: ["Rita Zhou-Wang"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/the-shortage-of-the-nintendo-switch-and-the-rise-of-animal-crossing.png"
 draft: false
 review_required: false
 date: 2020-05-24

@@ -4,7 +4,7 @@ authors: ["Piper Muhlhauser"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/2016-2017-course-electives-options.jpg"
 draft: false
 review_required: false
 date: 2016-11-03

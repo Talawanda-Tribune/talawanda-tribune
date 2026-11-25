@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["2021-2022 Course Offerings", "classes", "Scheduling"]
-cover: "/media/noImage.png"
+cover: "/media/information-about-course-scheduling-for-the-2021-2022-school-year.png"
 draft: false
 review_required: false
 date: 2021-02-03

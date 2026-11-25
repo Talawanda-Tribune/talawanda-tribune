@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/dear-editors-school-start-time.jpg"
 draft: false
 review_required: false
 date: 2018-12-26

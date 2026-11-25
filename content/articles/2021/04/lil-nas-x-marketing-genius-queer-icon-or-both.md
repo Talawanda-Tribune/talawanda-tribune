@@ -4,7 +4,7 @@ authors: ["Jean R Pateman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/lil-nas-x-marketing-genius-queer-icon-or-both.png"
 draft: false
 review_required: false
 date: 2021-04-06

@@ -4,7 +4,7 @@ authors: ["ALYSSA SMITH"]
 nickname: ""
 categories: ["Arts and Entertainment", "Film & Television"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/review-netflixs-the-umbrella-academy.png"
 draft: false
 review_required: false
 date: 2019-03-01

@@ -4,7 +4,7 @@ authors: ["Luke West Poley"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/as-sports-move-back-outdoors-talawanda-s-success-continues.jpg"
 draft: false
 review_required: false
 date: 2021-04-20

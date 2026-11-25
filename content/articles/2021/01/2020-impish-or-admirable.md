@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/2020-impish-or-admirable.jpg"
 draft: false
 review_required: false
 date: 2021-01-02

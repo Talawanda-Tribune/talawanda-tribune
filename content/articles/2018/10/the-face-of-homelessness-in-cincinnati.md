@@ -4,7 +4,7 @@ authors: ["KIERAN DEL VECCHIO"]
 nickname: ""
 categories: ["National & Global", "News"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/the-face-of-homelessness-in-cincinnati.jpg"
 draft: false
 review_required: false
 date: 2018-10-07

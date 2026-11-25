@@ -4,7 +4,7 @@ authors: ["JEAN R. PATEMAN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/op-ed-on-the-democratic-national-convention.png"
 draft: false
 review_required: false
 date: 2020-08-21

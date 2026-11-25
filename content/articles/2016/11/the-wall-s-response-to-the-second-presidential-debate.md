@@ -4,7 +4,7 @@ authors: ["Ben Phillips"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/the-walls-response-to-the-second-presidential-debate.jpg"
 draft: false
 review_required: false
 date: 2016-11-01

@@ -4,7 +4,7 @@ authors: ["CASSADY EDWARDS"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/major-accomplishments.jpg"
 draft: false
 review_required: false
 date: 2017-10-19

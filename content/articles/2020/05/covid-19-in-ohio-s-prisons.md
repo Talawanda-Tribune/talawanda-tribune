@@ -4,7 +4,7 @@ authors: ["JEAN R. PATEMAN"]
 nickname: ""
 categories: ["Local", "National & Global", "News"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/covid-19-in-ohios-prisons.png"
 draft: false
 review_required: false
 date: 2020-05-01

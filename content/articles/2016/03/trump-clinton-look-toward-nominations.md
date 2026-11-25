@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/trump-clinton-look-toward-nominations.jpg"
 draft: false
 review_required: false
 date: 2016-03-02

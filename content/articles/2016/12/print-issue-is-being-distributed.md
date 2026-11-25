@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/print-issue-is-being-distributed.jpg"
 draft: false
 review_required: false
 date: 2016-12-12

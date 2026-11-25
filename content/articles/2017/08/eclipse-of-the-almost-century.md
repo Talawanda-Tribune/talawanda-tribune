@@ -4,7 +4,7 @@ authors: ["Austin Howard", "Charis Whalen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/eclipse-of-the-almost-century.jpg"
 draft: false
 review_required: false
 date: 2017-08-25

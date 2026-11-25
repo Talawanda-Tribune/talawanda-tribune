@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/buddy-dance-aims-to-bring-community-together.jpg"
 draft: false
 review_required: false
 date: 2017-02-27

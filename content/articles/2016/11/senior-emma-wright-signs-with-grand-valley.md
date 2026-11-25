@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/senior-emma-wright-signs-with-grand-valley.jpg"
 draft: false
 review_required: false
 date: 2016-11-09

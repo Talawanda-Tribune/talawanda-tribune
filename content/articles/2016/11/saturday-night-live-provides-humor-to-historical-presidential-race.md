@@ -4,7 +4,7 @@ authors: ["Dylan Hacker"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/saturday-night-live-provides-humor-to-historical-presidential-race.jpg"
 draft: false
 review_required: false
 date: 2016-11-07

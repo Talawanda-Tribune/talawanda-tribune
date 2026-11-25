@@ -4,7 +4,7 @@ authors: ["Nik Craig"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/fall-honor-roll-breakfast-has-big-turnout.jpg"
 draft: false
 review_required: false
 date: 2016-11-02

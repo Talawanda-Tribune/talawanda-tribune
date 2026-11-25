@@ -4,7 +4,7 @@ authors: ["AUSTIN HOWARD"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/early-season-struggles-plus-solutions-predictions.jpg"
 draft: false
 review_required: false
 date: 2017-09-08

@@ -4,7 +4,7 @@ authors: ["Dylan Hacker"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/curve-fever-2-annoying-ths-teachers.jpg"
 draft: false
 review_required: false
 date: 2016-10-26

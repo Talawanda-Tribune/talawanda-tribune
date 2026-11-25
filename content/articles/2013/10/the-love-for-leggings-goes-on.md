@@ -4,7 +4,7 @@ authors: ["Olivia Fitzgerald"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/the-love-for-leggings-goes-on.jpg"
 draft: false
 review_required: false
 date: 2013-10-09

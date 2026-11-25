@@ -4,7 +4,7 @@ authors: ["Piper Muhlhauser"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/fccla-is-mountain-strong.jpg"
 draft: false
 review_required: false
 date: 2016-12-17

@@ -4,7 +4,7 @@ authors: ["AUSTIN HOWARD"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/all-amazing-things-must-come-to-an-end.jpg"
 draft: false
 review_required: false
 date: 2017-09-19

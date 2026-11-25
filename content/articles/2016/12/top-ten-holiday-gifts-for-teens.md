@@ -4,7 +4,7 @@ authors: ["MK Huddleston"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/top-ten-holiday-gifts-for-teens.jpg"
 draft: false
 review_required: false
 date: 2016-12-21

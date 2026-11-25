@@ -4,7 +4,7 @@ authors: ["Luke West Poley"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["Hockey"]
-cover: "/media/noImage.png"
+cover: "/media/more-work-to-do-for-brave-hockey-after-strong-start.png"
 draft: false
 review_required: false
 date: 2021-01-05

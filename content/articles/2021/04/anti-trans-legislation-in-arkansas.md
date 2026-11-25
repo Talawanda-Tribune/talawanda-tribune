@@ -4,7 +4,7 @@ authors: ["Eliza Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/anti-trans-legislation-in-arkansas.jpg"
 draft: false
 review_required: false
 date: 2021-04-28

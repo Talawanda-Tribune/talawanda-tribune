@@ -4,7 +4,7 @@ authors: ["P. Geshan, Contributor"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/biology-students-get-studying-experience-in-the-field.jpg"
 draft: false
 review_required: false
 date: 2016-09-14

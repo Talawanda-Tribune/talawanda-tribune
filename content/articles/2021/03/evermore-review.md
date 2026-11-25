@@ -4,7 +4,7 @@ authors: ["Morgan Sly"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/evermore-review.jpg"
 draft: false
 review_required: false
 date: 2021-03-31

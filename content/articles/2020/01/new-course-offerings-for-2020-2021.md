@@ -4,7 +4,7 @@ authors: ["Logan Murray"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/new-course-offerings-for-2020-2021.jpg"
 draft: false
 review_required: false
 date: 2020-01-28

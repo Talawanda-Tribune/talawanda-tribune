@@ -4,7 +4,7 @@ authors: ["Luke West Poley"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["swim and dive"]
-cover: "/media/noImage.png"
+cover: "/media/a-new-season-for-talawanda-swim-dive.jpg"
 draft: false
 review_required: false
 date: 2020-12-01

@@ -4,7 +4,7 @@ authors: ["Bradyn Spurlock"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/setting-stone-winter-coffee-house.jpg"
 draft: false
 review_required: false
 date: 2018-02-06

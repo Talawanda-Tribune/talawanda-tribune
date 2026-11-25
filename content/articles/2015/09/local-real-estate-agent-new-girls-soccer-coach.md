@@ -4,7 +4,7 @@ authors: ["Sam Davis"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/local-real-estate-agent-new-girls-soccer-coach.jpg"
 draft: false
 review_required: false
 date: 2015-09-22

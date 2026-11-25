@@ -4,7 +4,7 @@ authors: ["RITA ARMITAGE"]
 nickname: ""
 categories: ["Local", "National & Global", "News"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/high-schoolers-guide-to-the-election.jpg"
 draft: false
 review_required: true
 date: 2018-10-30

@@ -4,7 +4,7 @@ authors: ["Carly Goodman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/pride-day-2019.jpg"
 draft: false
 review_required: false
 date: 2019-10-23

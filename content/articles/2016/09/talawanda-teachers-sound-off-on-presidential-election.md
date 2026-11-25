@@ -4,7 +4,7 @@ authors: ["N. Craig"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/talawanda-teachers-sound-off-on-presidential-election.jpg"
 draft: false
 review_required: false
 date: 2016-09-30

@@ -4,7 +4,7 @@ authors: ["Olivia Fitzgerald"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/issues-in-the-restrooms.jpg"
 draft: false
 review_required: false
 date: 2013-11-11

@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/new-polls-heighten-intensity-in-political-race.png"
 draft: false
 review_required: false
 date: 2015-02-19

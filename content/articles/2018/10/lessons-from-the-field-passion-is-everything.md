@@ -4,7 +4,7 @@ authors: ["PATRICK GESHAN"]
 nickname: ""
 categories: ["Lessons from the Field With Patrick Geshan"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/lessons-from-the-field-passion-is-everything.jpg"
 draft: false
 review_required: false
 date: 2018-10-19

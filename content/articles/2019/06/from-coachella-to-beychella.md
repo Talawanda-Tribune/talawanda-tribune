@@ -4,7 +4,7 @@ authors: ["ABBY ZMUDA"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/from-coachella-to-beychella.jpg"
 draft: false
 review_required: false
 date: 2019-06-27
