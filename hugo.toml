@@ -4,6 +4,9 @@ title = 'Talawanda Tribune'
 enableGitInfo = true
 summaryLength = 30
 
+[security]
+  enableInlineShortcodes = true
+
 [taxonomies]
   category = 'categories'
   tag = 'tags'
