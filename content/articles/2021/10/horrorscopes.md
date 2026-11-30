@@ -1,15 +1,16 @@
 ---
-title: "Horrorscopes"
-authors: ["Logan “Not-an-Astrologist” Murray"]
-nickname: ""
+review_required: false
+title: Horrorscopes
+authors:
+  - Logan Murray
+nickname:
+  - Logan “Not-an-Astrologist” Murray
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: /media/noImage.png
 draft: false
-review_required: false
 date: 2021-10-05
 ---
-
 Aquarius – You thought nobody saw what you did, but that sinking feeling says otherwise.
 
 Pisces – I would study for that test If I were you.
