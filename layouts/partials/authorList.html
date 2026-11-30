@@ -1,5 +1,11 @@
-{{ $authors := .GetTerms "authors" }}
+{{ $context := . }}
+{{ $noLink := false }}
+{{ if reflect.IsMap . }}
+  {{ $context = .context }}
+  {{ $noLink = .noLink }}
+{{ end }}
+{{ $authors := $context.GetTerms "authors" }}
 {{ range $index, $author := $authors }}
   {{- if $index }}{{ if eq $index (sub (len $authors) 1) }} and {{ else }}, {{ end }}{{ end }}
-  <a href="{{ $author.RelPermalink }}">{{ $author.LinkTitle }}</a>
+  {{- if $noLink }}{{ $author.LinkTitle }}{{ else }}<a href="{{ $author.RelPermalink }}">{{ $author.LinkTitle }}</a>{{ end }}
 {{- end }}

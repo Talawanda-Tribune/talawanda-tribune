@@ -39,11 +39,7 @@
                     {{ if eq $style "featured" }}<div class="articleListingText">{{ end }}
                     <h2>{{ .Title }}</h2>
                     <div class="articleListingAuthors">
-                        {{ $authors := .GetTerms "authors" }}
-                        {{ range $index, $author := $authors }}
-                        {{- if $index }}{{ if eq $index (sub (len $authors) 1) }} and {{ else }}, {{ end }}{{ end }}
-                        {{ $author.LinkTitle }}
-                        {{- end }}
+                        {{ partial "authorList.html" (dict "context" . "noLink" true) }}
                     </div>
                     {{ if eq $style "featured" }}
                     <div class="articleListing-summary">
