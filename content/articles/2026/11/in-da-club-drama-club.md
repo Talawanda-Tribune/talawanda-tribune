@@ -3,10 +3,15 @@ title: "In Da' Club: Drama Club"
 authors:
   - Elise Barter
   - Ethan Graham
+nickname: []
+categories:
+  - School
+  - Entertainment
+tags:
+  - Drama
+cover: /media/in-da-club-drama.jpg
 draft: false
 date: 2026-11-30
-categories: []
-tags: []
 ---
 Drama Club is a tight-knit group responsible for putting on Talawanda High School’s semiannual plays and musicals. They’ve been rehearsing since the beginning of this school year for their winter performance, The Greek Mythology Olympiaganza. The tech crew has started meeting in between rehearsals to build and paint the set in time for the actors to familiarize themselves with the environment of the play.
 
@@ -43,3 +48,7 @@ Cate Hayes: It will be very humorous.
 Emma Ellison: Chaos, mythology, scrap that actually, rinse the children (that’s one word), goofy and fun.
 
 Isabella Snyder: A weirdly funny psychotic episode :)
+
+![](/media/in-da-club-drama.jpg)
+
+A sneak peak of the skeleton of the set. The actors use stand-in props and set pieces until the tech crew finishes the platforms, pillars, and props.
