@@ -18,49 +18,6 @@ media:
           message: Every .docx in this folder is converted to a draft article dated today, then removed from the folder.
           button: Import
 content:
-  - name: author
-    label: Authors
-    type: collection
-    path: content/author-data
-    filename: "{slug}.md"
-    fields:
-      - name: name
-        label: Author Name
-        type: string
-        required: true
-      - name: active
-        label: Active Author?
-        type: boolean
-        default: true
-      - name: role
-        label: Role
-        type: string
-      
-
-  - name: categories
-    label: Categories
-    type: collection
-    path: content/category-data
-    filename: "{slug}.md"
-    exclude: ["_index.md"]
-    fields:
-      - name: name
-        label: Category Name
-        type: string
-        required: true
-
-  - name: tags
-    label: Tags
-    type: collection
-    path: content/tag-data
-    filename: "{slug}.md"
-    exclude: ["_index.md"]
-    fields:
-      - name: name
-        label: Tag Name
-        type: string
-        required: true
-
   - name: articles
     label: Articles
     type: collection
@@ -126,6 +83,48 @@ content:
         type: boolean
       - name: body
         type: rich-text
+  - name: author
+    label: Authors
+    type: collection
+    path: content/author-data
+    filename: "{slug}.md"
+    fields:
+      - name: name
+        label: Author Name
+        type: string
+        required: true
+      - name: active
+        label: Active Author?
+        type: boolean
+        default: true
+      - name: role
+        label: Role
+        type: string
+      
+
+  - name: categories
+    label: Categories
+    type: collection
+    path: content/category-data
+    filename: "{slug}.md"
+    exclude: ["_index.md"]
+    fields:
+      - name: name
+        label: Category Name
+        type: string
+        required: true
+
+  - name: tags
+    label: Tags
+    type: collection
+    path: content/tag-data
+    filename: "{slug}.md"
+    exclude: ["_index.md"]
+    fields:
+      - name: name
+        label: Tag Name
+        type: string
+        required: true
 
   - name: menu
     label: Site Menu
