@@ -1,3 +1,3 @@
 ---
-name: "Tribune Read It"
+name: "Tribune Reads It"
 ---

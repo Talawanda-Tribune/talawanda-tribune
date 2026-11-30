@@ -1,3 +1,3 @@
 ---
-name: "cross country"
+name: "Cross Country"
 ---
