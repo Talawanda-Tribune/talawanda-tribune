@@ -1,7 +1,7 @@
 ---
 title: "Miami Urban Legends"
 authors: ["Miriam El Abbassi"]
-nickname: "Miriam \"Spooky n' Sassy\" El Abbassi"
+nickname: ["Miriam \"Spooky n' Sassy\" El Abbassi"]
 categories: ["Needs Review"]
 tags: []
 cover: "/media/miami-urban-legends-image1.png"

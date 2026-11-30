@@ -1,13 +1,13 @@
 ---
 title: "UN-Boredom Book List"
-authors: ["Alayna Dallman · May 5th, 2025"]
-nickname: ""
+authors: ["Alayna Dallman"]
+nickname: 
 categories: ["Needs Review"]
 tags: []
 cover: "/media/noImage.png"
 draft: false
 review_required: true
-date: 2026-11-25
+date: 2025-05-05
 ---
 
 UN-Boredom Book List
