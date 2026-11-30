@@ -5,7 +5,17 @@
   {{ $noLink = .noLink }}
 {{ end }}
 {{ $authors := $context.GetTerms "authors" }}
+{{ $nicknames := $context.Params.nickname }}
+
 {{ range $index, $author := $authors }}
+  {{ $name := $author.LinkTitle }}
+  {{ if reflect.IsSlice $nicknames }}
+    {{ if lt $index (len $nicknames) }}
+      {{ with index $nicknames $index }}{{ $name = . }}{{ end }}
+    {{ end }}
+  {{ else if and (eq (len $authors) 1) $nicknames }}
+    {{ $name = $nicknames }}
+  {{ end }}
   {{- if $index }}{{ if eq $index (sub (len $authors) 1) }} and {{ else }}, {{ end }}{{ end }}
-  {{- if $noLink }}{{ $author.LinkTitle }}{{ else }}<a href="{{ $author.RelPermalink }}">{{ $author.LinkTitle }}</a>{{ end }}
+  {{- if $noLink }}{{ $name }}{{ else }}<a href="{{ $author.RelPermalink }}">{{ $name }}</a>{{ end }}
 {{- end }}

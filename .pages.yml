@@ -78,8 +78,10 @@ content:
           multiple: true
           value: "{fields.name}"
       - name: nickname
-        label: Per-Article Nickname
+        label: Author Nicknames
+        description: Optional nickname for each selected author, in the same order as the Authors field.
         type: string
+        list: true
         required: false
       - name: categories
         label: Categories
