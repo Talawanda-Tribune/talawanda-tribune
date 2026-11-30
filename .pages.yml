@@ -173,4 +173,3 @@ settings:
     merge: true
   commit:
     identity: user
-    allowCustomMessage: true
