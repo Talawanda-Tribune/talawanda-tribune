@@ -166,3 +166,9 @@ actions:
       title: Deploy site?
       message: Build and publish the site using the current branch.
       button: Deploy
+settings:
+  content:
+    merge: true
+  commit:
+    identity: user
+    allowCustomMessage: true
