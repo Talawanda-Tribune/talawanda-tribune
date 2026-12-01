@@ -3,7 +3,16 @@ media:
     label: Default
     input: assets/media
     output: /media
-    extensions: [jpg, png, webp]
+    category: images
+    actions:
+      - name: convert-heic
+        label: Convert media images to PNG
+        workflow: convert-heic.yml
+        ref: current
+        confirm:
+          title: Convert media images to PNG?
+          message: Convert every image except JPEG, PNG, and WebP in this folder to PNG. Original files will be kept.
+          button: Convert
   - name: article_uploads
     label: Article Uploads
     input: uploads/articles
