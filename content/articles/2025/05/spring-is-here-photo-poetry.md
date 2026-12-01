@@ -1,6 +1,6 @@
 ---
 review_required: true
-title: Spring Is Here! (Photo_Poetry)
+title: Spring Is Here! (Photo-Poetry)
 authors:
   - Alayna Dallman
 nickname: ""
@@ -9,7 +9,7 @@ tags:
   - Spring
 cover: /media/spring-is-here-photo-poetry-image4.jpg
 draft: false
-date: 2026-11-25
+date: 2025-05-01
 ---
 Upon thy morning frame
 
