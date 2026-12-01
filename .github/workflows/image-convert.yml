@@ -30,9 +30,10 @@ jobs:
 
           convert_image() {
             if [[ "$1" == HEIC || "$1" == HEIF ]]; then
-              heif-convert "$2" "$3"
+              heif-convert "$2" "$4/source.png" &&
+                convert "$4/source.png[0]" -strip "$3"
             else
-              convert "${2}[0]" "$3"
+              convert "${2}[0]" -strip "$3"
             fi
           }
 
@@ -56,7 +57,7 @@ jobs:
 
             temp_dir=$(mktemp -d "$RUNNER_TEMP/media-convert.XXXXXX")
             temp_png="$temp_dir/output.png"
-            if ! convert_image "$format" "$image_file" "$temp_png"; then
+            if ! convert_image "$format" "$image_file" "$temp_png" "$temp_dir"; then
               rm -rf -- "$temp_dir"
               echo "::error::Failed to convert $image_file"
               exit 1
