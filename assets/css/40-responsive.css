@@ -167,4 +167,8 @@
         -webkit-line-clamp: 3; /* Number of lines to show */
         overflow: hidden;
     }
+    .articlesList-mini {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
 }

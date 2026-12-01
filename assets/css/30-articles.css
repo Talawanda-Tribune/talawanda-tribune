@@ -2,13 +2,13 @@
     font-size: 18px;
 }
 .articlesList-standard,
+.articlesList-mini,
 .articlesList-remaining {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     text-align: center;
     gap: 2ch;
     margin-top: 2ch;
-
 }
 
 .articleListing-standard img,
@@ -65,7 +65,7 @@
 }
 .photostory {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, 300px);
     gap: 2ch;
     margin-top: 1ch;
 }
@@ -73,4 +73,30 @@
 .photostory img {
     width: 100%;
     height: auto;
+}
+.articlesList-mini {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    text-align: left;
+}
+
+.articleListing-mini > a {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 1rem;
+    align-items: center;
+}
+
+.articleListing-mini img {
+    width: 100px;
+    height: 100px;
+    margin: 0;
+    object-fit: cover;
+}
+
+.articleListing-mini h2 {
+    margin: 0;
+}
+
+.articleListing-mini .articleListingAuthors {
+    display: none;
 }
