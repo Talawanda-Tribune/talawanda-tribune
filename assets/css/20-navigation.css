@@ -64,6 +64,8 @@ nav a {
 
 .site-nav .submenu-toggle::before {
     content: "\25BE";
+    position: relative;
+    top: 0.1em;
     font-size: 1.4rem;
     transition: transform 0.2s ease;
 }
