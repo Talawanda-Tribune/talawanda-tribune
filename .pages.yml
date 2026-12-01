@@ -3,7 +3,7 @@ media:
     label: Default
     input: assets/media
     output: /media
-    rename: true
+    extensions: [jpg, png, webp]
   - name: article_uploads
     label: Article Uploads
     input: uploads/articles
