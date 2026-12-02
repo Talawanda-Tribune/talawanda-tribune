@@ -49,7 +49,7 @@ jobs:
           # Paths can be overridden with environment variables (the GitHub Action does this).
           HUGO_CONTENT_BASE="${HUGO_CONTENT_BASE:-/home/aquahonoredhi/sites/testhugo/content}"
           # All authors live here. Each has an `active` flag (toggle in the CMS); generated authors start inactive.
-          HUGO_STAFF_DIR="$HUGO_CONTENT_BASE/staff"
+          HUGO_STAFF_DIR="$HUGO_CONTENT_BASE/authors"
           # Front matter key for the author taxonomy: the PLURAL name from your Hugo [taxonomies] config
           # (e.g. author = "authors" -> AUTHOR_KEY="authors"). Written as a list, as Hugo taxonomies expect.
           AUTHOR_KEY="authors"
@@ -57,7 +57,7 @@ jobs:
           HUGO_CATS_DIR="$HUGO_CONTENT_BASE/category-data"
           # Tag entries for the CMS dropdown. Must NOT be named "tags" (collides with Hugo's taxonomy pages).
           HUGO_TAGS_DIR="$HUGO_CONTENT_BASE/tag-data"
-          HUGO_ASSET_DIR="${HUGO_ASSET_DIR:-/home/aquahonoredhi/sites/testhugo/static/media}"
+          HUGO_ASSET_DIR="${HUGO_ASSET_DIR:-/home/aquahonoredhi/sites/testhugo/assets/media}"
 
           # Categories you don't want kept (pipe-separated, case-insensitive). e.g. "All Posts|Archives"
           SKIP_CATS="All Posts|Archives"
