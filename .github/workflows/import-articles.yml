@@ -424,7 +424,7 @@ jobs:
               echo "   ⚠️ Pattern Missing! Flagged document for manual validation."
           fi
 
-          # Handle static/media images and update text strings
+          # Move extracted images into the article's assets/media folder and update text strings
           COVER_PATH="$PLACEHOLDER_COVER"
           if [ -d "$MEDIA_TMP/media" ]; then
               mkdir -p "$ARTICLE_ASSET_DIR"
@@ -539,7 +539,7 @@ jobs:
         if: steps.find.outputs.count != '0'
         env:
           HUGO_CONTENT_BASE: ${{ github.workspace }}/content
-          HUGO_ASSET_DIR: ${{ github.workspace }}/static/media
+          HUGO_ASSET_DIR: ${{ github.workspace }}/assets/media
           ARTICLE_DRAFT: "true"
         run: |
           SCRIPT="$RUNNER_TEMP/tribconvert-one.sh"
