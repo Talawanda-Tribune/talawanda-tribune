@@ -1,15 +1,16 @@
 ---
-title: "Modern Big Brother; Flock Cameras In Oxford"
-authors: ["PENDING REVIEW"]
-nickname: ""
-categories: ["Needs Review"]
-tags: []
-cover: "/media/modern-big-brother-flock-cameras-in-oxford/modern-big-brother-flock-cameras-in-oxford-image1.png"
-draft: true
 review_required: true
+title: Modern Big Brother; Flock Cameras In Oxford
+authors:
+  - Andy Conger
+nickname: ""
+categories:
+  - Local
+tags: []
+cover: /media/modern-big-brother-flock-cameras-in-oxford/modern-big-brother-flock-cameras-in-oxford-image1.png
+draft: false
 date: 2026-10-15
 ---
-
 Modern Big Brother; Flock Cameras In Oxford
 
 ![](/media/modern-big-brother-flock-cameras-in-oxford/modern-big-brother-flock-cameras-in-oxford-image1.png)
