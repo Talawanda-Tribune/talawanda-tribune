@@ -5,10 +5,11 @@ draft: false
 ---
 [![Deploy Hugo site to Pages](https://github.com/aquahonoredhi/hugotest/actions/workflows/hugo.yml/badge.svg)](https://github.com/aquahonoredhi/hugotest/actions/workflows/hugo.yml)
 
-{{< range.inline >}}
-<ul>
-{{ range where site.Pages "Params.Cover" "/media/noImage.png" }}
-<li>{{ .Title }}</li>
-{{ end }}
-</ul>
-{{< /range.inline >}}
+{{< test.inline >}}
+<link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+<script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+
+<pagefind-modal-trigger></pagefind-modal-trigger>
+<pagefind-modal></pagefind-modal>
+
+{{< /test.inline >}}

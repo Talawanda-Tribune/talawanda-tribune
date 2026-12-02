@@ -1,7 +1,7 @@
 .site-nav {
     list-style: none;
     display: flex;
-    align-items: baseline;
+    align-items: center;
     margin: 0;
     padding: 0 2ch;
 }
@@ -19,6 +19,16 @@
 
 .site-nav > li:nth-child(2) {
     margin-left: auto;
+}
+
+.site-nav > .search {
+    display: flex;
+    align-items: center;
+}
+
+.site-nav > .search pagefind-modal-trigger {
+    display: inline-flex;
+    align-items: center;
 }
 
 .site-nav > .site-nav_list {
