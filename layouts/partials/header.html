@@ -9,14 +9,6 @@
         <nav id="site-navigation" aria-label="Main navigation">
             <ul class="site-nav">
                 <li class="site-nav_list"><a href="{{ site.Home.RelPermalink }}">Talawanda Tribune</a></li>
-                <li class="search">
-                    <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
-                    <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
-
-                    <pagefind-modal-trigger></pagefind-modal-trigger>
-                    <pagefind-modal></pagefind-modal>
-
-                </li>
 
                 {{ with site.GetPage "/articles" }}
                 <li class="menu-item menu-item--has-children">
@@ -34,6 +26,14 @@
                 {{ range site.Menus.main }}
                 {{ partial "menu-item.html" . }}
                 {{ end }}
+                <li class="search">
+                    <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+                    <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+
+                    <pagefind-modal-trigger></pagefind-modal-trigger>
+                    <pagefind-modal></pagefind-modal>
+
+                </li>
             </ul>
         </nav>
         <button class="nav-backdrop" type="button" aria-label="Close navigation" tabindex="-1" hidden></button>
