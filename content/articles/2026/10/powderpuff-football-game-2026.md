@@ -1,5 +1,4 @@
 ---
-review_required: true
 title: Powderpuff Football Game 2026
 authors:
   - Emily Luebbe
