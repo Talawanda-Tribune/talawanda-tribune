@@ -1,15 +1,15 @@
 ---
-title: "Fall Sports Alert"
-authors: ["Ryan El Abbassi"]
-nickname: ""
-categories: ["Needs Review"]
-tags: []
-cover: "/media/old-images/fall-sports-alert-image1.png"
-draft: false
 review_required: true
+title: Fall Sports Alert
+authors:
+  - Ryan El Abbassi
+nickname: ""
+categories: []
+tags: []
+cover: /media/old-images/fall-sports-alert-image1.png
+draft: false
 date: 2026-10-05
 ---
-
 Fall Sports at Talawanda have been truly outstanding so far this year for every team. Despite some concerns from past seasons, our teams have really locked in and are really thriving. Soccer, Golf, Tennis, Volleyball, and Football are all performing on a superb level. The 2026 season will be remembered for years to come.
 
 Soccer has been having a historic season, the best since 2018, currently with a record of 11-2-1.
