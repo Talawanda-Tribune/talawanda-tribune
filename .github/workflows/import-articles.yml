@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  INBOX: uploads/articles
+  INBOX: content/articles
   TZ: America/New_York   # "today" means today in Ohio, not UTC
 
 jobs:
@@ -529,8 +529,10 @@ jobs:
           CTX_PATH=$(echo "$PAYLOAD" | jq -r '.context.path // empty')
           LIST="$RUNNER_TEMP/files.txt"          # kept outside the repo
           : > "$LIST"
-          if [[ "$CTX_PATH" == *.docx && -f "$CTX_PATH" ]]; then
-            echo "$CTX_PATH" > "$LIST"              # the CMS pointed at one file
+          INBOX_ABS=$(realpath -e -- "$INBOX")
+          CTX_ABS=$(realpath -e -- "$CTX_PATH" 2>/dev/null || true)
+          if [[ -n "$CTX_ABS" && "$CTX_ABS" == "$INBOX_ABS/"* && "$CTX_ABS" =~ \.[dD][oO][cC][xX]$ && -f "$CTX_ABS" ]]; then
+            realpath --relative-to="$GITHUB_WORKSPACE" "$CTX_ABS" > "$LIST"
           else
             find "$INBOX" -maxdepth 1 -type f -iname '*.docx' | sort > "$LIST"
           fi
@@ -550,16 +552,12 @@ jobs:
             # run from a scratch folder so pandoc's temp files never end up in the repo
             WORK=$(mktemp -d)
             if (cd "$WORK" && bash "$SCRIPT" "$GITHUB_WORKSPACE/$f"); then
-              git rm -q "$f"                        # imported: take it out of the inbox
+              git rm -q "$f"                        # remove the converted source document
             else
-              echo "::warning::Could not convert $f (left in $INBOX)"
+              echo "::warning::Could not convert $f (source document left in place)"
             fi
             rm -rf "$WORK"
           done < "$RUNNER_TEMP/files.txt"
-
-          # git rm deletes a folder once its last file is gone; keep the inbox so Pages CMS can still use it
-          mkdir -p "$INBOX"
-          touch "$INBOX/.gitkeep"
 
       - name: Commit and push
         if: steps.find.outputs.count != '0'

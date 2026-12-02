@@ -14,19 +14,19 @@ media:
           message: Convert every image except JPEG, PNG, and WebP in this folder to PNG. Original files will be kept.
           button: Convert
   - name: article_uploads
-    label: Article Uploads
-    input: uploads/articles
-    output: /uploads/articles
+    label: Article DOCX
+    input: content/articles
+    output: /articles
     extensions: [docx]
     actions:
       - name: import-articles
-        label: Import to drafts
+        label: Convert to drafts
         workflow: import-articles.yml
         ref: current
         confirm:
-          title: Import uploaded articles?
-          message: Every .docx in this folder is converted to a draft article dated today, then removed from the folder.
-          button: Import
+          title: Convert DOCX articles?
+          message: DOCX files in content/articles are converted into draft articles dated today, then removed.
+          button: Convert
 content:
   - name: articles
     label: Articles
