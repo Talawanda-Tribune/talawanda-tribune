@@ -1,3 +1,4 @@
 /public/
 *.kate-swp
 /uploads/archive-images
+/resources/_gen/
