@@ -4,7 +4,7 @@ authors: ["Logan Vaughn"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/one-teams-drought-is-over.jpg"
+cover: "/media/old-images/one-teams-drought-is-over.jpg"
 draft: false
 review_required: false
 date: 2016-11-04

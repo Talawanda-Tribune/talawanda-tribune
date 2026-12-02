@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["Opinion"]
 tags: []
-cover: "/media/mascot-musings.jpg"
+cover: "/media/old-images/mascot-musings.jpg"
 draft: false
 review_required: false
 date: 2018-11-21

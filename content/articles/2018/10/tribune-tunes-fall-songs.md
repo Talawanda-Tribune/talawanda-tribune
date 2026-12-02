@@ -4,7 +4,7 @@ authors: ["STAFF"]
 nickname: ""
 categories: ["Tribune Tunes"]
 tags: []
-cover: "/media/tribune-tunes-fall-songs-image1.jpg"
+cover: "/media/old-images/tribune-tunes-fall-songs-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-04
@@ -34,6 +34,6 @@ It’s time for sweaters and pumpkin spice and we here at The Tribune have a per
 
 Listen to this playlist on Spotify: <https://open.spotify.com/user/ifp8zgxnz6hwdu8sstvoii8i7/playlist/1J81yrUKmEQE2fov6KwJXt?si=4WKFUmzXTj6QDXMKoJixWQ>
 
-![](/media/tribune-tunes-fall-songs-image1.jpg)
+![](/media/old-images/tribune-tunes-fall-songs-image1.jpg)
 
 Above Photo Cred: Bradyn Spurlock. Cover photo cred: Camry W-N.

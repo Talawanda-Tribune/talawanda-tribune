@@ -4,7 +4,7 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/grammy-reactions.jpg"
+cover: "/media/old-images/grammy-reactions.jpg"
 draft: false
 review_required: false
 date: 2021-03-31

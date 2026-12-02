@@ -4,13 +4,13 @@ authors: ["Austin Hibbard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/bengals-off-to-a-great-start-image1.png"
+cover: "/media/old-images/bengals-off-to-a-great-start-image1.png"
 draft: false
 review_required: false
 date: 2015-09-10
 ---
 
-The local NFL team is off to a great start for the 2015-2016 season. The Cincinnati Bengals’ record is now 5-0. Some say the bengals have an easy schedule, but their most recent game was against the Seattle Seahawks, who played in the 2015 Super Bowl against the New England Patriots.![](/media/bengals-off-to-a-great-start-image1.png)
+The local NFL team is off to a great start for the 2015-2016 season. The Cincinnati Bengals’ record is now 5-0. Some say the bengals have an easy schedule, but their most recent game was against the Seattle Seahawks, who played in the 2015 Super Bowl against the New England Patriots.![](/media/old-images/bengals-off-to-a-great-start-image1.png)
 
 Although the Bengals are 5-0, they aren’t satisfied with their start. 5-0 means nothing in the regular season. It’s not until the playoffs that the games really matter. The Bengals have consistently done well in the season to get to the playoffs. However, once they are in the playoffs, they tend to lose the first game and their whole season comes to an end.
 

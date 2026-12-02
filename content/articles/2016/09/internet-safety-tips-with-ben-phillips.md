@@ -4,7 +4,7 @@ authors: ["B. Phillips is stuck in the 80s"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/internet-safety-tips-with-ben-phillips.jpg"
+cover: "/media/old-images/internet-safety-tips-with-ben-phillips.jpg"
 draft: false
 review_required: false
 date: 2016-09-16

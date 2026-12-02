@@ -4,13 +4,13 @@ authors: ["Nate Abraham"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-evolving-role-of-the-first-lady-image1.jpg"
+cover: "/media/old-images/the-evolving-role-of-the-first-lady-image1.jpg"
 draft: false
 review_required: false
 date: 2016-04-21
 ---
 
-![](/media/the-evolving-role-of-the-first-lady-image1.jpg)
+![](/media/old-images/the-evolving-role-of-the-first-lady-image1.jpg)
 
 Eleanor Roosevelt at the United Nations General Assembly working on the Universal Declaration of Human Rights in 1948
 

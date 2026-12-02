@@ -4,7 +4,7 @@ authors: ["SKYLER BROWN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/winter-break-ideas.jpg"
+cover: "/media/old-images/winter-break-ideas.jpg"
 draft: false
 review_required: false
 date: 2018-12-17

@@ -4,7 +4,7 @@ authors: ["Alayna Dallman"]
 nickname: ""
 categories: ["Food"]
 tags: ["Thanksgiving"]
-cover: "/media/a-real-history-of-cranberry-sauce-image1.png"
+cover: "/media/old-images/a-real-history-of-cranberry-sauce-image1.png"
 draft: false
 review_required: false
 date: 2024-12-05
@@ -12,7 +12,7 @@ date: 2024-12-05
 
 It’s getting that time of year: TURKEY SEASON.
 
-Families will be winding down for their fall breaks and readying themselves for the anticipation of Thanksgiving. Eventually, it’s here. Plates line the table as delicious delicacies are served: turkey, rolls, mashed potatoes.. OH! We mustn’t forget cranberry sauce. But where exactly did this sweet sauce originate, and how was it used in the olden times and modern times? Get ready to dive into this sweet, Thanksgiving-themed article that explains the origins of cranberry sauce so Google doesn’t have to. (Sorry, Google!)![](/media/a-real-history-of-cranberry-sauce-image1.png)
+Families will be winding down for their fall breaks and readying themselves for the anticipation of Thanksgiving. Eventually, it’s here. Plates line the table as delicious delicacies are served: turkey, rolls, mashed potatoes.. OH! We mustn’t forget cranberry sauce. But where exactly did this sweet sauce originate, and how was it used in the olden times and modern times? Get ready to dive into this sweet, Thanksgiving-themed article that explains the origins of cranberry sauce so Google doesn’t have to. (Sorry, Google!)![](/media/old-images/a-real-history-of-cranberry-sauce-image1.png)
 
 Cranberries were first used by the Native Americans in the US. They are native to the northeastern part of America, places such as Oregon, New Jersey, and Massachusetts, which makes sense, since the first Thanksgiving happened at Plymouth, MA, in the fall of 1621. Cranberries were first used by the Native Americans for multiple uses. Native Americans used cranberries for medical purposes such as being used as a poultice for wounds and for curing blood poisoning. It was also used as dyes in their blankets and rugs. Cranberries were also, of course, used for eating.
 

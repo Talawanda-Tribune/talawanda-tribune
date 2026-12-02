@@ -4,7 +4,7 @@ authors: ["CAMRY WINSTED-NEELEY"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/you-re-a-good-man-charlie-brown-image5.jpg"
+cover: "/media/you-re-a-good-man-charlie-brown/001-you-re-a-good-man-charlie-brown-image5.jpg"
 draft: false
 review_required: false
 date: 2018-04-06
@@ -18,40 +18,4 @@ The cast have been dancing, singing and perfecting this musical after school so 
 
 This “Peanuts” gang is ready for you to enjoy *You’re a Good Man Charlie Brown* from not only a audience perspective, but as a bit of a “Peanuts” character yourself! Show dates are April 19th and 20th at 7:00pm and April 21st at 2:30pm and 7:00pm!
 
-> ![](/media/you-re-a-good-man-charlie-brown-image5.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image13.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image17.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image11.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image14.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image1.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image8.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image15.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image19.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image7.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image18.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image6.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image10.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image9.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image12.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image2.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image16.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image4.jpg)
->
-> ![](/media/you-re-a-good-man-charlie-brown-image3.jpg)
+{{< photostory src=/media/you-re-a-good-man-charlie-brown/ >}}

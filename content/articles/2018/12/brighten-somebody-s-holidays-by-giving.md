@@ -4,7 +4,7 @@ authors: ["CAMRY W-N"]
 nickname: ""
 categories: ["School"]
 tags: []
-cover: "/media/brighten-somebody-s-holidays-by-giving-image1.jpg"
+cover: "/media/old-images/brighten-somebody-s-holidays-by-giving-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-10
@@ -16,7 +16,7 @@ All of the students at Talawanda High School are very excited to donate, whether
 
 This year’s THS Winter Blood Drive’s slogan is “Brighten Somebody’s Holidays by Giving,” and it’s amazing to see the diverse culture that we have here at Talawanda and how BRAVE all of the students are. You could even say that the students here at Talawanda are superheroes ready to take action to go out and donate! Also you get some pretty cool socks!
 
-![](/media/brighten-somebody-s-holidays-by-giving-image1.jpg)
+![](/media/old-images/brighten-somebody-s-holidays-by-giving-image1.jpg)
 
 ***Camry shows off her Blood Donor socks***
 

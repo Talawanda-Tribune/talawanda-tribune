@@ -4,7 +4,7 @@ authors: ["collins"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/new-club-at-talawanda-focuses-on-technology.jpg"
+cover: "/media/old-images/new-club-at-talawanda-focuses-on-technology.jpg"
 draft: false
 review_required: false
 date: 2013-11-26

@@ -2,7 +2,7 @@
 title: "Art Department Mural: Coming Soon"
 authors:
   - Dominic Mottola
-cover: "/media/art-department-mural-coming-soon.jpg"
+cover: "/media/old-images/art-department-mural-coming-soon.jpg"
 draft: false
 date: 2013-10-15
 ---

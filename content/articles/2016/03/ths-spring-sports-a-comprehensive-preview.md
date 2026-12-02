@@ -4,19 +4,19 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-spring-sports-a-comprehensive-preview-image1.jpg"
+cover: "/media/old-images/ths-spring-sports-a-comprehensive-preview-image1.jpg"
 draft: false
 review_required: false
 date: 2016-03-11
 ---
 
-![](/media/ths-spring-sports-a-comprehensive-preview-image1.jpg)
+![](/media/old-images/ths-spring-sports-a-comprehensive-preview-image1.jpg)
 
 *Talawanda runner Michael Phillips placed 2nd last year in the 2015 Ross Invitational. (Photo by Nick Graham, Hamilton Journal-News)*
 
 Spring doesn’t start officially until March 20, but track, boys’ tennis, softball, baseball, and lacrosse have already begun. As Talawanda looks ahead to an action-packed spring athletic season, here’s a comprehensive forecast of THS’s teams and their competitive prospects.
 
-![](/media/ths-spring-sports-a-comprehensive-preview-image4.jpg)
+![](/media/old-images/ths-spring-sports-a-comprehensive-preview-image4.jpg)
 
 Talawanda runner Michael Phillips placed 2nd last year in the 2015 Ross Invitational. (Photo by Nick Graham, Hamilton Journal-News)
 
@@ -34,7 +34,7 @@ Talawanda runner Michael Phillips placed 2nd last year in the 2015 Ross Invitati
 
 **Lacrosse**
 
-> ![](/media/ths-spring-sports-a-comprehensive-preview-image2.jpg)
+> ![](/media/old-images/ths-spring-sports-a-comprehensive-preview-image2.jpg)
 >
 > Brennan Prince attacking the goal on offense in a game last season. (Photo by Marek Kuspan, The Miami Student)
 
@@ -53,7 +53,7 @@ Lacrosse has a short history at Talawanda. It began three years ago as a club sp
 
 Furthermore, lacrosse presents an interesting challenge in terms of gender equity in athletics. Right now, the team is completely male. “We’re trying to build the foundation for a womens’ program,” said Byrd, adding that the staff approached several female students at the high school who expressed interest, but ultimately could not find any girls willing to commit. For now, female lacrosse players are welcome to join the team. ““We’re more than willing to take them on, I mean, the more athletes the better, I don’t care if you’re a man or woman, if you can score goals or stop goals we want you on the team and it’s going to be difficult for us to kind of judge how soon we can have a womens’ program,” said Byrd. In other words, the future of womens’ lacrosse at Talawanda is entirely up in the air, and it will certainly be interesting to see where the chips fall in the future.
 
-![](/media/ths-spring-sports-a-comprehensive-preview-image3.jpg)
+![](/media/old-images/ths-spring-sports-a-comprehensive-preview-image3.jpg)
 
 Liz Beckett pitches versus Edgewood in a game last season. (Photo by Nick Graham, Hamilton Journal-News)
 

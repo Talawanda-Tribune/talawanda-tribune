@@ -4,7 +4,7 @@ authors: ["HILEY KRESSE"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/hiley-s-top-ten-songs-of-2018-image1.jpg"
+cover: "/media/old-images/hiley-s-top-ten-songs-of-2018-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-26
@@ -60,4 +60,4 @@ This song tells such a beautiful story through such heartbreakingly stunning lyr
 
 I’m pretty sure every time I’ve listened to this song I’ve gotten chills. This song came out in March, in the height of the Time’s Up and Me Too movements, and it has a message about sexual assault. Vocally her performance is stunning, and the production really helps to enhance her vocals, however the main power in this song are the lyrics. The topic of the song is obviously very heavy, but the lyrics deal with that topic pretty delicately while also not hiding the message of the song (“It’s the room full of rumors and everybody’s staring/Did they tell you you were asking for it by what you were wearing?”). Even though this song deals with very heavy topics, it still has an uplifting message, seen in the chorus and the bridge (“Girl I believe you/Are you losing your mind thinking what would it take/To make somebody listen to you?/Me too” and “Did you know every battle that you’ve had to face/Is making you bulletproof?”). This song made my list for top ten songs of this year because lyrically it is one of the most stunning songs, and the message behind it is so powerful.
 
-![](/media/hiley-s-top-ten-songs-of-2018-image1.jpg)
+![](/media/old-images/hiley-s-top-ten-songs-of-2018-image1.jpg)

@@ -2,11 +2,11 @@
 title: Mr. Barter Interview
 authors:
   - Elise Barter
-cover: /media/mr-barter-interview-tribune-image1.png
+cover: /media/old-images/mr-barter-interview-tribune-image1.png
 draft: false
 date: 2026-10-26
 ---
-![](/media/mr-barter-interview-tribune-image1.png)
+![](/media/old-images/mr-barter-interview-tribune-image1.png)
 
 A photo of Mr. Barter.
 

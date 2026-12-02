@@ -4,7 +4,7 @@ authors: ["Charis Whalen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/things-to-do-in-oxford-over-holiday-break.jpg"
+cover: "/media/old-images/things-to-do-in-oxford-over-holiday-break.jpg"
 draft: false
 review_required: false
 date: 2016-12-21

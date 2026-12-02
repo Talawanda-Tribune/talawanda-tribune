@@ -4,13 +4,13 @@ authors: ["Austin Hibbard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/is-this-manning-s-last-year-in-the-nfl-image1.jpg"
+cover: "/media/old-images/is-this-manning-s-last-year-in-the-nfl-image1.jpg"
 draft: false
 review_required: false
 date: 2015-09-28
 ---
 
-![](/media/is-this-manning-s-last-year-in-the-nfl-image1.jpg)
+![](/media/old-images/is-this-manning-s-last-year-in-the-nfl-image1.jpg)
 
 Many NFL fans believe that the quarterback for the Denver Broncos, Peyton Manning, should retire after the 2015-2016 season.
 

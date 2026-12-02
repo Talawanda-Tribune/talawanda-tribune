@@ -4,7 +4,7 @@ authors: ["Luke West Poley"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["Ac Chall", "academic challenge", "Quiz Team"]
-cover: "/media/q-a-academic-challenge.jpg"
+cover: "/media/old-images/q-a-academic-challenge.jpg"
 draft: false
 review_required: false
 date: 2021-01-05

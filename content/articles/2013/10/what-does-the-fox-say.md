@@ -4,7 +4,7 @@ authors: ["admin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/what-does-the-fox-say-image1.png"
+cover: "/media/old-images/what-does-the-fox-say-image1.png"
 draft: false
 review_required: false
 date: 2013-10-08
@@ -20,4 +20,4 @@ They have performed the song live at the 2013 *iHeartRadio Music Festival* and o
 
 Ylvis had worked with *Stargate Studios*, big name producers from New York. The Ylvisåker brothers knew who they were working with. They say that their goal wasn’t to make a song that looked like they were trying to make a hit. “from a comedy perspective, it would be much more fun to abuse the talent of *Stargate* and come with a total s\*\*\* idea” said Bård. “But that backfired.”
 
-![](/media/what-does-the-fox-say-image1.png)
+![](/media/old-images/what-does-the-fox-say-image1.png)

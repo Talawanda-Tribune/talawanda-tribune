@@ -4,7 +4,7 @@ authors: ["K.E. Fisher"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["teen mental health"]
-cover: "/media/teen-mental-health-amidst-the-pandemic-image1.png"
+cover: "/media/old-images/teen-mental-health-amidst-the-pandemic-image1.png"
 draft: false
 review_required: false
 date: 2020-09-15
@@ -12,7 +12,7 @@ date: 2020-09-15
 
 **Teen Mental Health Amidst the Pandemic** by K.E. FISHER
 
-![](/media/teen-mental-health-amidst-the-pandemic-image1.png)
+![](/media/old-images/teen-mental-health-amidst-the-pandemic-image1.png)
 
 I’m sure most folks remember March 12, if you haven’t blocked it out yet. We didn’t know it at the time, but it was the last day of in-person classes for the 2019-2020 school year. Activities and sports all shut down within a few days (some within a few hours) of each other. Students who participated in multiple school activities found themselves with nothing to do for months. Classes started up online — a huge shift for the Talawanda community.
 

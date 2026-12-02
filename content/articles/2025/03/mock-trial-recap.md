@@ -4,7 +4,7 @@ authors: ["Kate Bulanda"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/copy-of-mock-recap-for-tribune-image3.jpg"
+cover: "/media/old-images/copy-of-mock-recap-for-tribune-image3.jpg"
 draft: false
 review_required: false
 date: 2025-03-24
@@ -24,18 +24,18 @@ Districts: January 17, 2025
 
 The district competition was at the Butler County Common Pleas Court in Hamilton. Team 1 and 2 had an excellent day, sweeping 6 of the 8 awards possible for attorneys and witnesses. Attorney Brady Arnos (Freshman) from Team 1 says “I think the competition went great, everybody played their parts well. It was nice to see everyone learn and grow throughout the season and wait to see what’s in store for 2025-26.” Team 1 had a strong end to their season and Team 2 qualified for the regional competition.
 
-![](/media/copy-of-mock-recap-for-tribune-image3.jpg)
+![](/media/old-images/copy-of-mock-recap-for-tribune-image3.jpg)
 
 Regionals: February 7, 2025
 
 The regional competition took place at the Hamilton County courthouse in Cincinnati. Results came in an email that evening, announcing Team 2 made it to the state level competition. Each member of the team was there to celebrate. Witness Olive Rice (Sophomore) from Team 2 says “I remember being really sure that we didn’t make it to state after regionals. I think Mock Trial involves a lot of suspense and it’s difficult to know if you’re going to move on or if you’re cooked. When we made it, I was so relieved.” In preparation for the State competition, they scrimmaged a team from Cleveland over zoom.
 
-![](/media/copy-of-mock-recap-for-tribune-image2.jpg)
+![](/media/old-images/copy-of-mock-recap-for-tribune-image2.jpg)
 
 States: March 6-8, 2025
 
 The State competition took place in Columbus Ohio at the Franklin County Courthouse. With around 300 students and 31 teams attending, it was a busy weekend. Talawanda faced Indian Hill in the defense trial and Buckeye Hill for the prosecution. The team did not advance to day 2 of the competition, however the teams swept the 4 awards possible. It was a strong end to the season, and each team member earned an award throughout the season. Attorney Cameron Gieske (Senior) from Team 2 says “I thought this year went great. Everybody got their chance to shine and prove why we made it as far as we did.” The team enjoyed the remainder of the weekend in Columbus, visiting The Book Loft, the Ohio Statehouse, and Condado Tacos.
 
-![](/media/copy-of-mock-recap-for-tribune-image1.jpg)
+![](/media/old-images/copy-of-mock-recap-for-tribune-image1.jpg)
 
 Talawanda Moot Court—focused on the Appellate Court Process—is now in full swing. Students will write a brief and craft oral arguments to present before judges. The competition will take place on May 2, 2025 at the Supreme Court of Ohio in Columbus. Talawanda looks forward to next year and what the 2025-2026 Mock Trial season will bring!

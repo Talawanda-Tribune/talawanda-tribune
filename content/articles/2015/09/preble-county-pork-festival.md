@@ -4,7 +4,7 @@ authors: ["Sam Davis"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/preble-county-pork-festival.jpg"
+cover: "/media/old-images/preble-county-pork-festival.jpg"
 draft: false
 review_required: false
 date: 2015-09-20

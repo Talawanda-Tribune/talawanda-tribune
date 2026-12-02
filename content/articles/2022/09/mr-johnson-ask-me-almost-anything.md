@@ -4,13 +4,13 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/mr-johnson-ask-me-almost-anything-image1.jpg"
+cover: "/media/old-images/mr-johnson-ask-me-almost-anything-image1.jpg"
 draft: false
 review_required: false
 date: 2022-09-20
 ---
 
-![](/media/mr-johnson-ask-me-almost-anything-image1.jpg)
+![](/media/old-images/mr-johnson-ask-me-almost-anything-image1.jpg)
 
 **By Muhammed Khan**
 

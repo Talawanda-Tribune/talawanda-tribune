@@ -4,7 +4,7 @@ authors: ["C. Goodman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/hope-squad-brings-suicide-awareness-image1.jpg"
+cover: "/media/old-images/hope-squad-brings-suicide-awareness-image1.jpg"
 draft: false
 review_required: false
 date: 2019-09-11
@@ -20,7 +20,7 @@ This year, National Suicide Awareness Week takes place the week of September 8th
 
 If you or someone you know is seeking help, call or text the Butler County Crisis Hotline: 1-844-4CRISIS (1-844-427-4747).
 
-![](/media/hope-squad-brings-suicide-awareness-image1.jpg)
+![](/media/old-images/hope-squad-brings-suicide-awareness-image1.jpg)
 
 Student wears Hope Squad hotline bracelet.
 

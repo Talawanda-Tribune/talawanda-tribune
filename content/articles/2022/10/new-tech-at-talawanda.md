@@ -4,7 +4,7 @@ authors: ["Eliza Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/new-tech-at-talawanda-image1.png"
+cover: "/media/old-images/new-tech-at-talawanda-image1.png"
 draft: false
 review_required: false
 date: 2022-10-11
@@ -28,6 +28,6 @@ Fuentes said the opinions he’s heard of eHallpass from other students have gen
 
 Principal Davie said it’s too early in the school year to know whether the school will implement eHallpass next year.
 
-![](/media/new-tech-at-talawanda-image1.png)
+![](/media/old-images/new-tech-at-talawanda-image1.png)
 
 Photo: EHallPass for a student that was never ended by a teacher so it looks like the student was in the restroom for over 7 hours.

@@ -4,7 +4,7 @@ authors: ["RITA BARCLAY-HART", "HILEY KRESSE", "ABBY ZMUDA"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/chromebooks-the-advancing-technology-at-talawanda.jpg"
+cover: "/media/old-images/chromebooks-the-advancing-technology-at-talawanda.jpg"
 draft: false
 review_required: false
 date: 2018-08-29

@@ -4,13 +4,13 @@ authors: ["Tyler Rothert"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-study-of-college-baseball-recruiting-image1.jpg"
+cover: "/media/old-images/the-study-of-college-baseball-recruiting-image1.jpg"
 draft: false
 review_required: false
 date: 2015-09-28
 ---
 
-Baseball is offered at almost every college in the United States. Being recruited to play for them isn’t easy, though. There are over 470,000 High school athletes playing the game, and only around 80,000 of them go on and play college ball. That is less than 30%.![](/media/the-study-of-college-baseball-recruiting-image1.jpg)
+Baseball is offered at almost every college in the United States. Being recruited to play for them isn’t easy, though. There are over 470,000 High school athletes playing the game, and only around 80,000 of them go on and play college ball. That is less than 30%.![](/media/old-images/the-study-of-college-baseball-recruiting-image1.jpg)
 
 ***Source**: Photo from: ncsasports.org*
 

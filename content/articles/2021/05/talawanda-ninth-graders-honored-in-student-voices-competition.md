@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-ninth-graders-honored-in-student-voices-competition.jpg"
+cover: "/media/old-images/talawanda-ninth-graders-honored-in-student-voices-competition.jpg"
 draft: false
 review_required: false
 date: 2021-05-27

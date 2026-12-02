@@ -4,7 +4,7 @@ authors: ["Eleanor Prytherch, Class of 2020"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["2020", "graduation", "seniors", "stadium lights"]
-cover: "/media/ths-football-field-lights-up-in-honor-of-class-of-2020.jpg"
+cover: "/media/old-images/ths-football-field-lights-up-in-honor-of-class-of-2020.jpg"
 draft: false
 review_required: false
 date: 2020-05-04

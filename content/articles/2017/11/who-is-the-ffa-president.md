@@ -4,7 +4,7 @@ authors: ["Camry Winsted-Neeley"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/who-is-the-ffa-president-image1.jpg"
+cover: "/media/old-images/who-is-the-ffa-president-image1.jpg"
 draft: false
 review_required: false
 date: 2017-11-21
@@ -23,4 +23,4 @@ Jake has been in and around the FFA for a long while: “I’ve heard about FFA 
 “He’s a hard worker, he is very mature for his age, and he’s just an overall pleasure to have around.” says Mrs.Roberts, Agriculture Education Teacher and FFA Advisor.
 
 Jake Schulte is just the right person to have in class, as a friend and as a president of the FFA.  
-![](/media/who-is-the-ffa-president-image1.jpg)
+![](/media/old-images/who-is-the-ffa-president-image1.jpg)

@@ -4,7 +4,7 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: ["Arts and Entertainment", "Film & Television"]
 tags: ["Glee"]
-cover: "/media/a-2020-take-on-glee.jpg"
+cover: "/media/old-images/a-2020-take-on-glee.jpg"
 draft: false
 review_required: false
 date: 2020-02-25

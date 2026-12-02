@@ -4,19 +4,19 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/new-season-of-community-streaming-on-yahoo-image2.jpg"
+cover: "/media/old-images/new-season-of-community-streaming-on-yahoo-image2.jpg"
 draft: false
 review_required: false
 date: 2015-03-18
 ---
 
-![](/media/new-season-of-community-streaming-on-yahoo-image2.jpg)
+![](/media/old-images/new-season-of-community-streaming-on-yahoo-image2.jpg)
 
 - 1
 
   2
 
-![](/media/new-season-of-community-streaming-on-yahoo-image1.png)Season six of *Community*, one of the best shows that used to be on TV, premiered on Yahoo! today (March 17th). The fact that this has happened proves two things: 1.) that Yahoo! is amazingly still relevant in this Google-centric society we live in, and 2.) that the Internet is becoming a definite contender with TV in the battle for viewers.
+![](/media/old-images/new-season-of-community-streaming-on-yahoo-image1.png)Season six of *Community*, one of the best shows that used to be on TV, premiered on Yahoo! today (March 17th). The fact that this has happened proves two things: 1.) that Yahoo! is amazingly still relevant in this Google-centric society we live in, and 2.) that the Internet is becoming a definite contender with TV in the battle for viewers.
 
 In case you don’t know the story behind *Community*, let me fill you in. *Community* ran for five seasons on NBC, racking up extensive critical acclaim and a legion of devoted fans. Regardless of this, the show was eternally suspended inside a thin bubble of low ratings, which seemed to grow thinner year after year. At the end of its fifth season, the bubble finally popped, and NBC cancelled the show.
 

@@ -4,13 +4,13 @@ authors: ["Adarsha Shah"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/pixar-to-release-the-good-dinosaur-around-thanksgiving-image1.jpg"
+cover: "/media/old-images/pixar-to-release-the-good-dinosaur-around-thanksgiving-image1.jpg"
 draft: false
 review_required: false
 date: 2015-10-12
 ---
 
-> ![](/media/pixar-to-release-the-good-dinosaur-around-thanksgiving-image1.jpg)
+> ![](/media/old-images/pixar-to-release-the-good-dinosaur-around-thanksgiving-image1.jpg)
 >
 > Images from Disney.com
 

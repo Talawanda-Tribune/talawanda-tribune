@@ -4,7 +4,7 @@ authors: ["Charis Whalen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-athletes-face-ligamentous-knee-injuries-part-ii.jpg"
+cover: "/media/old-images/ths-athletes-face-ligamentous-knee-injuries-part-ii.jpg"
 draft: false
 review_required: false
 date: 2016-12-22

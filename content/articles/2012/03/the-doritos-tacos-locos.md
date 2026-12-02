@@ -4,13 +4,13 @@ authors: ["Luke Howard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-doritos-tacos-locos-image2.jpg"
+cover: "/media/old-images/the-doritos-tacos-locos-image2.jpg"
 draft: false
 review_required: false
 date: 2012-03-22
 ---
 
-- ![](/media/the-doritos-tacos-locos-image2.jpg)
+- ![](/media/old-images/the-doritos-tacos-locos-image2.jpg)
 
 Throughout history there have been great combinations that have became much more than the sum of its parts. Teams such as R2-D2 and C3-P0, Bert and Ernie and Bugs and Daffy have all been duos that have wowed us. Now Taco Bell attempts to bring a new team in an attempt to achieve tag teamed greatness: The [Doritos Tacos Locos](http://www.tacobell.com/doritoslocostacos).
 
@@ -22,14 +22,4 @@ Upon receiving the Doritos Taco you will notice a special “Doritos” wrapping
 
 If you are a fan of Taco Bell and Doritos individually, this is a real treat. But if you’re looking for something outside the norm and something different, to try this could be a nice little taste bud adventure. A piece of advice though: it is very messy–not only from the taco falling apart as it is eaten, but also from the Doritos tortilla itself leaving its [cheesy residue](http://www.youtube.com/watch?v=7UjqLfjsfMk&safety_mode=true&persist_safety_mode=1&safe=active) behind.
 
-![](/media/the-doritos-tacos-locos-image5.jpg)
-
-![](/media/the-doritos-tacos-locos-image4.jpg)
-
-![](/media/the-doritos-tacos-locos-image3.jpg)
-
-![](/media/the-doritos-tacos-locos-image6.jpg)
-
-![](/media/the-doritos-tacos-locos-image7.jpg)
-
-![](/media/the-doritos-tacos-locos-image1.jpg)
+{{< photostory src=/media/the-doritos-tacos-locos/ >}}

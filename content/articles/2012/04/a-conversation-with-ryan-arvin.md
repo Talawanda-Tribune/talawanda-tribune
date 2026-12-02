@@ -4,7 +4,7 @@ authors: ["Ezra"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-conversation-with-ryan-arvin-image1.jpg"
+cover: "/media/old-images/a-conversation-with-ryan-arvin-image1.jpg"
 draft: false
 review_required: false
 date: 2012-04-04
@@ -12,7 +12,7 @@ date: 2012-04-04
 
 - 
 
-![](/media/a-conversation-with-ryan-arvin-image1.jpg)![](/media/a-conversation-with-ryan-arvin-image2.jpg)*This is the first of what will be a weekly feature, in which various Talawanda students sit down with Ryan Arvin to pose a few questions about the essence of life.*
+![](/media/old-images/a-conversation-with-ryan-arvin-image1.jpg)![](/media/old-images/a-conversation-with-ryan-arvin-image2.jpg)*This is the first of what will be a weekly feature, in which various Talawanda students sit down with Ryan Arvin to pose a few questions about the essence of life.*
 
 *This week, questions are from seniors Ezra Saulnier and Jack Gillespie*
 

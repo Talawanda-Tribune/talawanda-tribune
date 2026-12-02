@@ -4,7 +4,7 @@ authors: ["Jordan Gresham"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/her-words-her-voice-her-music-taylor-swift-breaks-her-own-record-with-re-release-of-red-image1.png"
+cover: "/media/old-images/her-words-her-voice-her-music-taylor-swift-breaks-her-own-record-with-re-release-of-red-image1.png"
 draft: false
 review_required: false
 date: 2021-11-23
@@ -18,6 +18,6 @@ Some people are wondering; why is Taylor re-recording and re-releasing her old m
 
 When discussing the album, it is important to note that in any rankings or ratings of her songs to not include one of her vault tracks, “Ronan.” Ronan is a song about a real- life boy who died at a very young age. To avoid being insensitive, it is advised to not include that song in a discussion about the album. However feel free to feel “happy, free, confused, and lonely at the same time” when listening to and discussing the album on all other accounts.
 
-![](/media/her-words-her-voice-her-music-taylor-swift-breaks-her-own-record-with-re-release-of-red-image1.png)
+![](/media/old-images/her-words-her-voice-her-music-taylor-swift-breaks-her-own-record-with-re-release-of-red-image1.png)
 
 “Red (Taylor’s Version)” Album Cover. Image and cover photo belongs to Taylor Swift and posted by @taylorswift13 on Twitter

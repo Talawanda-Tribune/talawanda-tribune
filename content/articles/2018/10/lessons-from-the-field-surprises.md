@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/lessons-from-the-field-surprises-image1.jpg"
+cover: "/media/old-images/lessons-from-the-field-surprises-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-05
@@ -40,4 +40,4 @@ And that’s kind of how I wound up with it, I guess.
 
 *Patrick Geshan hosts “The Final with Patty G” weekdays on Brave TV.*
 
-![](/media/lessons-from-the-field-surprises-image1.jpg)Fast Fact box created with Canva and photo taken by Camry W-N. Cover Photo for “Lessons From the Field” taken by Camry W-N.
+![](/media/old-images/lessons-from-the-field-surprises-image1.jpg)Fast Fact box created with Canva and photo taken by Camry W-N. Cover Photo for “Lessons From the Field” taken by Camry W-N.

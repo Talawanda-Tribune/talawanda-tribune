@@ -4,13 +4,13 @@ authors: ["K.E. Fisher"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/continuing-the-history-image2.jpg"
+cover: "/media/old-images/continuing-the-history-image2.jpg"
 draft: false
 review_required: false
 date: 2019-09-10
 ---
 
-![](/media/continuing-the-history-image2.jpg)
+![](/media/old-images/continuing-the-history-image2.jpg)
 
 Photo credit: Kei Brown
 
@@ -64,5 +64,5 @@ W: Oh my gosh, so much. At Open House, it was the most beautiful feeling in the 
 
 J: The opportunity to help kids become the best versions of themselves. When I went to Talawanda I was a bit of a trouble maker and I had a lot of great teachers help me find my way. I hope to have the same impact on future generations of students.
 
-![](/media/continuing-the-history-image1.jpg)  
+![](/media/old-images/continuing-the-history-image1.jpg)\
 Mr. Johnson won a senior superlative in 2012…let’s hope he’s improved his driving since then.

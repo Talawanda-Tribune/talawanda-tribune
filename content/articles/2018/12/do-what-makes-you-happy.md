@@ -4,7 +4,7 @@ authors: ["HALLIE ENDRES"]
 nickname: ""
 categories: ["Columns"]
 tags: []
-cover: "/media/do-what-makes-you-happy-image1.jpg"
+cover: "/media/old-images/do-what-makes-you-happy-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-13
@@ -24,4 +24,4 @@ I’m still unsure as to what I want to do. I’m kinda wondering if I’ll ever
 
 Right now, I’m just trying to figure out what will make me happy.
 
-![](/media/do-what-makes-you-happy-image1.jpg)
+![](/media/old-images/do-what-makes-you-happy-image1.jpg)

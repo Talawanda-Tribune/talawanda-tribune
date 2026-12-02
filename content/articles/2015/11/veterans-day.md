@@ -4,7 +4,7 @@ authors: ["Sam Davis"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/veterans-day-image1.jpg"
+cover: "/media/old-images/veterans-day-image1.jpg"
 draft: false
 review_required: false
 date: 2015-11-11
@@ -12,7 +12,7 @@ date: 2015-11-11
 
 Why do people all across America celebrate Veterans Day? Originally celebrated in 1918 for the end of World War I, Veterans Day now celebrates all men and women who have served in the United States Armed Forces.
 
-November 11, 1918 is the date of the end of the war to “end all wars.” The armistice was proclaimed seven months before the treaty of Versailles. The eleventh hour of the eleventh day of the eleventh month was when the Treaty of Versailles was signed. One year later Wilson proclaimed November 11th 1918 to be the first commemoration of Armistice Day. ![](/media/veterans-day-image1.jpg)
+November 11, 1918 is the date of the end of the war to “end all wars.” The armistice was proclaimed seven months before the treaty of Versailles. The eleventh hour of the eleventh day of the eleventh month was when the Treaty of Versailles was signed. One year later Wilson proclaimed November 11th 1918 to be the first commemoration of Armistice Day. ![](/media/old-images/veterans-day-image1.jpg)
 
 The original plan was to have parades starting at 11:00am on November 11th. The U.S. Congress officially recognized the end of WWI when it passed a resolution on June 4th 1926 saying that the peace has resumed and they hopefully never have to endure that again. The resolution also states “it is fitting that the recurring anniversary of this date should be commemorated with thanksgiving and prayer and exercises designed to perpetuate peace through good will and mutual understanding between nations.” Along with that it was also stated that 27 states had already declared November 11th to be a legal holiday.
 

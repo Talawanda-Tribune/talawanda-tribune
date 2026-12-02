@@ -4,7 +4,7 @@ authors: ["jansson"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/face-block-image1.jpg"
+cover: "/media/old-images/face-block-image1.jpg"
 draft: false
 review_required: false
 date: 2013-11-26
@@ -22,4 +22,4 @@ THS Information Technology Coordinator Jim Vadja, who implemented the Facebook b
 
 How long Facebook will remain blocked on the school network is unknown at the moment. “We try to be as flexible as possible” said York, and added that if every use the school network with respect, restrictions would not have to be made.
 
-![](/media/face-block-image1.jpg)
+![](/media/old-images/face-block-image1.jpg)

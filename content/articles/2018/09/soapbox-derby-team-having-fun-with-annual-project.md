@@ -4,13 +4,13 @@ authors: ["PATRICK GESHAN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/soapbox-derby-team-having-fun-with-annual-project-image1.jpg"
+cover: "/media/old-images/soapbox-derby-team-having-fun-with-annual-project-image1.jpg"
 draft: false
 review_required: false
 date: 2018-09-07
 ---
 
-![](/media/soapbox-derby-team-having-fun-with-annual-project-image1.jpg)
+![](/media/old-images/soapbox-derby-team-having-fun-with-annual-project-image1.jpg)
 
 OXFORD – Talawanda’s 3D Art Class is bringing their annual class project to Mt. Adams this Saturday for a soapbox derby car competition. You may of seen their seven foot long moving pencil outside the front of THS last week.
 

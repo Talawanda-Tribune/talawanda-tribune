@@ -4,13 +4,13 @@ authors: ["Lauren Flum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/may-the-odds-be-in-your-favor-freshmen-image1.jpg"
+cover: "/media/old-images/may-the-odds-be-in-your-favor-freshmen-image1.jpg"
 draft: false
 review_required: false
 date: 2012-04-02
 ---
 
-![](/media/may-the-odds-be-in-your-favor-freshmen-image1.jpg)
+![](/media/old-images/may-the-odds-be-in-your-favor-freshmen-image1.jpg)
 
 On Friday, March 23rd, THS freshmen walked uptown to the Princess Theater to see the new film [*The Hunger Games.*](http://www.thehungergamesmovie.com/)
 

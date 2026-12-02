@@ -2,11 +2,11 @@
 title: 5 Ways to Cram for AP Exams
 authors:
   - MORGAN SLY
-cover: /media/5-ways-to-cram-for-ap-exams-image1.jpg
+cover: /media/old-images/5-ways-to-cram-for-ap-exams-image1.jpg
 draft: false
 date: 2023-04-18
 ---
-![](/media/5-ways-to-cram-for-ap-exams-image1.jpg)
+![](/media/old-images/5-ways-to-cram-for-ap-exams-image1.jpg)
 
 Morgan Sly
 

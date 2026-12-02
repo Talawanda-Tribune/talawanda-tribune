@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/flexible-scheduling-may-offer-new-options-at-talawanda.jpg"
+cover: "/media/old-images/flexible-scheduling-may-offer-new-options-at-talawanda.jpg"
 draft: false
 review_required: false
 date: 2016-03-10

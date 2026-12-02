@@ -4,13 +4,13 @@ authors: ["Olivia Fitzgerald"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/school-wifi-unblocked-to-social-media-image1.png"
+cover: "/media/old-images/school-wifi-unblocked-to-social-media-image1.png"
 draft: false
 review_required: false
 date: 2013-10-31
 ---
 
-![](/media/school-wifi-unblocked-to-social-media-image1.png)
+![](/media/old-images/school-wifi-unblocked-to-social-media-image1.png)
 
 Talawanda recently unblocked internet access to social media websites, blogs, YouTube, retail websites, message boards, and GoogleChat.
 

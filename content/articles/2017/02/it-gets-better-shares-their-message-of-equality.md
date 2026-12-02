@@ -4,13 +4,13 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/it-gets-better-shares-their-message-of-equality-image1.jpg"
+cover: "/media/old-images/it-gets-better-shares-their-message-of-equality-image1.jpg"
 draft: false
 review_required: false
 date: 2017-02-25
 ---
 
-![](/media/it-gets-better-shares-their-message-of-equality-image1.jpg)On February 23, 2017 the It Gets Better Tour through the Gay Men’s Chorus of Los Angeles conducted two performances at Talawanda High School in the Performing Arts Center. The eight actors/singers brought stories and music with an anti-bullying message. Performer Tyler told freshmen and sophomores a story about being bullied by students for his sexuality when he was in highschool The experience was made worse by his teacher who laughed along with the bullies. Tyler decided to take action and put together a gay/straight alliance and by the end of his time in highschool there were 15-20 kids in the club and he felt like he had created a support system. He told THS students: “Find your community and know that you are not alone.” He also said that standing up to a bully can be as helpful to the bully as it is to the person being bullied.
+![](/media/old-images/it-gets-better-shares-their-message-of-equality-image1.jpg)On February 23, 2017 the It Gets Better Tour through the Gay Men’s Chorus of Los Angeles conducted two performances at Talawanda High School in the Performing Arts Center. The eight actors/singers brought stories and music with an anti-bullying message. Performer Tyler told freshmen and sophomores a story about being bullied by students for his sexuality when he was in highschool The experience was made worse by his teacher who laughed along with the bullies. Tyler decided to take action and put together a gay/straight alliance and by the end of his time in highschool there were 15-20 kids in the club and he felt like he had created a support system. He told THS students: “Find your community and know that you are not alone.” He also said that standing up to a bully can be as helpful to the bully as it is to the person being bullied.
 
 Another performer, Nick, told students “each individual is who they are and that’s okay” and the group sang their rendition of “Perfect.”
 

@@ -4,7 +4,7 @@ authors: ["staff"]
 nickname: ""
 categories: ["School"]
 tags: []
-cover: "/media/studying-techniques-for-upcoming-exams-image1.jpg"
+cover: "/media/old-images/studying-techniques-for-upcoming-exams-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-14
@@ -38,4 +38,4 @@ Reviews- Maybe actually doing the reviews would help! Some people get the review
 
 So, you should probably really take some of our advice if you’re one of the scatter-brained studiers. Seriously, get yourself together pal! (Ms. Weatherwax endorses this message)
 
-![](/media/studying-techniques-for-upcoming-exams-image1.jpg)
+![](/media/old-images/studying-techniques-for-upcoming-exams-image1.jpg)

@@ -4,13 +4,13 @@ authors: ["smith"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/new-club-offers-outdoor-experiences-image1.jpg"
+cover: "/media/old-images/new-club-offers-outdoor-experiences-image1.jpg"
 draft: false
 review_required: false
 date: 2013-10-09
 ---
 
-![](/media/new-club-offers-outdoor-experiences-image1.jpg)
+![](/media/old-images/new-club-offers-outdoor-experiences-image1.jpg)
 
 This year Talawanda welcomes the Outdoor Club as a new place for students to become acquainted with outdoor activities.
 

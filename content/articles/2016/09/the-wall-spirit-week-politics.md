@@ -2,7 +2,7 @@
 title: "The Wall: Spirit Week Politics"
 authors:
   - Ben Phillips, Star Reporter
-cover: "/media/the-wall-spirit-week-politics.jpg"
+cover: "/media/old-images/the-wall-spirit-week-politics.jpg"
 draft: false
 date: 2016-09-30
 ---

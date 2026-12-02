@@ -2,7 +2,7 @@
 title: 03/29/2012 – Weather, Unemployment, and Food
 authors:
   - Joseph L.A. Hall
-cover: /media/noImage.png
+cover: /media/old-images/noImage.png
 draft: false
 date: 2012-03-30
 ---

@@ -81,7 +81,7 @@ jobs:
           FORCE_TODAY="${FORCE_TODAY:-false}"
 
           # Used when an article has no usable image. Place this file in $HUGO_ASSET_DIR yourself.
-          PLACEHOLDER_COVER="/media/noImage.png"
+          PLACEHOLDER_COVER="/media/old-images/noImage.png"
 
           mkdir -p "$HUGO_ASSET_DIR" "$HUGO_STAFF_DIR" "$HUGO_CATS_DIR" "$HUGO_TAGS_DIR"
 

@@ -4,13 +4,13 @@ authors: ["Austin Hibbard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-baseball-left-with-no-coach-image1.jpg"
+cover: "/media/old-images/ths-baseball-left-with-no-coach-image1.jpg"
 draft: false
 review_required: false
 date: 2015-09-23
 ---
 
-![](/media/ths-baseball-left-with-no-coach-image1.jpg)
+![](/media/old-images/ths-baseball-left-with-no-coach-image1.jpg)
 
 All three coaches from the THS varsity baseball team “saw more opportunities at Lakota West,” athletic director, Wes Cole said.
 

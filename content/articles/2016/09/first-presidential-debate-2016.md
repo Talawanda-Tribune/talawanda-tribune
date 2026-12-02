@@ -2,7 +2,7 @@
 title: First Presidential Debate 2016
 authors:
   - Staff
-cover: "/media/first-presidential-debate-2016.jpg"
+cover: "/media/old-images/first-presidential-debate-2016.jpg"
 draft: false
 date: 2016-09-30
 ---

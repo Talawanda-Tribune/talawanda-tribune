@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["remote extracurriculars"]
-cover: "/media/ths-extraacurriculars-during-remote-learning.png"
+cover: "/media/old-images/ths-extraacurriculars-during-remote-learning.png"
 draft: false
 review_required: false
 date: 2020-12-15

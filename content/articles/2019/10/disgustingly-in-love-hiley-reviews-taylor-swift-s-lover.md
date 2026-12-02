@@ -4,7 +4,7 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/disgustingly-in-love-hiley-reviews-taylor-swift-s-lover-image1.jpg"
+cover: "/media/old-images/disgustingly-in-love-hiley-reviews-taylor-swift-s-lover-image1.jpg"
 draft: false
 review_required: false
 date: 2019-10-15
@@ -34,4 +34,4 @@ The final track on the album is “Daylight,” which is the third and final son
 
 My definitive ranking of all of Taylor Swift’s albums: *Red, Speak Now, Reputation, Fearless, Lover, Taylor Swift, 1989.*
 
-![](/media/disgustingly-in-love-hiley-reviews-taylor-swift-s-lover-image1.jpg)
+![](/media/old-images/disgustingly-in-love-hiley-reviews-taylor-swift-s-lover-image1.jpg)

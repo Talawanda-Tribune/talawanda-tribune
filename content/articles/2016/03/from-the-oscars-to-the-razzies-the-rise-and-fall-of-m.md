@@ -4,7 +4,7 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/from-the-oscars-to-the-razzies-the-rise-and-fall-of-m-night-shyamalan.jpg"
+cover: "/media/old-images/from-the-oscars-to-the-razzies-the-rise-and-fall-of-m-night-shyamalan.jpg"
 draft: false
 review_required: false
 date: 2016-03-16

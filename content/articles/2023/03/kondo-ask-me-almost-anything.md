@@ -4,7 +4,7 @@ authors: ["The Lemon"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/kondo-ask-me-almost-anything-image1.jpg"
+cover: "/media/old-images/kondo-ask-me-almost-anything-image1.jpg"
 draft: false
 review_required: false
 date: 2023-03-21
@@ -12,7 +12,7 @@ date: 2023-03-21
 
 If you aren’t living under a rock, you’ve probably heard of Kondo the dog. Nobody really knows where Kondo came from; it appears as if he just spawned in one day. I’m sure you have wondered at some point what goes on inside that seemingly empty head of his. Look no further, because we just asked Kondo 10 questions that revealed so much about the mysterious canine. His responses may or may not surprise you.
 
-![](/media/kondo-ask-me-almost-anything-image1.jpg)
+![](/media/old-images/kondo-ask-me-almost-anything-image1.jpg)
 
 **What is your favorite part of the school?** I really like the secret tunnel I’ve been digging for the past year.
 

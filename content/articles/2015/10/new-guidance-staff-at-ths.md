@@ -4,7 +4,7 @@ authors: ["Tyler Rothert"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/new-guidance-staff-at-ths-image3.jpg"
+cover: "/media/old-images/new-guidance-staff-at-ths-image3.jpg"
 draft: false
 review_required: false
 date: 2015-10-01
@@ -14,7 +14,7 @@ Talawanda has recently undergone change: teachers, athletic coaching, students, 
 
 Two of the counselors from last year retired, while the other counselor moved. The start of the 2015-2016 school year started with three brand new counselors: Scott Davie, Linda Stanger, and Savannah Schwegman.
 
-![](/media/new-guidance-staff-at-ths-image3.jpg)
+![](/media/old-images/new-guidance-staff-at-ths-image3.jpg)
 
 New counselor Scott Davie.
 
@@ -24,7 +24,7 @@ Davie went to high school in Brookville, PA and he earned a bachelor’s degree 
 
 Davie said he believes life should be fun, and students should find what the love. “Work should be enjoyable and that we all need to find a good laugh,” he said.
 
-> ![](/media/new-guidance-staff-at-ths-image1.jpg)
+> ![](/media/old-images/new-guidance-staff-at-ths-image1.jpg)
 >
 > Linda Stanger is the counselor for students with last names starting with H through O.
 
@@ -34,7 +34,7 @@ Stanger said she decided to work at Talawanda because she “wanted to experienc
 
 Savannah Schwegman graduated from Talawanda in 2008. She said she “supports students and staff in their personal, social, academic and career development needs.” If you ask what counselors do, she will say “we drink a lot of coffee.”
 
-![](/media/new-guidance-staff-at-ths-image2.jpg)
+![](/media/old-images/new-guidance-staff-at-ths-image2.jpg)
 
 Counselor Savannah Schwegman graduated from Talawanda in 2008.
 

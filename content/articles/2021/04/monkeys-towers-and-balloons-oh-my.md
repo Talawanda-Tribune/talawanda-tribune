@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/monkeys-towers-and-balloons-oh-my.png"
+cover: "/media/old-images/monkeys-towers-and-balloons-oh-my.png"
 draft: false
 review_required: false
 date: 2021-04-06

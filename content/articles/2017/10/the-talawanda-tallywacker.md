@@ -4,7 +4,7 @@ authors: ["Cassady Edwards"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-talawanda-tallywacker-image2.jpg"
+cover: "/media/old-images/the-talawanda-tallywacker-image2.jpg"
 draft: false
 review_required: false
 date: 2017-10-25
@@ -19,13 +19,13 @@ When you think about electoral fraud, you think about far off countries with cor
 Nothing is more treasured to a high school senior than their class superiority, and senior incentive; so as you can imagine, spirit week was life or death for Talawanda seniors this year as incentive lies on a dangerous line of uncertainty. This year was the first in Talawanda Spirit Week history that the seniors have been defeated, and with a basic knowledge of trends anyone can see that there’s something Tala-Wacky going on. So what’s different this year? Is it the ability of the senior class? Or is it something…. more maniacal?
 
 Pictured below is a surveillance image of the suspect trying to hide behind an innocent passerby:  
-![](/media/the-talawanda-tallywacker-image2.jpg)
+![](/media/old-images/the-talawanda-tallywacker-image2.jpg)
 
 Further photographic evidence surfaced as I searched deeper. There was even a written mockery targeting The Tribune when we started to ask questions:  
-![](/media/the-talawanda-tallywacker-image1.jpg)
+![](/media/old-images/the-talawanda-tallywacker-image1.jpg)
 
 At Talawanda, we value democracy. The red white and blue of our very emblem shines into the values of the district, and I feel that it is my duty to bring attention to the fact that we are being cheated. Cheated and scammed out of not only our freedom, but our class pride. We will not be silent, and we shouldn’t be until this wrong has been made right. The spirit week tallies were whacked and it was intentional. You deserve to know the truth, and together, we can expose this rigger and all of the pain sh-they have caused.
 
 Tweet anything you see or hear that will help us find the truth to @THStribune with the hashtag \#talawandatallywacker.
 
-![](/media/the-talawanda-tallywacker-image3.png)
+![](/media/old-images/the-talawanda-tallywacker-image3.png)

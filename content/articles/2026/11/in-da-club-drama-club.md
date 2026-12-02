@@ -9,7 +9,7 @@ categories:
   - Entertainment
 tags:
   - Drama
-cover: /media/in-da-club-drama.jpg
+cover: /media/old-images/in-da-club-drama.jpg
 draft: false
 date: 2026-11-30
 ---
@@ -49,6 +49,6 @@ Emma Ellison: Chaos, mythology, scrap that actually, rinse the children (that’
 
 Isabella Snyder: A weirdly funny psychotic episode :)
 
-![](/media/in-da-club-drama.jpg)
+![](/media/old-images/in-da-club-drama.jpg)
 
 A sneak peak of the skeleton of the set. The actors use stand-in props and set pieces until the tech crew finishes the platforms, pillars, and props.

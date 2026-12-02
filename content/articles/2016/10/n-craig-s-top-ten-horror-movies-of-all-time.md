@@ -2,7 +2,7 @@
 title: N. Craig's Top Ten Horror Movies of All Time
 authors:
   - NIK CRAIG
-cover: "/media/n-craig-s-top-ten-horror-movies-of-all.jpg"
+cover: "/media/old-images/n-craig-s-top-ten-horror-movies-of-all.jpg"
 draft: false
 date: 2016-10-26
 ---

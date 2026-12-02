@@ -4,13 +4,13 @@ authors: ["Ben LaFever"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-tesla-model-s-style-economy-power-image5.jpg"
+cover: "/media/old-images/the-tesla-model-s-style-economy-power-image5.jpg"
 draft: false
 review_required: false
 date: 2015-02-17
 ---
 
-![](/media/the-tesla-model-s-style-economy-power-image5.jpg)
+![](/media/old-images/the-tesla-model-s-style-economy-power-image5.jpg)
 
 Since 2003, the Tesla Motor Company has been designing and producing purely electric cars. With advances in battery technology and electric motors, the company has been able to flourish the electric car from a tasteless eco-box that could only drive for fifty miles, into a sleek and modern luxury car that is capable of driving across the United States without issue.
 
@@ -20,7 +20,7 @@ In years past, when one pictured an electric car, they saw a Prius-esque machine
 
 The Model S is a completely new design, featuring clean and modern lines, contrasted by vibrant color options and beautiful interior design. When you step near the vehicle, it detects the presence of the key in your pocket and produces the receding door handles which sink into the body for better aerodynamics. As you place yourself in the perforated napa leather seats, you notice a fully glass roof with a sunroof that can be set to open a specific percentage. There is also tasteful integration of chrome and walnut trim, along with ergonomically designed storage compartments.
 
-![](/media/the-tesla-model-s-style-economy-power-image3.jpg)
+![](/media/old-images/the-tesla-model-s-style-economy-power-image3.jpg)
 
 Tesla Model S front storage space.
 
@@ -30,7 +30,7 @@ There are so many subliminal styling accents that make this vehicle sleek but pr
 
 **The Technology**
 
-![](/media/the-tesla-model-s-style-economy-power-image4.jpg)
+![](/media/old-images/the-tesla-model-s-style-economy-power-image4.jpg)
 
 State-of-the-art console controls.
 
@@ -38,7 +38,7 @@ After being up close and personal with a Tesla Model S, I have learned a lot abo
 
 The most notable feature of the automobile, however, is the integration of Mercedes-Benz’s driving assist program. Because this car was designed in tandem with the new generation of the top-of-the-line Mercedes-Benz S-Class, the Model S features many of the same styling cues and tech features that are found in an S-Class, the most major being the driving assist program.
 
-![](/media/the-tesla-model-s-style-economy-power-image1.jpg)This highly advanced system utilizes several radar sensors, as well as cameras, surrounding the car in order to keep the vehicle from drifting out of its lane. These various radar systems are also used to lock onto a car that is ahead of you, so when it speeds up, you speed up, and vice-versa. These features allow for an effective autopilot system, so long as the person in front of you is travelling to the same destination as you.
+![](/media/old-images/the-tesla-model-s-style-economy-power-image1.jpg)This highly advanced system utilizes several radar sensors, as well as cameras, surrounding the car in order to keep the vehicle from drifting out of its lane. These various radar systems are also used to lock onto a car that is ahead of you, so when it speeds up, you speed up, and vice-versa. These features allow for an effective autopilot system, so long as the person in front of you is travelling to the same destination as you.
 
 **The Power**
 
@@ -58,7 +58,7 @@ One of the main concerns with buyer of a Tesla is that it will run out of juice 
 
 While most of this was true in the old days, the new electric car is here to put all those concerns to rest. Tesla supplies several different adapter cords that connect to any type of outlet, allowing for faster charging as the power outlet allows for more energy. However, plugging the car into an average three-pronged socket at your house is going to take a long time, as those were designed to power desk lamps, not cars.
 
-> ![](/media/the-tesla-model-s-style-economy-power-image2.jpg)
+> ![](/media/old-images/the-tesla-model-s-style-economy-power-image2.jpg)
 >
 > The Tesla’s sleek charging connector fits perfectly into the contour of its taillight.
 

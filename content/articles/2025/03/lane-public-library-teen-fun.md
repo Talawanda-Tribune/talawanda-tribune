@@ -4,7 +4,7 @@ authors: ["Alayna Dallman"]
 nickname: ""
 categories: [""]
 tags: 
-cover: "/media/lane-library-teen-fun.png"
+cover: "/media/old-images/lane-library-teen-fun.png"
 draft: false
 date: 2025-03-11
 ---

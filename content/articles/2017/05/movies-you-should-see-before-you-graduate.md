@@ -4,13 +4,13 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/movies-you-should-see-before-you-graduate-image1.jpg"
+cover: "/media/old-images/movies-you-should-see-before-you-graduate-image1.jpg"
 draft: false
 review_required: false
 date: 2017-05-12
 ---
 
-![](/media/movies-you-should-see-before-you-graduate-image1.jpg)With summer coming up and plenty of time to watch movies, “The Tribune” asked your teachers what films they thought students should see before they graduate high school and here are their recommendations:
+![](/media/old-images/movies-you-should-see-before-you-graduate-image1.jpg)With summer coming up and plenty of time to watch movies, “The Tribune” asked your teachers what films they thought students should see before they graduate high school and here are their recommendations:
 
 “The Good, the Bad, and the Ugly” (1966) recommended by Mr. Maynard
 

@@ -4,7 +4,7 @@ authors: ["Austin Hibbard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/donald-trump-named-victor.png"
+cover: "/media/old-images/donald-trump-named-victor.png"
 draft: false
 review_required: false
 date: 2016-11-10

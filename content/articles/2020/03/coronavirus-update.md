@@ -4,7 +4,7 @@ authors: ["Rita Barclay-Hart", "Eliot Berberich"]
 nickname: ""
 categories: ["Local", "National & Global", "News", "School"]
 tags: ["coronavirus"]
-cover: "/media/coronavirus-update.jpg"
+cover: "/media/old-images/coronavirus-update.jpg"
 draft: false
 review_required: false
 date: 2020-03-12

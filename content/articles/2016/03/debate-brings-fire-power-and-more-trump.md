@@ -4,13 +4,13 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/debate-brings-fire-power-and-more-trump-image1.jpg"
+cover: "/media/old-images/debate-brings-fire-power-and-more-trump-image1.jpg"
 draft: false
 review_required: false
 date: 2016-03-04
 ---
 
-![](/media/debate-brings-fire-power-and-more-trump-image1.jpg)
+![](/media/old-images/debate-brings-fire-power-and-more-trump-image1.jpg)
 
 Image from cnn.com
 

@@ -4,7 +4,7 @@ authors: ["Chris Mock", "Courtney Stone", "Laurel Tilton"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/senior-vs-school-prank-week-2014.jpg"
+cover: "/media/old-images/senior-vs-school-prank-week-2014.jpg"
 draft: false
 review_required: false
 date: 2014-05-21

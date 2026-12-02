@@ -4,15 +4,15 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image1.jpg"
+cover: "/media/old-images/pearl-jam-performs-three-hour-show-in-lexington-ky-image1.jpg"
 draft: false
 review_required: false
 date: 2016-04-28
 ---
 
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image1.jpg)
+![](/media/old-images/pearl-jam-performs-three-hour-show-in-lexington-ky-image1.jpg)
 
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image14.jpg)
+![](/media/old-images/pearl-jam-performs-three-hour-show-in-lexington-ky-image14.jpg)
 
 LEXINGTON, KY —Pearl Jam may not get as much radio play as they used to, but their concerts rival those of rock legends.
 
@@ -32,30 +32,4 @@ Perhaps the most memorable song from the last set was a powerful rendition of �
 
 And, while the band isn’t in heavy rotation on the airwaves, this show proves the band hasn’t stopped moving and their music is as powerful as ever.
 
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image6.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image11.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image8.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image3.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image12.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image5.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image7.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image9.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image15.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image16.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image4.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image2.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image13.jpg)
-
-![](/media/pearl-jam-performs-three-hour-show-in-lexington-ky-image10.jpg)
+{{< photostory src=/media/pearl-jam-performs-three-hour-show-in-lexington-ky/ >}}

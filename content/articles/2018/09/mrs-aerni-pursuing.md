@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/mrs-aerni-pursuing-image1.jpg"
+cover: "/media/old-images/mrs-aerni-pursuing-image1.jpg"
 draft: false
 review_required: false
 date: 2018-09-21
@@ -62,4 +62,4 @@ Mrs. Aerni just got her principal’s license after taking graduate classes and 
 
 And if that ever happens, hopefully the adjustment will be just as smooth as the one from sprinters to milers.
 
-![](/media/mrs-aerni-pursuing-image1.jpg)Coach Aerni and members of her team take a selfie. Courtesy of MK Huddleston.
+![](/media/old-images/mrs-aerni-pursuing-image1.jpg)Coach Aerni and members of her team take a selfie. Courtesy of MK Huddleston.

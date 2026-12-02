@@ -4,13 +4,13 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/wake-up-image1.jpg"
+cover: "/media/old-images/wake-up-image1.jpg"
 draft: false
 review_required: false
 date: 2014-04-22
 ---
 
-![](/media/wake-up-image1.jpg)For the first date I ever went on with the woman who would become my wife, I made a mix CD. Included was “Wake Up,” a standout song from Arcade Fire’s first album, Funeral. She loved it (and the other stuff on the mix, but mainly that song).
+![](/media/old-images/wake-up-image1.jpg)For the first date I ever went on with the woman who would become my wife, I made a mix CD. Included was “Wake Up,” a standout song from Arcade Fire’s first album, Funeral. She loved it (and the other stuff on the mix, but mainly that song).
 
 A month later Arcade Fire released their second album, Neon Bible, a veritable step in a new, exciting direction for the band. The music on that album was big, full of sweeping melodic hooks and layered instrumentation. That Spring, as we listened to the music on Neon Bible, we fell in love with Arcade Fire…and with each other.
 

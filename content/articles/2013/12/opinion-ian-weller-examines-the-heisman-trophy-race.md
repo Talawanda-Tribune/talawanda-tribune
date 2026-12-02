@@ -4,7 +4,7 @@ authors: ["admin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/opinion-ian-weller-examines-the-heisman-trophy-race.jpg"
+cover: "/media/old-images/opinion-ian-weller-examines-the-heisman-trophy-race.jpg"
 draft: false
 review_required: false
 date: 2013-12-12

@@ -4,13 +4,13 @@ authors: ["jansson"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image2.jpg"
+cover: "/media/old-images/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image2.jpg"
 draft: false
 review_required: false
 date: 2013-11-15
 ---
 
-![](/media/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image2.jpg)
+![](/media/old-images/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image2.jpg)
 
 Talawanda High School has recently made a switch from Coke to Pepsi products.
 
@@ -18,7 +18,7 @@ The contents of the vending machines, as well as the drinks available at lunch, 
 
 Math teacher Greg Cawein said that he was disappointed with the switch from Coke to Pepsi products. ”I used to use the vending machine every day,” he said. “I don’t anymore.”
 
-![](/media/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image3.jpg)
+![](/media/old-images/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image3.jpg)
 
 Cawein said that he was also confused with the fact that no one checked with the consumers before the Coke products disappeared. “The decision was made only based on money, without anyone checking with us,” he said.
 
@@ -30,4 +30,4 @@ Cafeteria worker Cathy Ezsol said the switch has not affected the sale of differ
 
 Whether Talawanda students and staff like it or not, the switch from Coke to Pepsi is here for the foreseeable future.
 
-![](/media/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image1.jpg)
+![](/media/old-images/switch-from-coke-to-pepsi-products-receives-mixed-reviews-image1.jpg)

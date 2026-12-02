@@ -4,13 +4,13 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/darian-bolin-s-top-15-albums-of-2015-image1.jpg"
+cover: "/media/old-images/darian-bolin-s-top-15-albums-of-2015-image1.jpg"
 draft: false
 review_required: false
 date: 2015-12-18
 ---
 
-![](/media/darian-bolin-s-top-15-albums-of-2015-image1.jpg)
+![](/media/old-images/darian-bolin-s-top-15-albums-of-2015-image1.jpg)
 
 15 – **Yeezer** – orig. by Kanye West and Weezer; remixed by Chuckie Nuggets
 

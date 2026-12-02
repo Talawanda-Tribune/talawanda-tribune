@@ -4,7 +4,7 @@ authors: ["Shr-Hua Moore"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/fifteen-seconds-of-fame-image1.jpg"
+cover: "/media/old-images/fifteen-seconds-of-fame-image1.jpg"
 draft: false
 review_required: false
 date: 2019-10-15
@@ -32,6 +32,6 @@ This highlights an interesting trend in Tiktoks: in order to be famous, one has 
 
 Tiktok has been blowing up around the high school, and for good reason. From watching funny dog videos to making your own content, this app has transformed how people can express themselves through media while also fulfilling Andy Warhol’s prediction all those years ago. Even if you don’t have the app yet, all hope is not lost — there’s still time to ride this trend, and have fun with it. Who knows, maybe you will be the next Hunter Hoefker! However, we do know this — Tiktok is here to stay, and it’s showing no sign of slowing down at THS.
 
-![](/media/fifteen-seconds-of-fame-image1.jpg)
+![](/media/old-images/fifteen-seconds-of-fame-image1.jpg)
 
 TikTok Legend Hunter Hoefker.

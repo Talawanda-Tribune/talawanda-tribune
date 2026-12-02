@@ -4,7 +4,7 @@ authors: ["Liv McGownd"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/lets-bereal.png"
+cover: "/media/old-images/lets-bereal.png"
 draft: false
 review_required: false
 date: 2022-11-01

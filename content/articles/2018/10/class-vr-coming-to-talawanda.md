@@ -4,7 +4,7 @@ authors: ["LOGAN MURRAY"]
 nickname: ""
 categories: ["News", "School", "Technology"]
 tags: ["virtual reality"]
-cover: "/media/class-vr-coming-to-talawanda-image4.jpg"
+cover: "/media/old-images/class-vr-coming-to-talawanda-image4.jpg"
 draft: false
 review_required: false
 date: 2018-10-07
@@ -16,26 +16,26 @@ Possibly the biggest thing with the headsets is the use in the classroom, which 
 
 Another big thing is what is needed to use the headsets. The Chromebook waiver will cover the headsets according to Mr.Yuva, but he also warned that you should sit down when you use it so that you do not accidentally hurt yourself or someone else. More safety warnings were that you should only use them for short periods of time or you could feel sick. Also, they could be hard to use with glasses and you cannot move the VR by moving in real life. You can, however, use a thumbs-up to confirm things in the main menu or by pressing a button on the side of the headset.
 
-![](/media/class-vr-coming-to-talawanda-image4.jpg)
+![](/media/old-images/class-vr-coming-to-talawanda-image4.jpg)
 
 VR Headset on top of teacher guide. Notice cushioning for comfort.
 
-![](/media/class-vr-coming-to-talawanda-image3.jpg)
+![](/media/old-images/class-vr-coming-to-talawanda-image3.jpg)
 
 Ms. Ruther tries the new VR headset during an early release Wednesday teacher training.
 
-![](/media/class-vr-coming-to-talawanda-image5.jpg)
+![](/media/old-images/class-vr-coming-to-talawanda-image5.jpg)
 
 Ms. Raynold also tries the new tech.
 
-![](/media/class-vr-coming-to-talawanda-image6.jpg)
+![](/media/old-images/class-vr-coming-to-talawanda-image6.jpg)
 
 Waxy says “Whoa” when watching a shark swim by in 360 view.
 
-![](/media/class-vr-coming-to-talawanda-image1.jpg)
+![](/media/old-images/class-vr-coming-to-talawanda-image1.jpg)
 
 Tribune reporter Logan gives the thumbs-up to choose a VR experience to view.
 
-![](/media/class-vr-coming-to-talawanda-image2.jpg)
+![](/media/old-images/class-vr-coming-to-talawanda-image2.jpg)
 
 The headsets come in a portable box for classroom use.

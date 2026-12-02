@@ -4,7 +4,7 @@ authors: ["Dylan Hacker", "Logan Vaughn"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/should-college-football-playoffs-remain-at-four-teams.jpg"
+cover: "/media/old-images/should-college-football-playoffs-remain-at-four-teams.jpg"
 draft: false
 review_required: false
 date: 2016-12-21

@@ -4,7 +4,7 @@ authors: ["Logan Murray"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/top-10-weirdest-things-students-have-been-caught-doing-on-zoom.png"
+cover: "/media/old-images/top-10-weirdest-things-students-have-been-caught-doing-on-zoom.png"
 draft: false
 review_required: false
 date: 2020-09-26

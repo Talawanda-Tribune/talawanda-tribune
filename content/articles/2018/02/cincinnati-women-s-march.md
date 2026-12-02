@@ -4,7 +4,7 @@ authors: ["Rita Barclay Hart"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/cincinnati-women-s-march-image1.jpg"
+cover: "/media/old-images/cincinnati-women-s-march-image1.jpg"
 draft: false
 review_required: false
 date: 2018-02-12
@@ -16,4 +16,4 @@ On January 21, 2017 the Women’s March took place. This was a gathering of prot
 
 The 2018 Women’s March in Cincinnati, Ohio had an estimated 10,000 – 15,000 people. The march started outside the National Underground Railroad Freedom Center, making a loop around the surrounding roads and highways to end where the march started. People carried signs such as “You lie, You hate, You collude, We vote,” “Disarm Hate,” and “Power to the polls.” Other signs were much more locally oriented, such as “Fiona is a Feminist” (Fiona is the young hippo to be recently born in the Cincinnati Zoo). The organizers of the march pushed to get a specific emphasis on voting in the upcoming midterm elections in 2018, pushing for both democratic and diverse candidates, as well as the advocating of issues such as Women’s Rights, immigration rights, Black Lives Matter, LGBTQ+ rights, disability rights, science, the environment, and many other issues.
 
-There were several Talawanda students at the march, including several people from the Diversity Club. When asked about the march and Talawanda role in these issues that we face, Ella Messner, a Talawanda Sophomore and a member of Diversity Club said, “Some of the members of Diversity did come to the Women’s March. Diversity came to the march because we think women’s rights are an important issue. Going to marches and taking an activist stance allows us to show our support and spread the word about our club. Talawanda Diversity Club stands for women’s rights and the rights of POC and LGBTQ people, and we went to the women’s march this year and last year to stand up for those minority groups.”![](/media/cincinnati-women-s-march-image1.jpg)
+There were several Talawanda students at the march, including several people from the Diversity Club. When asked about the march and Talawanda role in these issues that we face, Ella Messner, a Talawanda Sophomore and a member of Diversity Club said, “Some of the members of Diversity did come to the Women’s March. Diversity came to the march because we think women’s rights are an important issue. Going to marches and taking an activist stance allows us to show our support and spread the word about our club. Talawanda Diversity Club stands for women’s rights and the rights of POC and LGBTQ people, and we went to the women’s march this year and last year to stand up for those minority groups.”![](/media/old-images/cincinnati-women-s-march-image1.jpg)

@@ -4,7 +4,7 @@ authors: ["JEAN R. PATEMAN"]
 nickname: ""
 categories: ["News", "School"]
 tags: []
-cover: "/media/the-braves-debate-an-update.jpg"
+cover: "/media/old-images/the-braves-debate-an-update.jpg"
 draft: false
 review_required: false
 date: 2018-11-01

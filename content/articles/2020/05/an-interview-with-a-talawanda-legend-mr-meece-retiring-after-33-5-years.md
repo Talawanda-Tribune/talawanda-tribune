@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["Mr. Meece"]
-cover: "/media/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png"
+cover: "/media/old-images/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png"
 draft: false
 review_required: false
 date: 2020-05-05
@@ -36,7 +36,7 @@ As Mr. Meece is retiring at the end of this (rather strange) school year, those 
 
 ***Do you have a favorite unit or specific topic to teach?***
 
-**Mr. Meece:** *Not really… the current unit is usually my favorite.* ![](/media/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png)
+**Mr. Meece:** *Not really… the current unit is usually my favorite.* ![](/media/old-images/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png)
 
 ***How has teaching changed over the years?***
 
@@ -44,7 +44,7 @@ As Mr. Meece is retiring at the end of this (rather strange) school year, those 
 
 *Technology has probably been the biggest change for me. When I first started teaching, there was NO graphing calculator. I saw the first graphing calculator, probably my second year of teaching. We purchased a couple of classroom sets and only used it sparingly. The graphing calculator and the use of it have come a long way. Smart boards, Clever Touch, Google, email, Progress book… all of these items have improved the way things happen in a classroom.*
 
-*Progress book, for example… students and parents can see their grade every hour, if they desire – and some do* ![](/media/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png) *When I was in school, I had a “feel” of what my grade was, but until the report card came out, I really didn’t know.*
+*Progress book, for example… students and parents can see their grade every hour, if they desire – and some do* ![](/media/old-images/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png) *When I was in school, I had a “feel” of what my grade was, but until the report card came out, I really didn’t know.*
 
 *Another change is the amount of information we know about our students. We, as a staff, really try to meet the needs of all of our students. That wasn’t always the case. For me, I’ve ALWAYS tried to get to know my students. When school starts, I try to have everyone’s name by the third day. I believe it sets a great tone that you (my student) are important to me. Sometimes kids are amazed… They will come in on the second or third day and I’ll say, “Good morning, \_\_\_\_” Sometimes, they respond with, “I can’t believe you know my name already.”*
 
@@ -60,7 +60,7 @@ As Mr. Meece is retiring at the end of this (rather strange) school year, those 
 
 ***What does it mean to be retiring during this time in particular?***
 
-**Mr. Meece:** *It means I’ve picked the right time to retire…* ![](/media/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png) *School is going to change next year. No one knows how or to what degree, but things are going to change. Honestly, I’m not interested in deciding what that looks like. Losing my wife almost two years ago took a lot out of me. It’s made me realize that life is short and that you have to take advantage of things while you can because you aren’t promised tomorrow and life can change on a moment’s notice. Think back to Monday, March 9. I (and probably, we) never ever thought about school closing. And boom, we are shut down on Friday, never to return for the year. How quickly did that all happen? How crazy is it?*
+**Mr. Meece:** *It means I’ve picked the right time to retire…* ![](/media/old-images/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image3.png) *School is going to change next year. No one knows how or to what degree, but things are going to change. Honestly, I’m not interested in deciding what that looks like. Losing my wife almost two years ago took a lot out of me. It’s made me realize that life is short and that you have to take advantage of things while you can because you aren’t promised tomorrow and life can change on a moment’s notice. Think back to Monday, March 9. I (and probably, we) never ever thought about school closing. And boom, we are shut down on Friday, never to return for the year. How quickly did that all happen? How crazy is it?*
 
 *I’m young, I’m healthy, and I have things I want to do. I’ve put in my time. I’ve met with a financial guy who told me I could afford to live my life if I retire. Therefore, I’m going. I also want to leave while my reputation is good. I don’t want to overstay my welcome… I don’t want to be the guy that people point to and say – it’s time for him to go.*
 
@@ -72,6 +72,6 @@ I feel that I can speak for the Talawanda student body when I say that Mr. Meece
 
 Here’s to 33.5 remarkable years. **Congratulations Mr. Meece!**
 
-![](/media/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image4.jpg)
+![](/media/old-images/an-interview-with-a-talawanda-legend-mr-meece-retiring-after-33-5-years-image4.jpg)
 
 Mr. Meece posing with J. Richter and a picture that Richter drew of him.

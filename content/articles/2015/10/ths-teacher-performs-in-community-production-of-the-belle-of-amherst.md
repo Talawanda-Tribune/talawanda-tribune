@@ -4,13 +4,13 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image2.jpg"
+cover: "/media/old-images/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image2.jpg"
 draft: false
 review_required: false
 date: 2015-10-27
 ---
 
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image2.jpg)
+![](/media/old-images/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image2.jpg)
 
 Talawanda High School English teacher Clare Squance performed as Emily Dickinson in *The Belle of Amherst* at the Oxford Community Arts Center this past weekend. The show, written by William Luce and based on the life and work of poet Emily Dickinson, is a one-woman performance that incorporates her poetry with glimpses into the poet’s past.
 
@@ -24,18 +24,6 @@ After the play’s run this past weekend, Squance said she felt pleased with her
 
 See photos from her performance below:
 
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image3.jpg)
-
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image8.jpg)
-
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image7.jpg)
-
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image1.jpg)
-
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image4.jpg)
-
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image5.jpg)
-
-![](/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst-image6.jpg)
+{{< photostory src=/media/ths-teacher-performs-in-community-production-of-the-belle-of-amherst/ >}}
 
 [^1]: Updated 2.15.25 and broken links removed

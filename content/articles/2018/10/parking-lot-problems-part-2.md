@@ -4,7 +4,7 @@ authors: ["ALYSSA SMITH"]
 nickname: ""
 categories: ["News", "School"]
 tags: []
-cover: "/media/parking-lot-problems-part-2-image1.jpg"
+cover: "/media/old-images/parking-lot-problems-part-2-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-18
@@ -40,4 +40,4 @@ He even tells us how they had poured concrete where grass use to be because stud
 
 Then when I asked about why students don’t often see Talawanda staff out watching the parking lot his answer was: “There are only four Talawanda staff that can do that, teachers by contract do not have to do that, I can’t assign them to. Teachers come to teach not control parking lots. We have limited duties we can give teachers.” Though he mentioned that teachers could volunteer to do these things and that many teachers volunteered to work the student drop off at the beginning of the year due to some traffic issues.
 
-![](/media/parking-lot-problems-part-2-image1.jpg)
+![](/media/old-images/parking-lot-problems-part-2-image1.jpg)

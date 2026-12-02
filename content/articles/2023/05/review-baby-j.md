@@ -4,13 +4,13 @@ authors: ["Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-baby-j-image1.jpg"
+cover: "/media/old-images/review-baby-j-image1.jpg"
 draft: false
 review_required: false
 date: 2023-05-12
 ---
 
-![](/media/review-baby-j-image1.jpg)
+![](/media/old-images/review-baby-j-image1.jpg)
 
 Photo Credit: Netflix
 

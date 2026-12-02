@@ -4,7 +4,7 @@ authors: ["Lauren Dysert"]
 nickname: ""
 categories: ["Music"]
 tags: ["Spotify"]
-cover: "/media/spotify-wrapped-2024-image2.png"
+cover: "/media/old-images/spotify-wrapped-2024-image2.png"
 draft: false
 date: 2024-12-16
 ---
@@ -21,11 +21,11 @@ Spotify, besides being popular all over the world, is particularly popular among
 
 **Top Genres**
 
-![](/media/spotify-wrapped-2024-image2.png)
+![](/media/old-images/spotify-wrapped-2024-image2.png)
 
 **Minutes Listened**
 
-![](/media/spotify-wrapped-2024-image1.png)
+![](/media/old-images/spotify-wrapped-2024-image1.png)
 
 Aside from these general statistics, here are some anecdotes that caught our attention:
 

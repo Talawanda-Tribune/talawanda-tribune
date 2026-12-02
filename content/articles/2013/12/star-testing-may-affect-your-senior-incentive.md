@@ -4,7 +4,7 @@ authors: ["Connor Yezierski"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/star-testing-may-affect-your-senior-incentive.png"
+cover: "/media/old-images/star-testing-may-affect-your-senior-incentive.png"
 draft: false
 review_required: false
 date: 2013-12-13

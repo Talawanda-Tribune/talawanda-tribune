@@ -4,7 +4,7 @@ authors: ["Dylan Hacker", "Austin Hibbard", "Logan Vaughn"]
 nickname: ""
 categories: ["Entertainment"]
 tags: []
-cover: "/media/illuminati-card-game-predicting-the-future-image1.jpg"
+cover: "/media/old-images/illuminati-card-game-predicting-the-future-image1.jpg"
 draft: false
 review_required: false
 date: 2016-12-01
@@ -16,10 +16,10 @@ Melody White, a Steve Jackson Gaming warehouse representative, verified that the
 
 Two of the game’s cards, titled “Terrorist Nuke” and “Pentagon” show resemblance to the attacks on the World Trade Center in 2001.
 
-![](/media/illuminati-card-game-predicting-the-future-image1.jpg)
+![](/media/old-images/illuminati-card-game-predicting-the-future-image1.jpg)
 
 This card, titled “Oil Spill,” may relate to the BP oil spill that took place in The Gulf of Mexico.
 
-![](/media/illuminati-card-game-predicting-the-future-image2.png)
+![](/media/old-images/illuminati-card-game-predicting-the-future-image2.png)
 
 The game is available on Steve Jackson’s Gaming website for purchase at a price of \$34.95. Beware of some of the cards that you see–it may be a subliminal message for the future, or maybe, just maybe, it’s a hoax.

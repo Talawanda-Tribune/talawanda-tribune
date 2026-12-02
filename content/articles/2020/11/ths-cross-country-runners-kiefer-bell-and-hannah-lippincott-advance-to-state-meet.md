@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["cross country"]
-cover: "/media/ths-cross-country-runners-kiefer-bell-and-hannah-lippincott-advance-to-state-meet-image2.jpg"
+cover: "/media/old-images/ths-cross-country-runners-kiefer-bell-and-hannah-lippincott-advance-to-state-meet-image2.jpg"
 draft: false
 review_required: false
 date: 2020-11-06
@@ -47,7 +47,7 @@ They have both won the SWOC Meet the last two years and earned Runner of the Yea
 
 **Q & A with State Qualifier Kiefer Bell**
 
-![](/media/ths-cross-country-runners-kiefer-bell-and-hannah-lippincott-advance-to-state-meet-image2.jpg)
+![](/media/old-images/ths-cross-country-runners-kiefer-bell-and-hannah-lippincott-advance-to-state-meet-image2.jpg)
 
 ###### **Kiefer Bell. Photo Credit: Wes Cole**
 
@@ -63,7 +63,7 @@ They have both won the SWOC Meet the last two years and earned Runner of the Yea
 
 **Q & A with State Qualifier Hannah Lippincott**
 
-![](/media/ths-cross-country-runners-kiefer-bell-and-hannah-lippincott-advance-to-state-meet-image1.jpg)
+![](/media/old-images/ths-cross-country-runners-kiefer-bell-and-hannah-lippincott-advance-to-state-meet-image1.jpg)
 
 ###### **Hannah Lippincott. Photo Credit: Wes Cole**
 

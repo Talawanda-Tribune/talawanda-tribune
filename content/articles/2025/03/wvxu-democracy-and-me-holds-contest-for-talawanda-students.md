@@ -4,18 +4,18 @@ authors: ["waxy"]
 nickname: ""
 categories: ["School"]
 tags: ["Contest"]
-cover: "/media/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image1.png"
+cover: "/media/old-images/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image1.png"
 draft: false
 date: 2025-03-17
 ---
 
-![](/media/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image1.png)
+![](/media/old-images/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image1.png)
 
 Oxford, OH--On Thursday, Mar. 13, 2025, [Kahvah Whittaker](https://cinradio.org/kahvah-whittaker-program-coordinator/), Program Coordinator for WVXU Public Radio’s [Democracy & Me](https://www.democracyandme.org/) and Classics for Kids Programs, visited Talawanda High School to announce this year’s Democracy & Me Student Voices Contest.
 
 Thirty THS students were present in the THS Media Center as Ms. Whittaker explained the purpose of Democracy and Me which includes community outreach, collaboration, and civic engagement. The program provides resources to students and teachers grades 6 through college and focuses on fostering an engaged citizenry.
 
-![](/media/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image2.jpg)
+![](/media/old-images/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image2.jpg)
 
 Ms. Whittaker explains the purpose of Dem & Me to THS Students
 
@@ -63,4 +63,4 @@ One Additional \$500 Judge’s Choice Prize
 
 The Democracy & Me Program is fully sponsored by the [Charles H. Dater Foundation](http://daterfoundation.org/) and “empowers students, supports teachers, and helps build citizens.”
 
-![](/media/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image3.jpg)
+![](/media/old-images/wvxu-democracy-and-me-holds-contest-for-talawanda-students-image3.jpg)

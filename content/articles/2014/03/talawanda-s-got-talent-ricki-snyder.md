@@ -4,13 +4,13 @@ authors: ["courtneystone"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-s-got-talent-ricki-snyder-image1.jpg"
+cover: "/media/old-images/talawanda-s-got-talent-ricki-snyder-image1.jpg"
 draft: false
 review_required: false
 date: 2014-03-19
 ---
 
-![](/media/talawanda-s-got-talent-ricki-snyder-image1.jpg)
+![](/media/old-images/talawanda-s-got-talent-ricki-snyder-image1.jpg)
 
 - 
 

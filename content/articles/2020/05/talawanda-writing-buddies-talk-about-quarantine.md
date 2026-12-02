@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["coronavirus", "Covid-19", "Marshall", "pandemic", "remote learning"]
-cover: "/media/talawanda-writing-buddies-talk-about-quarantine-image1.png"
+cover: "/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image1.png"
 draft: false
 review_required: false
 date: 2020-05-12
@@ -56,7 +56,7 @@ In the 2019-20 school year students in Mrs. Slattery’s fifth grade class at Ma
 
 *Dear Writing Buddy,*
 
-*I’m sorry to hear you are missing out on all those fun things, especially 5th grade graduation.* ![](/media/talawanda-writing-buddies-talk-about-quarantine-image1.png) *This stay-at-home order has had a life changing effect on all of us. Keep your head up because even though you are missing a bit of 5th grade you will have plenty of new experiences too! But congrats, you’ve graduated 5th grade, maybe not exactly how you wanted, but there are so many more doors open for you now! They’ll keep on opening too! It can be kind of a bummer to not be in school either, but at least during this time we get to focus on ourselves, and a little bit of extra sleep! I know I have been spending a lot of time outdoors. Thankful for the sun and good weather we have been having. Soaking up a lot of sun! I know as soon as this is all over, I’m going camping! I’m glad you enjoyed being my partner! Because I know I enjoyed being yours! Thank you for this experience. I’ve really enjoyed being your partner.*
+*I’m sorry to hear you are missing out on all those fun things, especially 5th grade graduation.* ![](/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image1.png) *This stay-at-home order has had a life changing effect on all of us. Keep your head up because even though you are missing a bit of 5th grade you will have plenty of new experiences too! But congrats, you’ve graduated 5th grade, maybe not exactly how you wanted, but there are so many more doors open for you now! They’ll keep on opening too! It can be kind of a bummer to not be in school either, but at least during this time we get to focus on ourselves, and a little bit of extra sleep! I know I have been spending a lot of time outdoors. Thankful for the sun and good weather we have been having. Soaking up a lot of sun! I know as soon as this is all over, I’m going camping! I’m glad you enjoyed being my partner! Because I know I enjoyed being yours! Thank you for this experience. I’ve really enjoyed being your partner.*
 
 *Sincerely,*
 
@@ -176,7 +176,7 @@ In the 2019-20 school year students in Mrs. Slattery’s fifth grade class at Ma
 
 *Glad to hear you are enjoying online learning! I am also enjoying it. I really like that I can work at my own speed, which makes school a lot faster. I’ve been missing seeing my friends at school too. It’s still fun to play games and hang out with them virtually though. Over the break I have been playing video games, baking bread and hauling firewood. Yesterday, I finished a tree house!*
 
-*Thank you for being such a good writing partner this year. Stay healthy, and congrats on graduating elementary school* ![](/media/talawanda-writing-buddies-talk-about-quarantine-image1.png)
+*Thank you for being such a good writing partner this year. Stay healthy, and congrats on graduating elementary school* ![](/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image1.png)
 
 *Sincerely,*
 
@@ -466,7 +466,7 @@ In the 2019-20 school year students in Mrs. Slattery’s fifth grade class at Ma
 
 *I also really miss my teachers, it almost feels wrong that I won’t be able to see most of them next year. It’s awesome that you are playing on your tablet and Xbox! I have been writing and reading a lot, but I’ve also been coloring and playing outside with my siblings, which has been fun. It has been so fun to talk to you these few times this year!*
 
-*I hope that you are doing good! Stay safe and healthy!* ![](/media/talawanda-writing-buddies-talk-about-quarantine-image1.png) ![](/media/talawanda-writing-buddies-talk-about-quarantine-image1.png) ![](/media/talawanda-writing-buddies-talk-about-quarantine-image1.png)
+*I hope that you are doing good! Stay safe and healthy!* ![](/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image1.png) ![](/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image1.png) ![](/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image1.png)
 
 *Sincerely,*
 
@@ -550,4 +550,4 @@ In the 2019-20 school year students in Mrs. Slattery’s fifth grade class at Ma
 
 \*\*\*
 
-![](/media/talawanda-writing-buddies-talk-about-quarantine-image6.jpg)
+![](/media/old-images/talawanda-writing-buddies-talk-about-quarantine-image6.jpg)

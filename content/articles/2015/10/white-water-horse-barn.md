@@ -4,7 +4,7 @@ authors: ["Sam Davis"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/white-water-horse-barn-image1.png"
+cover: "/media/old-images/white-water-horse-barn-image1.png"
 draft: false
 review_required: false
 date: 2015-10-20
@@ -14,7 +14,7 @@ Whitewater State Park in Liberty, IN, has camping, hiking, fishing, boating, swi
 
 Mark Chenoweth, the owner, is in his first year at Whitewater but in his sixth year of owning horses and running Hueston Woods. He has 33 horses at Whitewater and around 50 horses from both Whitewater and Hueston Woods. Chenoweth has “always loved horses and having this horse life.”
 
-![](/media/white-water-horse-barn-image1.png)
+![](/media/old-images/white-water-horse-barn-image1.png)
 
 Horses in the feeding corral
 
@@ -22,7 +22,7 @@ Although he loves horses, Chenoweth appreciates the time he has in the off seaso
 
 When hiring or taking volunteers, Chenoweth likes to make sure they have some sort of background in horses and riding so he knows that his horses and the customers will be safe. He also has his daughter and stepdaughter working there, which is helpful, he says, because “there is people he knows he can trust and get along with.” Chenoweth’s family working at the stables agree that they like having family at the stable. Haley Hubbard says that she “enjoys it because I know them so I know who I’m working around.” Danielle Chenoweth says that “It’s easier to learn how to get along with them because you lived with them all your life.”
 
-> ![](/media/white-water-horse-barn-image2.png)
+> ![](/media/old-images/white-water-horse-barn-image2.png)
 >
 > Main Office
 

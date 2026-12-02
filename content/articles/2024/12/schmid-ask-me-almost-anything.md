@@ -4,7 +4,7 @@ authors: ["Tribune Staff"]
 nickname: ""
 categories: ["Ask Me Almost Anything"]
 tags: ["Schmid"]
-cover: "/media/schmid-ask-me-almost-anything-image1.jpg"
+cover: "/media/old-images/schmid-ask-me-almost-anything-image1.jpg"
 draft: false
 date: 2024-12-05
 ---
@@ -12,7 +12,7 @@ date: 2024-12-05
 # Schmid: Ask Me Almost Anything
 
 
-![](/media/schmid-ask-me-almost-anything-image1.jpg)
+![](/media/old-images/schmid-ask-me-almost-anything-image1.jpg)
 Photo by Derek Manukian
 
 **1) Do you ever go home? Like from school, not to the place you were born.**

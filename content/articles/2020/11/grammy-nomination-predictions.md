@@ -4,7 +4,7 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: ["Arts and Entertainment"]
 tags: ["Grammy Nominations"]
-cover: "/media/grammy-nominations-predictions.png"
+cover: "/media/old-images/grammy-nominations-predictions.png"
 draft: false
 review_required: false
 date: 2020-11-12

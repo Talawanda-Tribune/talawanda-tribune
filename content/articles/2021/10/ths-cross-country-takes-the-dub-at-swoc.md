@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-cross-country-takes-the-dub-at-swoc-image1.png"
+cover: "/media/old-images/ths-cross-country-takes-the-dub-at-swoc-image1.png"
 draft: false
 review_required: false
 date: 2021-10-20
@@ -42,8 +42,8 @@ Detailed results can be found here: <http://live.finishtiming.com/meets/440013/e
 
 Our training has paid off, but for our top runners the SWOC meet was hopefully not the end of their season. “This team may go as far as the bus will take them without running out of gas :). Our goal is for both teams to qualify for the Regional Meet. The girls have made it four years in a row. The guys made it two years ago and hope to qualify again this year. Our District and Regional have the top teams in the state year after year. This makes it difficult to advance at times, but we believe we have a talented group that works hard and they will be rewarded for their efforts,” said Coach Stiver. The district meet will take place on Oct. 23 in Cedarville, Ohio.
 
-![](/media/ths-cross-country-takes-the-dub-at-swoc-image1.png)
+![](/media/old-images/ths-cross-country-takes-the-dub-at-swoc-image1.png)
 
-![](/media/ths-cross-country-takes-the-dub-at-swoc-image2.png)
+![](/media/old-images/ths-cross-country-takes-the-dub-at-swoc-image2.png)
 
 PHOTOS TAKEN BY JENN WALTER

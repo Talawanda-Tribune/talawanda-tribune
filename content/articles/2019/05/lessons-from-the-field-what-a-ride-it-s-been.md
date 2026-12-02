@@ -4,7 +4,7 @@ authors: ["PATRICK GESHAN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/lessons-from-the-field-what-a-ride-it-s-been-image1.jpg"
+cover: "/media/old-images/lessons-from-the-field-what-a-ride-it-s-been-image1.jpg"
 draft: false
 review_required: false
 date: 2019-05-13
@@ -51,4 +51,4 @@ My last day at Talawanda will be very emotional. However, it’s time to move on
 This school will always hold a place of utmost prestige in my heart. Thanks for everything Talawanda.  
   
 *Patrick Geshan hosts “The Final with Patty G” weekdays on Brave TV.  *
-![](/media/lessons-from-the-field-what-a-ride-it-s-been-image1.jpg)
+![](/media/old-images/lessons-from-the-field-what-a-ride-it-s-been-image1.jpg)

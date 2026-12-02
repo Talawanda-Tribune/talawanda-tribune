@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/miami-redhawks-approach-nchc-playoffs.png"
+cover: "/media/old-images/miami-redhawks-approach-nchc-playoffs.png"
 draft: false
 review_required: false
 date: 2016-03-01

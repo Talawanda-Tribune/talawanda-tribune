@@ -4,7 +4,7 @@ authors: ["RITA BARCLAY HART"]
 nickname: ""
 categories: ["News"]
 tags: ["Hoco"]
-cover: "/media/homecoming-week-is-here-image1.jpg"
+cover: "/media/old-images/homecoming-week-is-here-image1.jpg"
 draft: false
 review_required: false
 date: 2018-09-19
@@ -20,6 +20,6 @@ Then we have the football game. It starts at 7 p.m. on Friday night. Talawanda i
 
 Finally, to top off this week of celebration, we have the dance. It starts at 8 p.m., and the theme is “Dance by the Ocean.” According to Ashley Sammons, the Dance Coordinator: “For the dance this year, we have a new DJ and a group of seniors (including the senior class officers) created a playlist for the DJ to use and reference during the dance. The DJ will have a light show, which will be a change from the past couple years. We will also have glow sticks and foam glow wands to add to the festivities. Bubbles will be at the entrance of the gym and the dance floor will be outlined with a giant balloon octopus. Finally, Nosebleed will end the dance with a performance from 11 to 11:30.”
 
-Nosebleed is a locally popular high school band, but according to Principal Tom York you’ll have to already be present with a Homecoming ticket, because only those who attend the dance can see Nosebleed rock Saturday night.![](/media/homecoming-week-is-here-image1.jpg)
+Nosebleed is a locally popular high school band, but according to Principal Tom York you’ll have to already be present with a Homecoming ticket, because only those who attend the dance can see Nosebleed rock Saturday night.![](/media/old-images/homecoming-week-is-here-image1.jpg)
 
 Hope to see you all there!!

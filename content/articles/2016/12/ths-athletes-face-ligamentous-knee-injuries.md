@@ -4,7 +4,7 @@ authors: ["Austin Howard", "Charis Whalen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-athletes-face-ligamentous-knee-injuries.jpg"
+cover: "/media/old-images/ths-athletes-face-ligamentous-knee-injuries.jpg"
 draft: false
 review_required: false
 date: 2016-12-17

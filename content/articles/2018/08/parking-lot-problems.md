@@ -4,7 +4,7 @@ authors: ["MK HUDDLESTON", "HALLIE ENDRES", "KATIE A. KEELER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/parking-lot-problems-image1.jpg"
+cover: "/media/old-images/parking-lot-problems-image1.jpg"
 draft: false
 review_required: false
 date: 2018-08-29
@@ -24,6 +24,6 @@ Talawanda High School principal Tom York commented on the parking lot when asked
 
 Mr. York would like to remind students to not get into a hurry, look out for other drivers, don’t text and drive and to always pay attention.
 
-![](/media/parking-lot-problems-image1.jpg)
+![](/media/old-images/parking-lot-problems-image1.jpg)
 
 *Photo Credit: MK Huddleston*

@@ -4,17 +4,17 @@ authors: ["Jason Kline"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/supreme-court-hears-arguments-on-healthcare-law-image1.jpg"
+cover: "/media/old-images/supreme-court-hears-arguments-on-healthcare-law-image1.jpg"
 draft: false
 review_required: false
 date: 2012-04-02
 ---
 
-![](/media/supreme-court-hears-arguments-on-healthcare-law-image1.jpg)
+![](/media/old-images/supreme-court-hears-arguments-on-healthcare-law-image1.jpg)
 
 - 
 
-Obama’s *Affordable Care Act* which sought to bring health care to the nearly 45 million uninsured Americans is being challenged in the Supreme Court. Arguments took place Monday through Wednesday of this week.![](/media/supreme-court-hears-arguments-on-healthcare-law-image2.jpg)
+Obama’s *Affordable Care Act* which sought to bring health care to the nearly 45 million uninsured Americans is being challenged in the Supreme Court. Arguments took place Monday through Wednesday of this week.![](/media/old-images/supreme-court-hears-arguments-on-healthcare-law-image2.jpg)
 
 Several states and a private interest group (led by Florida) are accusing the federal government, and by extension, the Obama Administration of overstepping their bounds as outlined by the constitution. The main disagreement is over the individual mandate which requires all Americans to carry health insurance or to pay a fine.
 

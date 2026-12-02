@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/opening-of-armstrong-student-center-right-around-the-corner-image8.jpg"
+cover: "/media/old-images/opening-of-armstrong-student-center-right-around-the-corner-image8.jpg"
 draft: false
 review_required: false
 date: 2013-10-31
 ---
 
-![](/media/opening-of-armstrong-student-center-right-around-the-corner-image8.jpg)
+![](/media/old-images/opening-of-armstrong-student-center-right-around-the-corner-image8.jpg)
 
 Miami University in Oxford has 17,472 students, 2,000 acres, and about 400 student organizations. And soon, it will have something else to its name: a brand-new student center in the heart of campus.
 
@@ -24,4 +24,4 @@ Miami is not the only college that has built a center specifically for student u
 
 The center will officially be open for 24-hour use on January 27 of 2014. There will be an opening celebration on February 7.
 
-![](/media/opening-of-armstrong-student-center-right-around-the-corner-image1.jpg)![](/media/opening-of-armstrong-student-center-right-around-the-corner-image4.jpg)![](/media/opening-of-armstrong-student-center-right-around-the-corner-image7.jpg)![](/media/opening-of-armstrong-student-center-right-around-the-corner-image5.jpg)![](/media/opening-of-armstrong-student-center-right-around-the-corner-image3.jpg)![](/media/opening-of-armstrong-student-center-right-around-the-corner-image6.jpg)![](/media/opening-of-armstrong-student-center-right-around-the-corner-image2.jpg)
+{{< photostory src=/media/opening-of-armstrong-student-center-right-around-the-corner/ >}}

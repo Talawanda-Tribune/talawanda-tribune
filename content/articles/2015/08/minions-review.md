@@ -4,13 +4,13 @@ authors: ["Adarsha Shah"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/minions-review-image1.jpg"
+cover: "/media/old-images/minions-review-image1.jpg"
 draft: false
 review_required: false
 date: 2015-08-29
 ---
 
-![](/media/minions-review-image1.jpg)
+![](/media/old-images/minions-review-image1.jpg)
 
 On July 10, 2015, Universal Pictures released one of the most anticipated films of the year, *Minions*. *Minions* is the third installment of the *Despicable Me* franchise, which includes *Despicable Me, and Despicable Me 2.* Director for *Minions*, Pierre Coffin, previously directed the last two films in the franchise and is the voice behind all of the minions.
 

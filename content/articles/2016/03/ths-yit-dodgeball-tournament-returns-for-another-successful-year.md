@@ -4,17 +4,17 @@ authors: ["Ian Sayres"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image11.jpg"
+cover: "/media/old-images/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image11.jpg"
 draft: false
 review_required: false
 date: 2016-03-01
 ---
 
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image11.jpg)
+![](/media/old-images/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image11.jpg)
 
 - 
 
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image16.jpg)
+![](/media/old-images/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image16.jpg)
 
 Winning team Dragon Ball Z celebrates their victory. Photo by Ian Sayres.
 
@@ -37,66 +37,4 @@ The championship game was nearly a sweep for Dragon Ballz, made up of members Al
 Kevin Engelhard of the runner-up team, Brave Balls, kept his team’s hopes alive by surviving and knocking out several Dragon Ballz members before finally being eliminated. “We tried our hardest, but we’re coming for \[the NHS volleyball tourney\] on friday,” he said.  
 Overall, this year’s YIT Dodgeball tournament was, without a doubt, a success once again.
 
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image7.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image34.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image27.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image9.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image31.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image4.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image2.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image23.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image30.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image3.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image19.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image8.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image17.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image21.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image24.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image22.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image28.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image33.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image12.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image15.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image20.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image18.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image25.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image6.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image26.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image13.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image29.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image1.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image5.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image10.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image14.jpg)
-
-![](/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year-image32.jpg)
+{{< photostory src=/media/ths-yit-dodgeball-tournament-returns-for-another-successful-year/ >}}

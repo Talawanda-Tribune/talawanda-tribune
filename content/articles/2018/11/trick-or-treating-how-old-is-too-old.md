@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: ["Opinion"]
 tags: []
-cover: "/media/trick-or-treating-how-old-is-too-old-image1.png"
+cover: "/media/old-images/trick-or-treating-how-old-is-too-old-image1.png"
 draft: false
 review_required: false
 date: 2018-11-01
@@ -18,4 +18,4 @@ The argument against teenage trick-or-treating is that it could become dangerous
 
 Over half of my choir class (17 out of 28) voted that teenagers under the age of 18 ought to be accepted in trick-or-treating traditions. We’re lonely, bored, and a good percentage of us are depressed. Can we at least have this one opportunity during first semester to go back to our elementary roots? We could use a time to be avoid being judged heavily by the Baby Boomers.
 
-![](/media/trick-or-treating-how-old-is-too-old-image1.png)
+![](/media/old-images/trick-or-treating-how-old-is-too-old-image1.png)

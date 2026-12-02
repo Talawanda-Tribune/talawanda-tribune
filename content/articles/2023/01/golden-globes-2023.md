@@ -4,13 +4,13 @@ authors: ["Jordan Gresham"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/golden-globes-2023-image1.png"
+cover: "/media/old-images/golden-globes-2023-image1.png"
 draft: false
 review_required: false
 date: 2023-01-20
 ---
 
-![](/media/golden-globes-2023-image1.png)
+![](/media/old-images/golden-globes-2023-image1.png)
 
 Image Credits: The Hollywood Reporter
 

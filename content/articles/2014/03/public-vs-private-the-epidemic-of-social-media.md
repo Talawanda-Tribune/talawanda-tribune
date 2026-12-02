@@ -4,7 +4,7 @@ authors: ["laureltilton"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/public-vs-private-the-epidemic-of-social-media.jpg"
+cover: "/media/old-images/public-vs-private-the-epidemic-of-social-media.jpg"
 draft: false
 review_required: false
 date: 2014-03-17

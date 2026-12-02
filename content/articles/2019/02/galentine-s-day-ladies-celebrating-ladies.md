@@ -4,7 +4,7 @@ authors: ["ELLA PRYTHERCH"]
 nickname: ""
 categories: ["Culture"]
 tags: []
-cover: "/media/galentine-s-day-ladies-celebrating-ladies-image1.jpg"
+cover: "/media/old-images/galentine-s-day-ladies-celebrating-ladies-image1.jpg"
 draft: false
 review_required: false
 date: 2019-02-14
@@ -32,6 +32,6 @@ On a higher level, the values promoted through Galentine’s Day have beneficial
 
 Even since before the rise of hashtags and Leslie Knope, girls have been using Valentine’s Day as an opportunity to enjoy each other’s friendships. “When I was in college, I lived with nine girls,” English teacher Ms. Alfonsi recalled, “and we had this thing called ‘Valloween’ and we’d just buy each other candy.” Galentine’s Day or not, it is clear that women will find away to celebrate each other.
 
-![](/media/galentine-s-day-ladies-celebrating-ladies-image1.jpg)
+![](/media/old-images/galentine-s-day-ladies-celebrating-ladies-image1.jpg)
 
 *Yellow roses signify friendship, and would make a great Galentine’s Day gift. Photo Cred: Kei Brown*

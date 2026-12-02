@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: ["Columns", "Lessons from the Field With Patrick Geshan"]
 tags: []
-cover: "/media/lessons-from-the-field-from-starting-line-to-tee-box-image1.jpg"
+cover: "/media/old-images/lessons-from-the-field-from-starting-line-to-tee-box-image1.jpg"
 draft: false
 review_required: false
 date: 2019-02-14
@@ -30,4 +30,4 @@ Change takes work. It takes sacrifice. It takes a willingness to alter your pers
 
 *Patrick Geshan hosts “The Final with Patty G” weekdays on Brave TV.*
 
-![](/media/lessons-from-the-field-from-starting-line-to-tee-box-image1.jpg)
+![](/media/old-images/lessons-from-the-field-from-starting-line-to-tee-box-image1.jpg)

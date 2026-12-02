@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: ["Tribune Tries It"]
 tags: ["Graeters", "Food"]
-cover: "/media/when-kofenya-is-closed-tribune-tries-graeter-s-image2.jpg"
+cover: "/media/old-images/when-kofenya-is-closed-tribune-tries-graeter-s-image2.jpg"
 draft: false
 date: 2024-12-17
 ---
@@ -17,9 +17,9 @@ Some of us tried Graeter’s own seasonal holiday offerings while some of us mad
 
 Our advisor, Waxy, went for the peppermint shake. She said, “It doesn’t look that festive, but it tastes that festive.” She gave it 2 out of 5 stocking stuffers.
 
-![](/media/when-kofenya-is-closed-tribune-tries-graeter-s-image2.jpg)
+![](/media/old-images/when-kofenya-is-closed-tribune-tries-graeter-s-image2.jpg)
 
-Garrison went for a scoop of cinnamon ice cream. He said, “it tastes like a pumpkin pie; it’s definitely festive, but just a few months behind.” He gave it 5 out of 5 gingerbread cookies.![](/media/when-kofenya-is-closed-tribune-tries-graeter-s-image1.jpg)
+Garrison went for a scoop of cinnamon ice cream. He said, “it tastes like a pumpkin pie; it’s definitely festive, but just a few months behind.” He gave it 5 out of 5 gingerbread cookies.![](/media/old-images/when-kofenya-is-closed-tribune-tries-graeter-s-image1.jpg)
 
 Lauren made her own holiday combo: lemon and raspberry sorbet. “I tried to be festive, but I’m very lactose intolerant,” Lauren said. She gave it 8 out of 9 reindeer (all except Rudolph). Garrison added, “I’m a little lactose intolerant, but I’m even more festive.” Lauren was upset that Garrison tried to one-up her unfortunate digestive issues.
 
@@ -27,6 +27,6 @@ Alayna went for a scoop of vanilla in a waffle cone and said, “It was deliciou
 
 Sadie tried the free water in a very tiny cup. It was most likely Oxford city water, but we cannot confirm. Daniel also tried it and said, “it’s not good water, but it’s better than Oxford water.” Sadie said the water tastes very “uncrisp.” She gave it 4 out of 10 melted snowflakes.
 
-![](/media/when-kofenya-is-closed-tribune-tries-graeter-s-image3.jpg)
+![](/media/old-images/when-kofenya-is-closed-tribune-tries-graeter-s-image3.jpg)
 
-Happy holidays. Stuff your faces with ice cream, Talawanda.![](/media/when-kofenya-is-closed-tribune-tries-graeter-s-image4.jpg)
+Happy holidays. Stuff your faces with ice cream, Talawanda.![](/media/old-images/when-kofenya-is-closed-tribune-tries-graeter-s-image4.jpg)

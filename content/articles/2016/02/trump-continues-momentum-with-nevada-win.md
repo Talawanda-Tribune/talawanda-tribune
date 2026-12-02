@@ -4,13 +4,13 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/trump-continues-momentum-with-nevada-win-image1.jpg"
+cover: "/media/old-images/trump-continues-momentum-with-nevada-win-image1.jpg"
 draft: false
 review_required: false
 date: 2016-02-24
 ---
 
-![](/media/trump-continues-momentum-with-nevada-win-image1.jpg)
+![](/media/old-images/trump-continues-momentum-with-nevada-win-image1.jpg)
 
 Image from abcnews.go.com.
 

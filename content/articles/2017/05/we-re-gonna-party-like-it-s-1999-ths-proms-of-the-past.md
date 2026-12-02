@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image1.jpg"
+cover: "/media/old-images/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image1.jpg"
 draft: false
 review_required: false
 date: 2017-05-12
@@ -18,13 +18,13 @@ Oh the crazy 70s. The 1976 prom was “Valhalla” or “Viking Heaven.” The 1
 
 Ah, the 80’s, so colorful and full of fun. The 1984 prom, “Tropical Nights,” was held at Hueston Woods Lodge and the band “Blue Tater” played. THS English teacher Kalinde Webb went to that prom as a senior, but says: “Prom was not that great. I left early, went to Bruno’s Uptown to have slices with my best friend.”
 
-![](/media/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image1.jpg)
+![](/media/old-images/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image1.jpg)
 
 Prom in 1988 went with a retro theme, “Gone with the Wind.” Quinn Killy was King, while Katie Osborne took Queen. This prom had gazebos surrounded by flowers, candles floating on the lake, and even fountains!
 
-That brings us to the 90s. In 1991 the THS Prom King was comedian Gary Owens:![](/media/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image3.jpg)
+That brings us to the 90s. In 1991 the THS Prom King was comedian Gary Owens:![](/media/old-images/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image3.jpg)
 
-![](/media/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image2.jpg)
+![](/media/old-images/we-re-gonna-party-like-it-s-1999-ths-proms-of-the-past-image2.jpg)
 
 In 1993, THS’s very own, Clare Squance (nee Cox) went to prom with her date, who just so happens to be her current hubby, Joe Squance! The theme then was “Some Kind of Wonderful.”
 

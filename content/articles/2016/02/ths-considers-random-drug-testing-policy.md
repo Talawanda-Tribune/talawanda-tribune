@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-considers-random-drug-testing-policy-image2.jpg"
+cover: "/media/old-images/ths-considers-random-drug-testing-policy-image2.jpg"
 draft: false
 review_required: false
 date: 2016-02-11
 ---
 
-![](/media/ths-considers-random-drug-testing-policy-image2.jpg)
+![](/media/old-images/ths-considers-random-drug-testing-policy-image2.jpg)
 
 The Talawanda School District Board of Education is considering implementing a random drug testing policy for students with certain non-academic privileges, a measure that would be taken to cut student drug abuse within the district.
 
@@ -34,7 +34,7 @@ On Tuesday, January 12, the high school hosted a community forum on the subject,
 
 So, what’s next for the possible policy-to-be? Spivey presented the community survey results and a report of the community forum at the district board meeting on Monday, February 8. No decision was made, and Spivey said she will continue to work with Macechko, the HCC, and the larger community to more thoroughly discuss the issue of student drug abuse and possible solutions.
 
-![](/media/ths-considers-random-drug-testing-policy-image1.jpg)
+![](/media/old-images/ths-considers-random-drug-testing-policy-image1.jpg)
 
 **Issues of Legality**
 

@@ -4,7 +4,7 @@ authors: ["RITA ARMITAGE"]
 nickname: ""
 categories: ["News", "Opinion", "School"]
 tags: []
-cover: "/media/does-news-affect-teens-image1.png"
+cover: "/media/old-images/does-news-affect-teens-image1.png"
 draft: false
 review_required: false
 date: 2018-10-05
@@ -32,4 +32,4 @@ So why don’t more kids pay attention? One reason may be that teens feel misrep
 
 *Cover photo cred: Camry W-N*
 
-![](/media/does-news-affect-teens-image1.png)
+![](/media/old-images/does-news-affect-teens-image1.png)

@@ -4,7 +4,7 @@ authors: ["STAFF"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-lemon-tribune-makes-prom-2021-predictions.jpg"
+cover: "/media/old-images/the-lemon-tribune-makes-prom-2021-predictions.jpg"
 draft: false
 review_required: false
 date: 2021-04-06

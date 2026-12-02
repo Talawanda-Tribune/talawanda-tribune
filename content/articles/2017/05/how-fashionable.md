@@ -4,7 +4,7 @@ authors: ["MK Huddleston", "Madi Hickman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/how-fashionable-image3.jpg"
+cover: "/media/old-images/how-fashionable-image3.jpg"
 draft: false
 review_required: false
 date: 2017-05-15
@@ -16,6 +16,6 @@ Steele Fitzwater, the PR and Marketing Co-Director for MUF&D was kind enough to 
 
 Last year the organization went by the name MUCFD, Miami University Club of Fashion and Design. This year they took away the “club” and named this the “#Newera” of the organization. The organization as a whole has relabeled itself to have a more professional look. MUF&D is one of the largest student organizations at Miami with nearly 223 students and their annual fashion show is the largest student-led show in the nation!
 
-![](/media/how-fashionable-image3.jpg)These students have worked incredibly hard to create a new name for themselves they are approaching success at a rapid rate. They went from being a club, nearly a decade ago, to developing a fashion and design degree program at Miami University. After attending the event, the reporters here at the Tribune can tell you this; keep an eye on MUF&D because they’re going places. Not only do they have a passion for fashion; they’re an energetic group of students ready to make a difference in the people around them as well as the watching world.
+![](/media/old-images/how-fashionable-image3.jpg)These students have worked incredibly hard to create a new name for themselves they are approaching success at a rapid rate. They went from being a club, nearly a decade ago, to developing a fashion and design degree program at Miami University. After attending the event, the reporters here at the Tribune can tell you this; keep an eye on MUF&D because they’re going places. Not only do they have a passion for fashion; they’re an energetic group of students ready to make a difference in the people around them as well as the watching world.
 
-![](/media/how-fashionable-image2.jpg)![](/media/how-fashionable-image1.jpg)
+![](/media/old-images/how-fashionable-image2.jpg)![](/media/old-images/how-fashionable-image1.jpg)

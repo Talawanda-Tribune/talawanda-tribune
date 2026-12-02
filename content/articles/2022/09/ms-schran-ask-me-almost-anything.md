@@ -4,13 +4,13 @@ authors: ["Jordan Gresham"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ms-schran-ask-me-almost-anything-image1.jpg"
+cover: "/media/old-images/ms-schran-ask-me-almost-anything-image1.jpg"
 draft: false
 review_required: false
 date: 2022-09-15
 ---
 
-![](/media/ms-schran-ask-me-almost-anything-image1.jpg)
+![](/media/old-images/ms-schran-ask-me-almost-anything-image1.jpg)
 
 **Q: Rank the following 5 Beatles songs:**
 

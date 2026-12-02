@@ -4,13 +4,13 @@ authors: ["Lauren Flum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-great-american-trailer-park-musical-comes-to-oxford-image1.jpg"
+cover: "/media/old-images/the-great-american-trailer-park-musical-comes-to-oxford-image1.jpg"
 draft: false
 review_required: false
 date: 2013-11-02
 ---
 
-![](/media/the-great-american-trailer-park-musical-comes-to-oxford-image1.jpg)
+![](/media/old-images/the-great-american-trailer-park-musical-comes-to-oxford-image1.jpg)
 
 Oxford Area Community Theater is putting on the musical “The Great American Trailer Park Musical”, and one of their leading roles is THS biology teacher Ben Mattox.
 

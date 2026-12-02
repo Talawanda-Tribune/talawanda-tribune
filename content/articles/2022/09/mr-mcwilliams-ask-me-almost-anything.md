@@ -4,7 +4,7 @@ authors: ["MUHAMMED KHAN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/mr-mcwilliams-ask-me-almost-anything-image2.jpg"
+cover: "/media/old-images/mr-mcwilliams-ask-me-almost-anything-image2.jpg"
 draft: false
 review_required: false
 date: 2022-09-04
@@ -58,22 +58,22 @@ Q: Tribune members gave themselves 90 seconds to draw pictures of a jungle. Plea
 
 First Place
 
-![](/media/mr-mcwilliams-ask-me-almost-anything-image2.jpg)
+![](/media/old-images/mr-mcwilliams-ask-me-almost-anything-image2.jpg)
 
 Second Place
 
-![](/media/mr-mcwilliams-ask-me-almost-anything-image1.jpg)
+![](/media/old-images/mr-mcwilliams-ask-me-almost-anything-image1.jpg)
 
 Third Place
 
-![](/media/mr-mcwilliams-ask-me-almost-anything-image3.jpg)
+![](/media/old-images/mr-mcwilliams-ask-me-almost-anything-image3.jpg)
 
 Fourth Place
 
-![](/media/mr-mcwilliams-ask-me-almost-anything-image4.jpg)
+![](/media/old-images/mr-mcwilliams-ask-me-almost-anything-image4.jpg)
 
 Fifth Place
 
-![](/media/mr-mcwilliams-ask-me-almost-anything-image5.jpg)
+![](/media/old-images/mr-mcwilliams-ask-me-almost-anything-image5.jpg)
 
 Feature Photo Courtesy of Mr. McWilliam’s Google Site

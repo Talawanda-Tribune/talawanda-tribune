@@ -2,7 +2,7 @@
 title: "‘Basically Armageddon’: Talawanda Schools faces budget cuts after levy fails"
 authors:
   - L. Franks
-cover: /media/basucally-armageddon-school-budget-cuts-after-levy-fails.jpg
+cover: /media/old-images/basucally-armageddon-school-budget-cuts-after-levy-fails.jpg
 draft: false
 date: 2023-02-01
 ---

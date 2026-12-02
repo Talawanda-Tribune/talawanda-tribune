@@ -4,13 +4,13 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-imagine-dragons-smoke-mirrors-image1.jpg"
+cover: "/media/old-images/review-imagine-dragons-smoke-mirrors-image1.jpg"
 draft: false
 review_required: false
 date: 2015-02-18
 ---
 
-![](/media/review-imagine-dragons-smoke-mirrors-image1.jpg)
+![](/media/old-images/review-imagine-dragons-smoke-mirrors-image1.jpg)
 
 If you’ve listened to Imagine Dragons, odds are you are in one of two camps: you either enjoy them for their sheer theatrical bombast and radio-friendly hooks, or you dislike them for their genericness and their loose fitting to the term “rock.”
 

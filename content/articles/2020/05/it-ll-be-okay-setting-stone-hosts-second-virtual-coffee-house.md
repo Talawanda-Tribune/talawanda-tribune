@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image14.png"
+cover: "/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house/001-it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image14.png"
 draft: false
 review_required: false
 date: 2020-05-23
@@ -30,60 +30,4 @@ After Averbach left, Phillips realized they hadnâ€™t done their promised last â€
 
 The Setting Stone is hoping to publish its print magazine in August and has posted a sneak peak of the layout on Instagram. You can see previously published work at <http://settingstone.org/> and follow them on Twitter and Instagram @settingstonemag.
 
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image14.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image8.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image20.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image29.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image9.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image16.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image22.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image6.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image3.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image7.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image4.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image12.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image10.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image1.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image19.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image21.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image17.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image13.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image28.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image5.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image2.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image25.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image26.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image27.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image18.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image11.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image24.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image15.png)
->
-> ![](/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house-image23.png)
+{{< photostory src=/media/it-ll-be-okay-setting-stone-hosts-second-virtual-coffee-house/ >}}

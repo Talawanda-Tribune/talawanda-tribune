@@ -4,7 +4,7 @@ authors: ["Alyssa Smith"]
 nickname: ""
 categories: ["Tribune Read It"]
 tags: []
-cover: "/media/tribune-read-it-the-lunar-chronicles-by-marissa-meyer-image1.jpg"
+cover: "/media/old-images/tribune-read-it-the-lunar-chronicles-by-marissa-meyer-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-19
@@ -28,4 +28,4 @@ The books are filled with action-packed scenes, cute little romances, and danger
 
 You can find the whole book series in Talawanda High Schools Media center along with the local Lane libraries. Marissa Meyer is the author of many other thrilling books like her new series “Renegades” about a world full of superheroes. “The Lunar Chronicles” are a important book series due to the many lessons it teaches and the fact that there is a character that everyone can relate to! If you are looking for a good read I recommend these four books to inspire and gain your love. Trust me you will want these books on your bookshelf.
 
-![](/media/tribune-read-it-the-lunar-chronicles-by-marissa-meyer-image1.jpg)
+![](/media/old-images/tribune-read-it-the-lunar-chronicles-by-marissa-meyer-image1.jpg)

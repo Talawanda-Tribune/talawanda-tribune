@@ -4,13 +4,13 @@ authors: ["De'Asia Owens"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/andy-mineo-at-the-underground-in-cincinnati-image1.jpg"
+cover: "/media/old-images/andy-mineo-at-the-underground-in-cincinnati-image1.jpg"
 draft: false
 review_required: false
 date: 2015-11-05
 ---
 
-> ![](/media/andy-mineo-at-the-underground-in-cincinnati-image1.jpg)
+> ![](/media/old-images/andy-mineo-at-the-underground-in-cincinnati-image1.jpg)
 
 Andy Mineo performed at The Underground in Cincinnati, OH on Saturday October 24, 2015.
 

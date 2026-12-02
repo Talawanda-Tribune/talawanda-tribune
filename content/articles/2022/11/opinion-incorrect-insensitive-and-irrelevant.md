@@ -4,7 +4,7 @@ authors: ["E. Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/opinion-incorrect-insensitive-and-irrelevant-image1.png"
+cover: "/media/old-images/opinion-incorrect-insensitive-and-irrelevant-image1.png"
 draft: false
 review_required: false
 date: 2022-11-04
@@ -18,4 +18,4 @@ As a girl who can’t yet vote living in Ohio, I urge people to vote in the upco
 
 I have been thinking about this comment for weeks now, and I can’t find a way to make it sound less horrible. Carruthers dodged the question and shifted the blame rather than giving an honest response that might have helped inform voters of her opinion. If she keeps this attitude in office she will be an ineffective leader and her legislative policies will be based on prejudice rather than a desire to help all constituents.
 
-![](/media/opinion-incorrect-insensitive-and-irrelevant-image1.png)Cover image source: Canva
+![](/media/old-images/opinion-incorrect-insensitive-and-irrelevant-image1.png)Cover image source: Canva

@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["Local", "News", "School"]
 tags: ["Covid-19", "Democracy and Z", "pandemic", "quarantine"]
-cover: "/media/this-changes-everything-talawanda-students-featured-on-latest-democracy-and-z-podcast-episode-image1.jpg"
+cover: "/media/old-images/this-changes-everything-talawanda-students-featured-on-latest-democracy-and-z-podcast-episode-image1.jpg"
 draft: false
 review_required: false
 date: 2020-05-15
@@ -14,6 +14,6 @@ Oxford, OH Freshman journalism student Eliot Berberich facilitated a virtual con
 
 <https://www.npr.org/podcasts/820464753/democracy-z>
 
-![](/media/this-changes-everything-talawanda-students-featured-on-latest-democracy-and-z-podcast-episode-image1.jpg)
+![](/media/old-images/this-changes-everything-talawanda-students-featured-on-latest-democracy-and-z-podcast-episode-image1.jpg)
 
 Democracy and Z is produced by 91.7 WVXU in collaboration with Elementz. NPR Education Outreach Coordinator Julie Coppens works with Cincinnati-area youth to feature their unique perspectives on the issues that affect them. Feature photo from the Democracy and Z website.

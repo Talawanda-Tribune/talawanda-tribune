@@ -4,7 +4,7 @@ authors: ["Julie Page"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/whats-the-climate-ohio.png"
+cover: "/media/old-images/whats-the-climate-ohio.png"
 draft: false
 review_required: false
 date: 2023-04-25

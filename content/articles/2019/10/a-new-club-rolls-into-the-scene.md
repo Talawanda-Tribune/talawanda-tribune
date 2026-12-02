@@ -4,7 +4,7 @@ authors: ["C. Goodman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-new-club-rolls-into-the-scene-image1.jpg"
+cover: "/media/old-images/a-new-club-rolls-into-the-scene-image1.jpg"
 draft: false
 review_required: false
 date: 2019-10-15
@@ -24,6 +24,6 @@ The club is also a great way to be out in nature and fully experience your surro
 
 Cycling Club meets Wednesdays after school. If you’re enthusiastic about cycling or would like to start cycling more, this club is definitely for you.
 
-![](/media/a-new-club-rolls-into-the-scene-image1.jpg)
+![](/media/old-images/a-new-club-rolls-into-the-scene-image1.jpg)
 
 Photo Cred: Kei Brown

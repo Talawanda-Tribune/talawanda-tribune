@@ -4,7 +4,7 @@ authors:
   - waxy
 categories:
   - School
-cover: "/media/this-is-my-message-to-you-an-open-letter-to-talawandas-class-of-2020.jpg"
+cover: "/media/old-images/this-is-my-message-to-you-an-open-letter-to-talawandas-class-of-2020.jpg"
 draft: false
 date: 2020-05-05
 ---

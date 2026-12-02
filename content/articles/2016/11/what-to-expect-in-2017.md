@@ -4,7 +4,7 @@ authors: ["Nik Craig"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/what-to-expect-in-2017.jpg"
+cover: "/media/old-images/what-to-expect-in-2017.jpg"
 draft: false
 review_required: false
 date: 2016-11-18

@@ -4,7 +4,7 @@ authors: ["Ben"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ben-phillips-weighs-in-on-santa.jpg"
+cover: "/media/old-images/ben-phillips-weighs-in-on-santa.jpg"
 draft: false
 review_required: false
 date: 2016-12-21

@@ -4,7 +4,7 @@ authors: ["PATRICK GESHAN", "ALYSSA SMITH", "LOGAN MURRAY", "JOSHUA CURRY"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/2018-fall-sports-preview-image1.jpg"
+cover: "/media/old-images/2018-fall-sports-preview-image1.jpg"
 draft: false
 review_required: false
 date: 2018-08-27
@@ -118,7 +118,7 @@ Oct 10: Fairmont (Senior Night)
 
 The girls Field Hockey team is “showing promising improvement” according to Rita Armitage, Abby Zmuda, and Hiley Kresse. Many good players from last year’s squad will return including junior Fernainda Conejeros, senior Hannah Kresse, sophomore Mariah Wyant as well as promising freshmen like Skyler Lawsen and Inji Walsh. The team hopes to improve their record from last year.
 
-![](/media/2018-fall-sports-preview-image1.jpg)
+![](/media/old-images/2018-fall-sports-preview-image1.jpg)
 
 *Talawanda Vs. Ursuline Field Hockey 8/23/18.*
 

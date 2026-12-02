@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ms-klovekorn-ask-me-almost-anything-image1.png"
+cover: "/media/old-images/ms-klovekorn-ask-me-almost-anything-image1.png"
 draft: false
 review_required: false
 date: 2023-02-21
@@ -28,4 +28,4 @@ date: 2023-02-21
 
 9.  **What superpower would you have and why?** Stop time so I could take a nap
 
-10. **Who is your favorite math teacher in the school/colleague** Mrs. Caraballo![](/media/ms-klovekorn-ask-me-almost-anything-image1.png)
+10. **Who is your favorite math teacher in the school/colleague** Mrs. Caraballo![](/media/old-images/ms-klovekorn-ask-me-almost-anything-image1.png)

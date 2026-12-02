@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["cross country"]
-cover: "/media/ths-cross-country-takes-first-at-swoc-image4.jpg"
+cover: "/media/old-images/ths-cross-country-takes-first-at-swoc-image4.jpg"
 draft: false
 review_required: false
 date: 2020-10-22
@@ -70,18 +70,18 @@ This year’s SWOC Champions were Kiefer Bell and Hannah Lippincott. Also, Coach
 
 This Saturday on October 24th, 2020 seven male and seven female runners will race in the District Meet at Cedarville University. “We are excited about the District Meet and have every reason to believe we will run well. Our runners look forward to the challenge and the opportunity to qualify to the next level of the tournament,” said Coach Stiver. Based on their performance at SWOC, the team is prepared enough to have a good chance of doing very well at the District Meet. We all hope that our runners may even be able to advance to the next levels such as the Regional and State Meets.
 
-![](/media/ths-cross-country-takes-first-at-swoc-image4.jpg)
+![](/media/old-images/ths-cross-country-takes-first-at-swoc-image4.jpg)
 
 **Kiefer Bell, SWOC Champ. Photo Cred: Wes Cole**
 
-![](/media/ths-cross-country-takes-first-at-swoc-image3.jpg)
+![](/media/old-images/ths-cross-country-takes-first-at-swoc-image3.jpg)
 
 **Hannah Lippincott, SWOC Champ. Photo Cred: Wes Cole**
 
-![](/media/ths-cross-country-takes-first-at-swoc-image1.jpg)
+![](/media/old-images/ths-cross-country-takes-first-at-swoc-image1.jpg)
 
 **THS Cross Country @ SWOC. Photo Cred: Wes Cole**
 
-![](/media/ths-cross-country-takes-first-at-swoc-image2.jpg)
+![](/media/old-images/ths-cross-country-takes-first-at-swoc-image2.jpg)
 
 **THS Cross Country @ SWOC. Photo Cred: Wes Cole**

@@ -4,7 +4,7 @@ authors: ["jansson"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-ice-hockey-getting-ready-for-season.jpg"
+cover: "/media/old-images/talawanda-ice-hockey-getting-ready-for-season.jpg"
 draft: false
 review_required: false
 date: 2013-11-01

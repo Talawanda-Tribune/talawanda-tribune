@@ -4,7 +4,7 @@ authors: ["Muhammad Jaffery", "Abdullah Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/art-club-image1.jpg"
+cover: "/media/old-images/art-club-image1.jpg"
 draft: false
 review_required: false
 date: 2022-04-29
@@ -24,7 +24,7 @@ You might be curious about how Ms. Claire gets her art ideas. Claire said, “so
 
 THS art club meets once every week, usually Tuesdays, just after school from 2:50- 3:45 pm. The purpose of the art club is To have a creative space for students after school.
 
-![](/media/art-club-image1.jpg)
+![](/media/old-images/art-club-image1.jpg)
 
 - 
 - 

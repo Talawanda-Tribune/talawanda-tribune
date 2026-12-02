@@ -4,7 +4,7 @@ authors: ["HALLIE ENDRES"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-senior-s-search-i-know-what-i-don-t-want-to-do-image1.jpg"
+cover: "/media/old-images/a-senior-s-search-i-know-what-i-don-t-want-to-do-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-29
@@ -28,4 +28,4 @@ The more I thought about it, and how far that is, and what being a flight attend
 
 On to the next career.
 
-![](/media/a-senior-s-search-i-know-what-i-don-t-want-to-do-image1.jpg)
+![](/media/old-images/a-senior-s-search-i-know-what-i-don-t-want-to-do-image1.jpg)

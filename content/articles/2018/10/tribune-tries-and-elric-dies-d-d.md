@@ -4,7 +4,7 @@ authors: ["NATHAN HALL", "LOGAN MURRAY", "BRADYN SPURLOCK"]
 nickname: ""
 categories: ["Tribune Tries It"]
 tags: []
-cover: "/media/tribune-tries-and-elric-dies-d-d-image1.jpg"
+cover: "/media/old-images/tribune-tries-and-elric-dies-d-d-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-29
@@ -32,4 +32,4 @@ But what about today? Well today with the resurgence of the 80s in popular cultu
 
 \*Do note that although the king of kings may have meaning in religion, this is not the same person and they have no relation.
 
-![](/media/tribune-tries-and-elric-dies-d-d-image1.jpg)
+![](/media/old-images/tribune-tries-and-elric-dies-d-d-image1.jpg)

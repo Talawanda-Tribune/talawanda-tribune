@@ -4,13 +4,13 @@ authors: ["PATRICK GESHAN"]
 nickname: ""
 categories: ["Lessons from the Field With Patrick Geshan"]
 tags: []
-cover: "/media/lessons-from-the-field-on-opportunity-image1.jpg"
+cover: "/media/old-images/lessons-from-the-field-on-opportunity-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-13
 ---
 
-![](/media/lessons-from-the-field-on-opportunity-image1.jpg)Knowing what’s coming next is hard. For those exiting THS in May and heading off to a new destination, there’s plenty of uncertainty about what life will be exactly like. For me, someone who doesn’t even know in what part of the country they will be living in next year, it’s a little unnerving. I know I’m going to college for broadcasting, but where? Who has the best program? What sports can I get involved in covering there? How far away do I want to be from my family? What’s the best option?
+![](/media/old-images/lessons-from-the-field-on-opportunity-image1.jpg)Knowing what’s coming next is hard. For those exiting THS in May and heading off to a new destination, there’s plenty of uncertainty about what life will be exactly like. For me, someone who doesn’t even know in what part of the country they will be living in next year, it’s a little unnerving. I know I’m going to college for broadcasting, but where? Who has the best program? What sports can I get involved in covering there? How far away do I want to be from my family? What’s the best option?
 
 I do this golf program called The First Tee (I’ve written about it before), where one of the main skills they teach is how to utilize a “go-to team.” Your GTG is not necessarily an organized group of people that all know each other. It’s simply a network of connections you can go to for different problems that come up, whether they’re professional, academic, social, or athletic.
 

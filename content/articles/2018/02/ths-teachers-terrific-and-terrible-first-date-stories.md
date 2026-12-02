@@ -4,7 +4,7 @@ authors: ["MAGNOLIA SORENSEN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-teachers-terrific-and-terrible-first-date-stories-image1.jpg"
+cover: "/media/old-images/ths-teachers-terrific-and-terrible-first-date-stories-image1.jpg"
 draft: false
 review_required: false
 date: 2018-02-14
@@ -34,4 +34,4 @@ An older lady came out of one of the neighboring houses and asked them if they w
 
 **-Mrs. Sammons-** Mrs. Sammons has a first date story that went just all kinds of wrong. It was with a friend Sammons would hang out with occasionally. He asked her if she would go out and try a new restaurant with him. “Dress up because it’s a nice restaurant,” he told her. Sammons had asked her friends is this date or is this not a date? The debate went on, most of her friends agreed that it was a date, but she disagreed. Well, it’s a nice restaurant and we are just friends so it sounds like fun she thought. They never ended up getting to go to the restaurant, something had come up. The two ended up going to a coffee shop. After sitting and chatting for a while, her friend got up to use the restroom. After he left she sent her friends a message in the group chat. “This is totally not a date,” she sent. After realizing that the guy she was with was in the group chat, she realized she had sent the message to him too! He came back and opened his phone and showed her the message and asked what it was about. Sammons told us she tried to make up something really quick on the spot. “Oh see that couple over there– it’s totally not a date they’re on.” It ended after that.
 
-![](/media/ths-teachers-terrific-and-terrible-first-date-stories-image1.jpg)
+![](/media/old-images/ths-teachers-terrific-and-terrible-first-date-stories-image1.jpg)

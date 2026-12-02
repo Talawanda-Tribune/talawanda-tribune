@@ -4,7 +4,7 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/free-britney.png"
+cover: "/media/old-images/free-britney.png"
 draft: false
 review_required: false
 date: 2021-04-28

@@ -4,12 +4,12 @@ authors: ["Daniel Kidd"]
 nickname: ""
 categories: ["Sports"]
 tags: ["Talawanda Brave"]
-cover: "/media/fall-sports-roundup-image2.jpg"
+cover: "/media/old-images/fall-sports-roundup-image2.jpg"
 draft: false
 date: 2024-11-21
 ---
 
-![](/media/fall-sports-roundup-image2.jpg)
+![](/media/old-images/fall-sports-roundup-image2.jpg)
 
 The fall sports season at Talawanda is coming to a close, and this season has been incredible. Our teams have won four separate SWOC Championships in three sports.
 

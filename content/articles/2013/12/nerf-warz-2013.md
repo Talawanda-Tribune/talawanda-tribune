@@ -4,15 +4,15 @@ authors: ["Ian Weller"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/nerf-warz-2013-image3.jpg"
+cover: "/media/old-images/nerf-warz-2013-image3.jpg"
 draft: false
 review_required: false
 date: 2013-12-05
 ---
 
-![](/media/nerf-warz-2013-image3.jpg)
+![](/media/old-images/nerf-warz-2013-image3.jpg)
 
-![](/media/nerf-warz-2013-image1.jpg)Talawanda students say they look forward to this time of year. Not for the typical reasons, such as, Christmas, presents and new years, but for another reason. That reason is Nerf Warz.
+![](/media/old-images/nerf-warz-2013-image1.jpg)Talawanda students say they look forward to this time of year. Not for the typical reasons, such as, Christmas, presents and new years, but for another reason. That reason is Nerf Warz.
 
 Nerf Warz is played all across the country, and that tradition is no different at Talawanda.
 
@@ -26,7 +26,7 @@ Seniors Ryan and Adam Vonderhaar are the coordinators for THS Nerf Warz this yea
 
 The time of Nerf Warz can cause students a high level of stress. “I only leave my house when I have to,” said Senior Kyle Sherman.
 
-Not everyone ranks Nerf Warz on the top of their priorities, though. “I want to win, but I don’t let it interfere with sports or other things I have to do,” said Senior Taylor Hamilton.![](/media/nerf-warz-2013-image2.jpg)
+Not everyone ranks Nerf Warz on the top of their priorities, though. “I want to win, but I don’t let it interfere with sports or other things I have to do,” said Senior Taylor Hamilton.![](/media/old-images/nerf-warz-2013-image2.jpg)
 
 Students use nerf guns ranging in price, while others use makeshift launching devices. “I use a PVC pipe. It is easy to use and gives great accuracy,” said Hamilton.
 

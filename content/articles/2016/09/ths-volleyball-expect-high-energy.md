@@ -2,7 +2,7 @@
 title: "THS Volleyball: Expect High Energy"
 authors:
   - Austin Howard
-cover: "/media/ths-volleyball-expect-high-energy.jpg"
+cover: "/media/old-images/ths-volleyball-expect-high-energy.jpg"
 draft: false
 date: 2016-09-09
 ---

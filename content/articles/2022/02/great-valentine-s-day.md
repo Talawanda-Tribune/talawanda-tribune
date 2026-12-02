@@ -4,7 +4,7 @@ authors: ["Logan Murray"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/great-valentine-s-day-image1.png"
+cover: "/media/old-images/great-valentine-s-day-image1.png"
 draft: false
 review_required: false
 date: 2022-02-08
@@ -24,6 +24,6 @@ With Valentine’s Day right around the corner it’s time for couples to start 
 
 6: Everyone knows about cupid and how he spreads love with his arrows, and now it’s your turn. For this idea you’ll need four things: an adult diaper, wings, a bow, and arrows. Simply put on your wings and diaper then chase your Significant other around while attempting to land one of your arrows somewhere on them. Then once you’ve hit them it’s important to shoot yourself so you feel the same way. If you have access to it some rope and a pulley system can allow for more authenticity while showing your love. For single people this ones easy, you just need to chase people around trying to shoot them with a bow so they fall in love and have an even better Valentine’s Day.
 
-![](/media/great-valentine-s-day-image1.png)
+![](/media/old-images/great-valentine-s-day-image1.png)
 
 Cover art also by Lover-Boy Logan Murray

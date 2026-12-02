@@ -4,7 +4,7 @@ authors: ["Madi Hickman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/nothing-compares-to-you-a-tribute-to-prince.jpg"
+cover: "/media/old-images/nothing-compares-to-you-a-tribute-to-prince.jpg"
 draft: false
 review_required: false
 date: 2017-05-15

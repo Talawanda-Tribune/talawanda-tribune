@@ -4,51 +4,13 @@ authors: ["Kei Brown"]
 nickname: ""
 categories: ["Sports"]
 tags: ["swimming"]
-cover: "/media/swimming-senior-night-image14.jpg"
+cover: "/media/swimming-senior-night/001-swimming-senior-night-image14.jpg"
 draft: false
 review_required: false
 date: 2020-01-28
 ---
 
-> ![](/media/swimming-senior-night-image14.jpg)
->
-> ![](/media/swimming-senior-night-image13.jpg)
->
-> ![](/media/swimming-senior-night-image15.jpg)
->
-> ![](/media/swimming-senior-night-image9.jpg)
->
-> ![](/media/swimming-senior-night-image17.jpg)
->
-> ![](/media/swimming-senior-night-image20.jpg)
->
-> ![](/media/swimming-senior-night-image18.jpg)
->
-> ![](/media/swimming-senior-night-image5.jpg)
->
-> ![](/media/swimming-senior-night-image7.jpg)
->
-> ![](/media/swimming-senior-night-image12.jpg)
->
-> ![](/media/swimming-senior-night-image10.jpg)
->
-> ![](/media/swimming-senior-night-image2.jpg)
->
-> ![](/media/swimming-senior-night-image1.jpg)
->
-> ![](/media/swimming-senior-night-image3.jpg)
->
-> ![](/media/swimming-senior-night-image4.jpg)
->
-> ![](/media/swimming-senior-night-image6.jpg)
->
-> ![](/media/swimming-senior-night-image16.jpg)
->
-> ![](/media/swimming-senior-night-image19.jpg)
->
-> ![](/media/swimming-senior-night-image8.jpg)
->
-> ![](/media/swimming-senior-night-image11.jpg)
+{{< photostory src=/media/swimming-senior-night/ >}}
 
 - [Home](http://talawandatribune.org/)
 

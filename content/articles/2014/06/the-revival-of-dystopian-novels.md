@@ -4,7 +4,7 @@ authors: ["laureltilton"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-revival-of-dystopian-novels-image1.jpg"
+cover: "/media/old-images/the-revival-of-dystopian-novels-image1.jpg"
 draft: false
 review_required: false
 date: 2014-06-04
@@ -14,7 +14,7 @@ It seems not too long ago that televisions and bookstores nationwide were plague
 
 Lately, a new contender has swept the vampire craze under the rug, leading the way to a new era of movies, television and book series. Rising from the ashes and taking first place is a not-so-new genre: post-apocalyptic and dystopian literature.
 
-![](/media/the-revival-of-dystopian-novels-image1.jpg)
+![](/media/old-images/the-revival-of-dystopian-novels-image1.jpg)
 
 The genre of dystopian literature has existed for years. From George Orwell’s *1984* to Orson Scott Card’s *Ender’s Game,* dystopian literature continually shows up in English classes nationwide and are constantly being revamped into modern movies. It seems that recently the entire genre of dystopian literature has been revived, refilling the shelves of bookstores with their daring heroes and twisting plotlines.
 

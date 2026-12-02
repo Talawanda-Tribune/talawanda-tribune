@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/that-s-the-right-chemistry-steve-pasquale-s-story-image1.jpg"
+cover: "/media/old-images/that-s-the-right-chemistry-steve-pasquale-s-story-image1.jpg"
 draft: false
 review_required: false
 date: 2019-06-27
@@ -116,5 +116,5 @@ He quickly added: “People get so stressed out over their grades, what the futu
 And the man that can name every element on the periodic table and has solved the formula needed for swimming success at Talawanda is definitely enjoying it. All you have to do is walk in his classroom, where a big poster of the periodic table shares the same wall as all the championship trophies.
 
 The chemistry of Steve Pasquale’s life.  
-![](/media/that-s-the-right-chemistry-steve-pasquale-s-story-image1.jpg)  
+![](/media/old-images/that-s-the-right-chemistry-steve-pasquale-s-story-image1.jpg)\
 Photo by Kei Brown

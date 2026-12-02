@@ -4,7 +4,7 @@ authors: ["Ella Cope"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ready-set-honk-image7.jpg"
+cover: "/media/ready-set-honk/001-ready-set-honk-image7.jpg"
 draft: false
 review_required: false
 date: 2017-05-18
@@ -18,18 +18,4 @@ Admission was \$7 and– according to choral director Mr. Pearson– “Jasper�
 
 Overall, the musical was very well executed and purveyed an equally timely and timeless message: “Different isn’t hateful, different isn’t wrong.”
 
-> ![](/media/ready-set-honk-image7.jpg)
->
-> ![](/media/ready-set-honk-image2.jpg)
->
-> ![](/media/ready-set-honk-image1.png)
->
-> ![](/media/ready-set-honk-image5.jpg)
->
-> ![](/media/ready-set-honk-image8.png)
->
-> ![](/media/ready-set-honk-image3.png)
->
-> ![](/media/ready-set-honk-image6.png)
->
-> ![](/media/ready-set-honk-image4.png)
+{{< photostory src=/media/ready-set-honk/ >}}

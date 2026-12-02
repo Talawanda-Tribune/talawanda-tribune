@@ -4,7 +4,7 @@ authors: ["smith"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/how-to-make-cookies-over-which-your-grandma-will-swoon.jpg"
+cover: "/media/old-images/how-to-make-cookies-over-which-your-grandma-will-swoon.jpg"
 draft: false
 review_required: false
 date: 2014-10-26

@@ -4,12 +4,12 @@ authors: ["Alayna Dallman"]
 nickname: ""
 categories: ["Tribune Reads It"]
 tags: []
-cover: "/media/animal-farm-review-to-read-or-not-to-read-image1.jpg"
+cover: "/media/old-images/animal-farm-review-to-read-or-not-to-read-image1.jpg"
 draft: false
 date: 2024-10-03
 ---
 
-![](/media/animal-farm-review-to-read-or-not-to-read-image1.jpg)
+![](/media/old-images/animal-farm-review-to-read-or-not-to-read-image1.jpg)
 
 The novel *Animal Farm* by George Orwell, published in 1945, is arguably one of the most debated books of all time; to read or to not read? Although it may be understood as a violent book and/or its political satire that is a representation of the Russian Revolution of 1917, I found it to be very page-turning. I feel that the book itself has a unique writing style that seems to unfold the book in a fairy-tale-like structure. It kept me entertained and the chapters were decently lengthened.
 

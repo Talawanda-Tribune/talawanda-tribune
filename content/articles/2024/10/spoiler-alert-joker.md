@@ -4,7 +4,7 @@ authors: ["Thomas Harper"]
 nickname: ""
 categories: ["Movies", "Entertainment"]
 tags: []
-cover: "/media/spoiler-alert-joker-image1.png"
+cover: "/media/old-images/spoiler-alert-joker-image1.png"
 draft: false
 date: 2024-10-11
 ---
@@ -14,7 +14,7 @@ date: 2024-10-11
 
 Oct. 11, 2024
 
-![](/media/spoiler-alert-joker-image1.png)
+![](/media/old-images/spoiler-alert-joker-image1.png)
 
 *Scene from Joker: Folie à Deux, Warner Bros. Pictures & D.C. Films*
 

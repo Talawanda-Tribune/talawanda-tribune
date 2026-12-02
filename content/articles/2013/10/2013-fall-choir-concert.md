@@ -4,13 +4,13 @@ authors: ["Morgan McQueen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/2013-fall-choir-concert-image11.jpg"
+cover: "/media/old-images/2013-fall-choir-concert-image11.jpg"
 draft: false
 review_required: false
 date: 2013-10-23
 ---
 
-![](/media/2013-fall-choir-concert-image11.jpg)
+![](/media/old-images/2013-fall-choir-concert-image11.jpg)
 
 On Wednesday, October 16th, at 7pm,Talawanda High School hosted it’s annual Fall Choir Concert, in the Talawanda Performing Arts Center.
 
@@ -32,4 +32,4 @@ When asked what his favorite part of the show was, Talawanda High School science
 
 Pearson, however, says that even though all the choirs performed very well, there is always room for improvement. “As a teacher and a musician, there’s always something more you can do. Even when something sounds perfect, we can always find something to change or make better,” Put simply, Pearson said, “Music is not a science.”
 
-![](/media/2013-fall-choir-concert-image10.jpg)![](/media/2013-fall-choir-concert-image4.jpg)![](/media/2013-fall-choir-concert-image5.jpg)![](/media/2013-fall-choir-concert-image7.jpg)![](/media/2013-fall-choir-concert-image6.jpg)![](/media/2013-fall-choir-concert-image9.jpg)![](/media/2013-fall-choir-concert-image2.jpg)![](/media/2013-fall-choir-concert-image1.jpg)![](/media/2013-fall-choir-concert-image8.jpg)![](/media/2013-fall-choir-concert-image3.jpg)
+{{< photostory src=/media/2013-fall-choir-concert/ >}}

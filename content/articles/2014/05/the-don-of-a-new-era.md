@@ -4,13 +4,13 @@ authors: ["christophermock"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-don-of-a-new-era-image1.jpg"
+cover: "/media/old-images/the-don-of-a-new-era-image1.jpg"
 draft: false
 review_required: false
 date: 2014-05-21
 ---
 
-![](/media/the-don-of-a-new-era-image1.jpg) The beginning of Coach Gloeckner’s inaugural season as Talwanda’s new head varsity coach has come and gone. With the season behind us, Gloeckner shares what being a Braves varsity coach really means.
+![](/media/old-images/the-don-of-a-new-era-image1.jpg) The beginning of Coach Gloeckner’s inaugural season as Talwanda’s new head varsity coach has come and gone. With the season behind us, Gloeckner shares what being a Braves varsity coach really means.
 
 As a first year coach for the varsity team, Gloeckner describes himself as “energetic, enthusiastic and I just like to bring a lot of energy… Positive, but competitive at the same time.” He said he hopes this style will rub off on his players and they will be able to relax, have fun, but stay focused and in the game.
 

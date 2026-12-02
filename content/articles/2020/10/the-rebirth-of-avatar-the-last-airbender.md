@@ -4,7 +4,7 @@ authors: ["RZW"]
 nickname: ""
 categories: ["Arts and Entertainment", "Film & Television"]
 tags: ["AVATAR THE LAST AIRBENDER"]
-cover: "/media/the-rebirth-of-avatar-the-last-airbender-image1.png"
+cover: "/media/old-images/the-rebirth-of-avatar-the-last-airbender-image1.png"
 draft: false
 review_required: false
 date: 2020-10-06
@@ -12,7 +12,7 @@ date: 2020-10-06
 
 **The Rebirth of *Avatar: the Last Airbender***
 
-![](/media/the-rebirth-of-avatar-the-last-airbender-image1.png)
+![](/media/old-images/the-rebirth-of-avatar-the-last-airbender-image1.png)
 
 **Warning: Spoilers Ahead**
 
@@ -52,10 +52,10 @@ Factions have always been popular in world-building– the 4 houses in *Harry Po
 
 The world of ATLA is so vivid and immersive, all while sticking to just a few core principles that separate the ATLA world from our real world is part of the reason why people love the show so much. ATLA balances strong world-building, realistic characters, humor, and meaningful themes, in a way that is executed so well that “Viewers are able to get lost in the lore, cute animals, and imagine ourselves as benders, but we do not become lost, we can still see ourselves in it,” as Ms. Ott puts it nicely.
 
-![](/media/the-rebirth-of-avatar-the-last-airbender-image3.png)
+![](/media/old-images/the-rebirth-of-avatar-the-last-airbender-image3.png)
 
-![](/media/the-rebirth-of-avatar-the-last-airbender-image4.png)
+![](/media/old-images/the-rebirth-of-avatar-the-last-airbender-image4.png)
 
-![](/media/the-rebirth-of-avatar-the-last-airbender-image2.png)
+![](/media/old-images/the-rebirth-of-avatar-the-last-airbender-image2.png)
 
 <https://trends.google.com/trends/explore?geo=US&q=Avatar:%20the%20Last%20Airbender>

@@ -4,13 +4,13 @@ authors: ["Muhammed"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-lemon-s-top-8-scariest-halloween-costumes-image1.png"
+cover: "/media/old-images/the-lemon-s-top-8-scariest-halloween-costumes-image1.png"
 draft: false
 review_required: false
 date: 2022-10-18
 ---
 
-![](/media/the-lemon-s-top-8-scariest-halloween-costumes-image1.png)
+![](/media/old-images/the-lemon-s-top-8-scariest-halloween-costumes-image1.png)
 
 By Muhammed “Zoinks” Khan & Will “Ruh-Roh” Salzarulo
 

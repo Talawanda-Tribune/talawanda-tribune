@@ -4,13 +4,13 @@ authors: ["Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-star-wars-jedi-survivor-image1.jpg"
+cover: "/media/old-images/review-star-wars-jedi-survivor-image1.jpg"
 draft: false
 review_required: false
 date: 2023-05-05
 ---
 
-![](/media/review-star-wars-jedi-survivor-image1.jpg)
+![](/media/old-images/review-star-wars-jedi-survivor-image1.jpg)
 
 **DISCLAIMER: REVIEWER HAS NOT FINISHED THE MAIN STORY**
 

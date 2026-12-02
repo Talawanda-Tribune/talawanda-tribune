@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/journalism-students-produce-podcast.png"
+cover: "/media/old-images/journalism-students-produce-podcast.png"
 draft: false
 review_required: false
 date: 2020-02-05

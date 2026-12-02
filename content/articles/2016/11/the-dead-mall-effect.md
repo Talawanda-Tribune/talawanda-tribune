@@ -4,7 +4,7 @@ authors: ["Ben Phillips"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-dead-mall-effect-image1.jpg"
+cover: "/media/old-images/the-dead-mall-effect-image1.jpg"
 draft: false
 review_required: false
 date: 2016-11-18
@@ -60,6 +60,6 @@ A: Oh yes often, I remember robberies and especially I remember people that woul
 
 Editor’s Note: Many malls in America are considered “dead” and these corpse buildings symbolize the socio-economic decline of once burgeoning suburbs. Viceland’s show “Abandoned” focused on Northeast, Ohio as a “mecca” of ghost malls.
 
-![](/media/the-dead-mall-effect-image1.jpg)
+![](/media/old-images/the-dead-mall-effect-image1.jpg)
 
 Still from “Ghost Malls” on Viceland’s “Abandoned”

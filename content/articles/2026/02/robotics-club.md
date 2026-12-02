@@ -6,14 +6,14 @@ authors:
 nickname: ""
 categories: ["Needs Review"]
 tags: []
-cover: "/media/robotics-club-article-image2.png"
+cover: "/media/old-images/robotics-club-article-image2.png"
 draft: false
 date: 2026-02-14
 ---
 
 *Daniel Kidd is not only a member of The Talawanda Tribune, he is also in Talawanda High School’s Robotic Club. Daniel and Alayna sat down and discussed THS Robotics Club advised by science teacher Heidi Schran.*
 
-![](/media/robotics-club-article-image2.png)
+![](/media/old-images/robotics-club-article-image2.png)
 
 What do you do in Robotics Club?
 
@@ -33,7 +33,7 @@ What would you say is the most enjoyable part of Robotics Club?
 
 *My personal favorite part of Robotics Club is either the outreach portion of the club or right before the competition, when we spend plenty of time working on the robot. Some of the outreach we have done this year is the Aviation day in august, when we went to the Oxford Airport and drove the robot around, and let some of the kids there drive it through a short obstacle course. We also went to the middle school's fall festival event, where we had the students drive the robot around, and pick up cups with candy. My next favorite part of the club is the week leading up to a competition, such as this week, where at least a few of us meet every day, and I take the robot home each day.*
 
-![](/media/robotics-club-article-image1.jpg)
+![](/media/old-images/robotics-club-article-image1.jpg)
 
 What do you think is the most valuable thing you learn in robotics club?
 

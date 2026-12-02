@@ -4,7 +4,7 @@ authors: ["MUHAMMED KHAN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/staying-positive-and-working-hard-ths-cross-country-image3.jpg"
+cover: "/media/old-images/staying-positive-and-working-hard-ths-cross-country-image3.jpg"
 draft: false
 review_required: false
 date: 2020-09-13
@@ -78,6 +78,6 @@ Saturday, November 7 – THS @ State (Columbus – Fortress Obetz)
 
 PHOTOS TAKEN BY PAGE FARMER
 
-![](/media/staying-positive-and-working-hard-ths-cross-country-image3.jpg)
+![](/media/old-images/staying-positive-and-working-hard-ths-cross-country-image3.jpg)
 
-![](/media/staying-positive-and-working-hard-ths-cross-country-image2.jpg)![](/media/staying-positive-and-working-hard-ths-cross-country-image1.jpg)
+![](/media/old-images/staying-positive-and-working-hard-ths-cross-country-image2.jpg)![](/media/old-images/staying-positive-and-working-hard-ths-cross-country-image1.jpg)

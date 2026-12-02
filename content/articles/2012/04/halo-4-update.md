@@ -4,7 +4,7 @@ authors: ["Justin Nipper"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/halo-4-update-image1.png"
+cover: "/media/old-images/halo-4-update-image1.png"
 draft: false
 review_required: false
 date: 2012-04-04
@@ -28,10 +28,10 @@ I will give more updates on Halo 4 later, when more information is announced. 34
 
 I’m Justin Nipper, and you just visited the Gaming Corner.
 
-![](/media/halo-4-update-image1.png)
+![](/media/old-images/halo-4-update-image1.png)
 
-![](/media/halo-4-update-image2.png)
+![](/media/old-images/halo-4-update-image2.png)
 
-![](/media/halo-4-update-image3.png)
+![](/media/old-images/halo-4-update-image3.png)
 
 [^1]: Updated 2.5.25 and all broken links removed

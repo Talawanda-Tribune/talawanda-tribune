@@ -4,7 +4,7 @@ authors: ["harper"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-background-of-travel-baseball-image1.jpg"
+cover: "/media/old-images/the-background-of-travel-baseball-image1.jpg"
 draft: false
 review_required: false
 date: 2015-09-16
@@ -12,7 +12,7 @@ date: 2015-09-16
 
 Whether it is a local team, in your backyard, or on a travel team, there are always opportunities to play baseball. Costs for a team can range from \$50 to \$3000. Occasionally, it can be free because of sponsors. Playing select and travel sports baseball can be the most fun and more competitive.
 
-Lots of athletes play for a select league. For example, a select league in Ohio is the Southwest Ohio League (SWOL). SWOL has been around for 31 years, and keeps getting bigger. They currently have over 650 teams. SWOL president, Larry Redwine, said “I have just gone with the flow as to the vision for the league.” Redwine said they started as just a 16u league, but soon after different age groups kept joining. You can play select baseball from the age of eight and up to 18.![](/media/the-background-of-travel-baseball-image1.jpg)
+Lots of athletes play for a select league. For example, a select league in Ohio is the Southwest Ohio League (SWOL). SWOL has been around for 31 years, and keeps getting bigger. They currently have over 650 teams. SWOL president, Larry Redwine, said “I have just gone with the flow as to the vision for the league.” Redwine said they started as just a 16u league, but soon after different age groups kept joining. You can play select baseball from the age of eight and up to 18.![](/media/old-images/the-background-of-travel-baseball-image1.jpg)
 
 Travel sports tend to get pricey. Some teams can cost \$5000, but that includes all uniforms, league fees, tournament fees and player insurance. Lots of teams look to get sponsored so they can help players afford the cost. Big tournaments such as Perfect Game can cost \$2000 for a team. As for insurance, most leagues require \$1000 depending on how many players are on the team.
 

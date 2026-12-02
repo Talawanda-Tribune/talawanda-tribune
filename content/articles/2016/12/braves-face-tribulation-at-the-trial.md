@@ -4,7 +4,7 @@ authors: ["Charis Whalen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/braves-face-tribulation-at-the-trial-image1.jpg"
+cover: "/media/old-images/braves-face-tribulation-at-the-trial-image1.jpg"
 draft: false
 review_required: false
 date: 2016-12-22
@@ -20,4 +20,4 @@ Talawanda High School Mock Trial will be sending two teams to the Butler County 
 
 Talawanda’s participation in the Mock Hawk this year was funded by the Oxford Community Foundation through the Butler Co. Bar Foundation Fund.
 
-![](/media/braves-face-tribulation-at-the-trial-image1.jpg)Mock Trial members cross the street after the Mock Hawk.
+![](/media/old-images/braves-face-tribulation-at-the-trial-image1.jpg)Mock Trial members cross the street after the Mock Hawk.

@@ -4,7 +4,7 @@ authors: ["BRADYN SPURLOCK"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ffa-fun-week-image1.jpg"
+cover: "/media/old-images/ffa-fun-week-image1.jpg"
 draft: false
 review_required: false
 date: 2018-02-27
@@ -16,4 +16,4 @@ On February 20-23 the Talawanda FFA chapter participated in activities such Clas
 
 FFA fun week is a good way to get the students up and moving as well as commemorate the dedication George Washington had to feeding the Future Farmers of America. Even 286 years later he is still one of America’s most beloved agriculturist who, even after being named the first President of the United States, went back home to virginia to grow his crops and live a normal life of a farmer.
 
-![](/media/ffa-fun-week-image1.jpg)
+![](/media/old-images/ffa-fun-week-image1.jpg)

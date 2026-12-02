@@ -4,13 +4,13 @@ authors: ["Lauren Dysert"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/music-notes-the-land-is-inhospitable-and-so-are-we-mitski-2023-review-image1.png"
+cover: "/media/old-images/music-notes-the-land-is-inhospitable-and-so-are-we-mitski-2023-review-image1.png"
 draft: false
 review_required: false
 date: 2023-11-03
 ---
 
-![](/media/music-notes-the-land-is-inhospitable-and-so-are-we-mitski-2023-review-image1.png)
+![](/media/old-images/music-notes-the-land-is-inhospitable-and-so-are-we-mitski-2023-review-image1.png)
 
 Mitski, a Japanese-American indie-pop singer, released her 6th studio album, “The Land is Inhospitable and So Are We” on September 15, 2023, just a year and a half after the release of her album “Laurel Hell”. She is known for her orchestral instrumentals, gut-wrenching lyrics, as well as her delicate yet angsty energy that radiates through every song without fail.
 

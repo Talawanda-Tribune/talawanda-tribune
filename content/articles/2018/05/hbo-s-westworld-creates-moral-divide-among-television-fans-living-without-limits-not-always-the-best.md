@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/hbo-s-westworld-creates-moral-divide-among-television-fans-living-without-limits-not-always-the-best-image1.jpg"
+cover: "/media/old-images/hbo-s-westworld-creates-moral-divide-among-television-fans-living-without-limits-not-always-the-best-image1.jpg"
 draft: false
 review_required: false
 date: 2018-05-22
@@ -38,6 +38,6 @@ The unfortunate detail of all of this that I find most disturbing is the fact th
 
 It’s frightening to imagine that such technology could be at all available to us, within any span of time, and humanity and consciousness could become such an ignored subject. The suffering of any being, whether natural or synthetic, should be regarded as a relevant concern. What would be better than that, even? Leaving artificial intelligence to shows like “Westworld” instead of making them a reality.
 
-![](/media/hbo-s-westworld-creates-moral-divide-among-television-fans-living-without-limits-not-always-the-best-image1.jpg)
+![](/media/old-images/hbo-s-westworld-creates-moral-divide-among-television-fans-living-without-limits-not-always-the-best-image1.jpg)
 
 Photo Cred: John P. Johnson/HBO

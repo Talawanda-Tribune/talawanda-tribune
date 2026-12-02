@@ -4,7 +4,7 @@ authors: ["Thomas Harper"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/spoiler-alert-dead-poets-society-reviewed-image1.jpg"
+cover: "/media/old-images/spoiler-alert-dead-poets-society-reviewed-image1.jpg"
 draft: false
 review_required: false
 date: 2023-11-10
@@ -34,6 +34,6 @@ Mr. Keating might be one of my favorite characters in all of cinema. From the ve
 
 There are so many things this film does right. It tells a beautiful story that advocates for the very necessary freedom in student youth. It convincingly teaches the reader why teens need independence through the actions these relatable characters take and showing the consequences of controlling your child’s life. *Dead Poets Society* is an emotional and dramatic masterpiece of teen film that is completely unique to its genre and has become one of my favorite films of all time.
 
-![](/media/spoiler-alert-dead-poets-society-reviewed-image1.jpg)
+![](/media/old-images/spoiler-alert-dead-poets-society-reviewed-image1.jpg)
 
 *Dead Poets Society last scene (1989 Touchstone Pictures)*

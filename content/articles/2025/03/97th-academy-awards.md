@@ -8,7 +8,7 @@ tags:
   - Oscars
   - Academy Awards
   - Movies
-cover: /media/97th-academy-awards.png
+cover: /media/old-images/97th-academy-awards.png
 draft: false
 date: 2025-03-03
 ---

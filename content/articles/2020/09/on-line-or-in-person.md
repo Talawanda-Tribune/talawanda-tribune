@@ -4,7 +4,7 @@ authors: ["Channel 85 Productions"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: false
 date: 2020-09-29

@@ -4,13 +4,13 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image18.jpg"
+cover: "/media/old-images/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image18.jpg"
 draft: false
 review_required: false
 date: 2016-12-12
 ---
 
-![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image18.jpg)The first time I heard The Bad Plus I was at a record store in Hamilton, Ohio called Galaxy CD. And, without getting overly nostalgic and truly showing my age, I’ll just say: man, I really miss that place.
+![](/media/old-images/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image18.jpg)The first time I heard The Bad Plus I was at a record store in Hamilton, Ohio called Galaxy CD. And, without getting overly nostalgic and truly showing my age, I’ll just say: man, I really miss that place.
 
 Anyway, I was there with my best friend, Andy, and he had said he had heard The Bad Plus on NPR on his way down to Oxford. Galaxy had a copy of the album *Give* in their used bin, so I (as we used to do before we could just look it up on YouTube or whatever) popped the CD into the listening station, put on the set of headphones, listened, and immediately bought the album.
 
@@ -22,36 +22,4 @@ And the show…it was remarkable. It is almost disorienting at times how the mem
 
 Overall, the show was incredible, exactly what I had expected from this group. From here, The Bad Plus go on to Indianapolis, Detroit, and their hometown of Minneapolis before a lengthy run through the New Year at the Village Vanguard in New York.
 
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image3.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image5.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image14.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image6.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image1.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image17.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image13.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image8.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image15.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image12.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image9.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image16.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image7.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image11.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image10.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image4.jpg)
->
-> ![](/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time-image2.jpg)
+{{< photostory src=/media/jazz-group-the-bad-plus-visit-cincinnati-for-first-time/ >}}

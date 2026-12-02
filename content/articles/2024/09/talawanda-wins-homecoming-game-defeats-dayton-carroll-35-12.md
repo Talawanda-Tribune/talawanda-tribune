@@ -4,7 +4,7 @@ authors: ["Thomas Harper"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-beats-dayton-carroll-hoco-game.png"
+cover: "/media/old-images/ths-beats-dayton-carroll-hoco-game.png"
 draft: false
 review_required: false
 date: 2024-09-20

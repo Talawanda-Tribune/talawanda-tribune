@@ -2,7 +2,7 @@
 title: "The Wall: Complete and Total Unbiased Reporting"
 authors:
   - Ben Phillips
-cover: "/media/the-wall-complete-and-total-unbiased-reporting.jpg"
+cover: "/media/old-images/the-wall-complete-and-total-unbiased-reporting.jpg"
 draft: false
 date: 2016-09-09
 ---

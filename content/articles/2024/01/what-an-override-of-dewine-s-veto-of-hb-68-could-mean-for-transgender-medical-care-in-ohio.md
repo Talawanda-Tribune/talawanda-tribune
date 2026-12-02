@@ -4,13 +4,13 @@ authors: ["Eliza Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/what-an-override-of-dewine-s-veto-of-hb-68-could-mean-for-transgender-medical-care-in-ohio-image1.png"
+cover: "/media/old-images/what-an-override-of-dewine-s-veto-of-hb-68-could-mean-for-transgender-medical-care-in-ohio-image1.png"
 draft: false
 review_required: false
 date: 2024-01-21
 ---
 
-![](/media/what-an-override-of-dewine-s-veto-of-hb-68-could-mean-for-transgender-medical-care-in-ohio-image1.png)
+![](/media/old-images/what-an-override-of-dewine-s-veto-of-hb-68-could-mean-for-transgender-medical-care-in-ohio-image1.png)
 
 On December 29th, Ohio Governor Mike DeWine vetoed [HB 68](https://search-prod.lis.state.oh.us/solarapi/v1/general_assembly_135/bills/hb68/EN/05/hb68_05_EN?format=pdf), which would have banned gender-affirming care for transgender people under 18. Shortly afterwards, on January 5th, Governor DeWine signed an [executive order](https://governor.ohio.gov/media/executive-orders/executive-order-2024-01D) to “prohibit gender transition surgeries on anyone under the age of 18 in Ohio’s hospitals and health care facilities.”
 

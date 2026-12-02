@@ -4,13 +4,13 @@ authors: ["Luca Berberich"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/snailfish-cuties-of-the-deep-image1.png"
+cover: "/media/old-images/snailfish-cuties-of-the-deep-image1.png"
 draft: false
 review_required: false
 date: 2023-09-21
 ---
 
-![](/media/snailfish-cuties-of-the-deep-image1.png)
+![](/media/old-images/snailfish-cuties-of-the-deep-image1.png)
 
 Photo credit: DIVE Magazine
 

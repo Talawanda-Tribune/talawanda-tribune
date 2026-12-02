@@ -4,7 +4,7 @@ authors: ["Morgan Murray"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/hungry-for-a-good-film-the-hunger-games-image2.jpg"
+cover: "/media/old-images/hungry-for-a-good-film-the-hunger-games-image2.jpg"
 draft: false
 review_required: false
 date: 2012-03-28
@@ -12,11 +12,11 @@ date: 2012-03-28
 
 - 
 
-![](/media/hungry-for-a-good-film-the-hunger-games-image2.jpg)
+![](/media/old-images/hungry-for-a-good-film-the-hunger-games-image2.jpg)
 
-![](/media/hungry-for-a-good-film-the-hunger-games-image1.jpg)
+![](/media/old-images/hungry-for-a-good-film-the-hunger-games-image1.jpg)
 
-![](/media/hungry-for-a-good-film-the-hunger-games-image3.jpg)
+![](/media/old-images/hungry-for-a-good-film-the-hunger-games-image3.jpg)
 
 In one of the first blockbusters of the year, *The Hunger Games* was released at Midnight on Friday, March 23, 2012.
 

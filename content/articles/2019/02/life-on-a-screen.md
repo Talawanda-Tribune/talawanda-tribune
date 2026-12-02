@@ -4,7 +4,7 @@ authors: ["ALYSSA SMITH"]
 nickname: ""
 categories: ["Technology"]
 tags: []
-cover: "/media/life-on-a-screen.jpg"
+cover: "/media/old-images/life-on-a-screen.jpg"
 draft: false
 review_required: false
 date: 2019-02-07

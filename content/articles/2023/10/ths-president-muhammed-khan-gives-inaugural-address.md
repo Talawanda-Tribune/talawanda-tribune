@@ -4,7 +4,7 @@ authors: ["Definitely Not Written by President Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-president-muhammed-khan-gives-inaugural-address-image1.jpg"
+cover: "/media/old-images/ths-president-muhammed-khan-gives-inaugural-address-image1.jpg"
 draft: false
 review_required: false
 date: 2023-10-03
@@ -42,6 +42,6 @@ I’m a little sleepy now. Rest now my children. Until next time!
 
 END OF TRANSCRIPT
 
-![](/media/ths-president-muhammed-khan-gives-inaugural-address-image1.jpg)
+![](/media/old-images/ths-president-muhammed-khan-gives-inaugural-address-image1.jpg)
 
 \*Ragnor is a fabled beast who may or may not reside in the dungeons under THS.

@@ -4,7 +4,7 @@ authors: ["Victoria Dobson"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/fourteen-things-about-love.jpg"
+cover: "/media/old-images/fourteen-things-about-love.jpg"
 draft: false
 review_required: false
 date: 2018-02-14

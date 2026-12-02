@@ -4,7 +4,7 @@ authors: ["Kate Bulanda"]
 nickname: ""
 categories: ["School", "Local"]
 tags: ["School Board"]
-cover: "/media/filling-the-seat-talawanda-board-of-education-chooses-matt-wyatt-to-fill-vacant-seat-image1.jpg"
+cover: "/media/old-images/filling-the-seat-talawanda-board-of-education-chooses-matt-wyatt-to-fill-vacant-seat-image1.jpg"
 draft: false
 date: 2024-10-03
 ---
@@ -21,7 +21,7 @@ Before the adjournment of the meeting, board member Dawn King addressed Mr. Carv
 
 The next Talawanda Board of Education meeting will be held on Thursday, October 17th at 7:00pm.
 
-![](/media/filling-the-seat-talawanda-board-of-education-chooses-matt-wyatt-to-fill-vacant-seat-image1.jpg)
+![](/media/old-images/filling-the-seat-talawanda-board-of-education-chooses-matt-wyatt-to-fill-vacant-seat-image1.jpg)
 
 Mr. Wyatt being sworn in on September 30, 2004 at Talawanda BOE meeting (Photo Cred: Talawanda City Schools)
 

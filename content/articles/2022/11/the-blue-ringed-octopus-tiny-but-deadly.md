@@ -4,13 +4,13 @@ authors: ["Luca Berberich"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-blue-ringed-octopus-tiny-but-deadly-image1.png"
+cover: "/media/old-images/the-blue-ringed-octopus-tiny-but-deadly-image1.png"
 draft: false
 review_required: false
 date: 2022-11-29
 ---
 
-![](/media/the-blue-ringed-octopus-tiny-but-deadly-image1.png)
+![](/media/old-images/the-blue-ringed-octopus-tiny-but-deadly-image1.png)
 
 (src: https://www.animalspot.net/blue-ringed-octopus.html)
 

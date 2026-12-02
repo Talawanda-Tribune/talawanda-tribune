@@ -4,7 +4,7 @@ authors: ["STAFF"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/tribune-tunes-songs-for-a-rainy-day.jpg"
+cover: "/media/old-images/tribune-tunes-songs-for-a-rainy-day.jpg"
 draft: false
 review_required: false
 date: 2018-09-25

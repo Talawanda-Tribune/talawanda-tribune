@@ -4,7 +4,7 @@ authors: ["Austin Howard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/clinton-wins-popular-vote-trump-wins-electoral.jpg"
+cover: "/media/old-images/clinton-wins-popular-vote-trump-wins-electoral.jpg"
 draft: false
 review_required: false
 date: 2016-11-10

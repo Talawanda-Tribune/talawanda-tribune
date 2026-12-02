@@ -4,13 +4,13 @@ authors: ["laureltilton"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/league-of-her-own-image1.jpg"
+cover: "/media/old-images/league-of-her-own-image1.jpg"
 draft: false
 review_required: false
 date: 2014-02-21
 ---
 
-A precise flick of the wrist sends the flag spinning into the air, only seconds will pass before it will spiral back down to earth. In those few short moments thoughts will race through her mind: step out, spin, land, catch. Time is up, but with nimble fingers and limbs she catches the flag just in time. It’s a routine in and of itself, but it is also part of something much greater.![](/media/league-of-her-own-image1.jpg)
+A precise flick of the wrist sends the flag spinning into the air, only seconds will pass before it will spiral back down to earth. In those few short moments thoughts will race through her mind: step out, spin, land, catch. Time is up, but with nimble fingers and limbs she catches the flag just in time. It’s a routine in and of itself, but it is also part of something much greater.![](/media/old-images/league-of-her-own-image1.jpg)
 
 This is color guard.
 
@@ -20,7 +20,7 @@ Dating back to her sophomore year in 2011, Heil’s life has become dedicated to
 
 “I wanted to march a drum corps really bad and they only take brass instruments and drummers – and the color guard, of course, and I play flute. Which isn’t a brass instrument. Guard was kind of my way to get in,” Heil explained.
 
-Heil spent the summer of 2013 marching with Boston Crusaders, a drum corps based out of Massachusetts. Over the course of their season, which spans the better part of the summer, the members performed in over 40 competitions and had blocked rehearsals almost every day.![](/media/league-of-her-own-image2.jpg)
+Heil spent the summer of 2013 marching with Boston Crusaders, a drum corps based out of Massachusetts. Over the course of their season, which spans the better part of the summer, the members performed in over 40 competitions and had blocked rehearsals almost every day.![](/media/old-images/league-of-her-own-image2.jpg)
 
 “Sometimes we’ll have one block, and that can be anywhere between two and five hours,” Heil said, “But, sometimes we’ll have two blocks, so, like, four hours and another four hours, or four hours and two hours.”
 
@@ -30,7 +30,7 @@ The long rehearsals and the dedication of the performers paid off, bringing the 
 
 Although they have their similarities, drum corps and winter guard are vastly different. While drum corps are limited to 150 members per group, winter guard features only guard members with a smaller limit of 40 performers per group.
 
-![](/media/league-of-her-own-image3.jpg)
+![](/media/old-images/league-of-her-own-image3.jpg)
 
 Heil is currently a part of O2, a winter guard founded by the O Foundation for the Arts based in Dayton, Ohio. These rehearsals can run anywhere up to 12 hours but are not without cause. Their work has led the O2 Colorguard to two Winter Guard International Open Class Gold Medal wins, one in 2010 and one in 2012.
 

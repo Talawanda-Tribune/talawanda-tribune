@@ -4,7 +4,7 @@ authors: ["ELLEN HEYOB"]
 nickname: ""
 categories: ["Local", "News"]
 tags: []
-cover: "/media/an-ugly-club.jpg"
+cover: "/media/old-images/an-ugly-club.jpg"
 draft: false
 review_required: false
 date: 2018-10-31

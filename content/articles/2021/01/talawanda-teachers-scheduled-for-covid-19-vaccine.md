@@ -4,7 +4,7 @@ authors: ["Rita Barclay-Hart"]
 nickname: ""
 categories: ["Local", "News", "School"]
 tags: ["covid vaccinations"]
-cover: "/media/talawanda-teachers-scheduled-for-covid-19-vaccine.png"
+cover: "/media/old-images/talawanda-teachers-scheduled-for-covid-19-vaccine.png"
 draft: false
 review_required: false
 date: 2021-01-27

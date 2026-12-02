@@ -4,7 +4,7 @@ authors: ["KE FISHER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/young-people-encouraged-to-do-their-part-in-elections.jpg"
+cover: "/media/old-images/young-people-encouraged-to-do-their-part-in-elections.jpg"
 draft: false
 review_required: false
 date: 2018-11-07

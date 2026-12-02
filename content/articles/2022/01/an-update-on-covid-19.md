@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/an-update-on-covid-19-image1.png"
+cover: "/media/old-images/an-update-on-covid-19-image1.png"
 draft: false
 review_required: false
 date: 2022-01-25
@@ -20,9 +20,9 @@ Recently, the district stopped displaying a COVID chart on their website. So, we
 
 The data in the recent report is based on cases on Jan. 14-15. The main data is shown below:
 
-![](/media/an-update-on-covid-19-image1.png)
+![](/media/old-images/an-update-on-covid-19-image1.png)
 
-![](/media/an-update-on-covid-19-image2.png)
+![](/media/old-images/an-update-on-covid-19-image2.png)
 
 As shown in the table above, the number of cases reported for Oxford, Ohio was 5,159 (230 new cases from 1/09-1/15). The full report can be found at the following link: <http://health.bcohio.us/CovidReportButlerCounty%201.15.22.pdf>
 

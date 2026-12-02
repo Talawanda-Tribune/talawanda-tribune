@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/oxford-ice-cream-review.jpg"
+cover: "/media/old-images/oxford-ice-cream-review.jpg"
 draft: false
 review_required: false
 date: 2016-11-18

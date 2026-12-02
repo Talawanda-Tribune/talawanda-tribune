@@ -4,15 +4,15 @@ authors: ["Katie Johnston"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/do-you-know-where-the-name-talawanda-comes-from-image2.jpg"
+cover: "/media/old-images/do-you-know-where-the-name-talawanda-comes-from-image2.jpg"
 draft: false
 review_required: false
 date: 2015-12-18
 ---
 
-![](/media/do-you-know-where-the-name-talawanda-comes-from-image2.jpg)
+![](/media/old-images/do-you-know-where-the-name-talawanda-comes-from-image2.jpg)
 
-![](/media/do-you-know-where-the-name-talawanda-comes-from-image3.jpg)
+![](/media/old-images/do-you-know-where-the-name-talawanda-comes-from-image3.jpg)
 
 Talawanda High School on University Park Blvd. in Oxford, OH.
 
@@ -24,13 +24,13 @@ Daryl Baldwin of the Myaamia Center said, “The word Talawanda does not come fr
 
 The fact that it’s common for native terms to be found in places other than a tribe’s native area came into play when I discovered that there are two other “Tallawanda” roads in Massachusetts. Despite the knowledge that Talawanda was probably not a Shawnee word, I set to work trying to find out if there were Shawnee tribes in both Ohio and Massachusetts. There were not. This discovery just increased my confusion and curiosity.
 
-> ![](/media/do-you-know-where-the-name-talawanda-comes-from-image4.jpg)
+> ![](/media/old-images/do-you-know-where-the-name-talawanda-comes-from-image4.jpg)
 >
 > Tallewanda Springs Park.
 
 Later, I came across the Ohio Department of National Resources (DNR) Department of Watercraft’s page for Four-Mile Creek. It stated Four-Mile has also been referred to as Talawanda Creek. General Arthur St. Clair and his troops were some of the first Europeans in what is now Hamilton. They renamed the creek Four-Mile Creek based on how far it was from Fort Hamilton. It’s unclear what the name actually means, but for the most part, it’s agreed that it refers to water. It’s been said to mean clear waters, winding waters, still waters, muddy waters, cloudy waters and, if you’re one author from the 1900s, beautiful maiden.
 
-![](/media/do-you-know-where-the-name-talawanda-comes-from-image1.jpg)
+![](/media/old-images/do-you-know-where-the-name-talawanda-comes-from-image1.jpg)
 
 The old Talawanda Springs bottling facility.
 

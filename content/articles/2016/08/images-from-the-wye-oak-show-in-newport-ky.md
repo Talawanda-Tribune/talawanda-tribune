@@ -4,13 +4,13 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/images-from-the-wye-oak-show-in-newport-ky-image27.jpg"
+cover: "/media/old-images/images-from-the-wye-oak-show-in-newport-ky-image27.jpg"
 draft: false
 review_required: false
 date: 2016-08-08
 ---
 
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image27.jpg)
+![](/media/old-images/images-from-the-wye-oak-show-in-newport-ky-image27.jpg)
 
 Wye Oak, made up of Andy Stack and Jenn Wasner, performed at the Southgate House Revival on Sunday, August 7 in support of their new record, *Tween*.
 
@@ -20,58 +20,6 @@ What was most impressive about this show was the huge sound this duo puts out. U
 
 Check out images from the show below, as well as a video of their live performance on Seattle’s KEXP.
 
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image14.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image3.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image22.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image4.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image25.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image9.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image16.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image13.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image5.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image10.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image17.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image15.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image6.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image8.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image19.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image1.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image11.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image24.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image2.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image20.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image28.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image12.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image21.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image23.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image7.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image26.jpg)
-
-![](/media/images-from-the-wye-oak-show-in-newport-ky-image18.jpg)
+{{< photostory src=/media/images-from-the-wye-oak-show-in-newport-ky/ >}}
 
 [^1]: Updated 2.15.25 and broken links removed

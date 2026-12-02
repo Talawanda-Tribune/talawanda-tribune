@@ -4,7 +4,7 @@ authors: ["Cameron Gieske"]
 nickname: "Cameron “Rotten Tomatoes” Gieske"
 categories: [""]
 tags: []
-cover: "/media/alarum-movie-review.jpg"
+cover: "/media/old-images/alarum-movie-review.jpg"
 draft: false
 date: 2025-02-18
 ---

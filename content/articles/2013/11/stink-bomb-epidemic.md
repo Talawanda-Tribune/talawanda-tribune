@@ -4,7 +4,7 @@ authors: ["Olivia Fitzgerald"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/stink-bomb-epidemic.jpg"
+cover: "/media/old-images/stink-bomb-epidemic.jpg"
 draft: false
 review_required: false
 date: 2013-11-25

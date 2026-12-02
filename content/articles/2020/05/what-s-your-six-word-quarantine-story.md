@@ -4,13 +4,13 @@ authors: ["waxy"]
 nickname: ""
 categories: [""]
 tags: []
-cover: "/media/what-s-your-six-word-quarantine-story-image3.jpg"
+cover: "/media/old-images/what-s-your-six-word-quarantine-story-image3.jpg"
 draft: false
 review_required: false
 date: 2020-05-13
 ---
 
-![](/media/what-s-your-six-word-quarantine-story-image3.jpg)
+![](/media/old-images/what-s-your-six-word-quarantine-story-image3.jpg)
 
 By THS STUDENTS
 
@@ -28,7 +28,7 @@ Misses stunting with my cheer friends.
 
 Look bad; doing good; not sick.
 
-![](/media/what-s-your-six-word-quarantine-story-image2.jpg)
+![](/media/old-images/what-s-your-six-word-quarantine-story-image2.jpg)
 
 I’ve got nothing better to do.
 
@@ -40,7 +40,7 @@ Procrastinate via civ vi and youtube.
 
 BTS, no drama, and long naps.
 
-![](/media/what-s-your-six-word-quarantine-story-image6.jpg)
+![](/media/old-images/what-s-your-six-word-quarantine-story-image6.jpg)
 
 Family time, working with animals, bored.
 
@@ -52,7 +52,7 @@ Wake up, homework, eat, sleep, again.
 
 Running, workouts, eating, sleeping, bad haircut.
 
-![](/media/what-s-your-six-word-quarantine-story-image4.jpg)
+![](/media/old-images/what-s-your-six-word-quarantine-story-image4.jpg)
 
 Puppies, dancing, swimming — not that bad.
 
@@ -64,7 +64,7 @@ Watching reality tv again, with dog.
 
 Missing social life to the fullest.
 
-![](/media/what-s-your-six-word-quarantine-story-image1.jpg)
+![](/media/old-images/what-s-your-six-word-quarantine-story-image1.jpg)
 
 Been getting hurt way too much.
 
@@ -76,6 +76,6 @@ Want to game, dad says “no.”
 
 Hate homework, but still do it.
 
-![](/media/what-s-your-six-word-quarantine-story-image5.jpg)
+![](/media/old-images/what-s-your-six-word-quarantine-story-image5.jpg)
 
 

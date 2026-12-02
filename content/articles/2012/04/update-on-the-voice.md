@@ -4,7 +4,7 @@ authors: ["Lauren South"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: false
 date: 2012-04-17

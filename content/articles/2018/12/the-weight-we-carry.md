@@ -6,11 +6,11 @@ authors:
 categories:
   - News
   - School
-cover: /media/the-weight-we-carry-image1.png
+cover: /media/old-images/the-weight-we-carry-image1.png
 draft: false
 date: 2018-12-26
 ---
-![](/media/the-weight-we-carry-image1.png)
+![](/media/old-images/the-weight-we-carry-image1.png)
 
 There’s things you can see: textbooks, Chromebook, a lot of pencils, some gum, notebooks we never write in, headphones and deodorant because people just need to second-coat that throughout the day.
 
@@ -30,7 +30,7 @@ There are also health problems that come with wearing a backpack that is too hea
 
 Lighten your load, and wear your backpack properly to prevent these issues. If you cannot remember your locker number or lock combination ask the office staff.
 
-![](/media/the-weight-we-carry-image2.jpg)
+![](/media/old-images/the-weight-we-carry-image2.jpg)
 
 **The Mental/Emotional Toll of Backpack Weight**
 
@@ -66,5 +66,5 @@ Two of the four teachers interviewed said that that their classes weren’t stre
 
 One thing is for sure, regardless of whether or not teachers believe it, Talawanda High School students are stressed about school and carrying a lot of weight on their shoulders.
 
-![](/media/the-weight-we-carry-image3.jpg)
+![](/media/old-images/the-weight-we-carry-image3.jpg)
 

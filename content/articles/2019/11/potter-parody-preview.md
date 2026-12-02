@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["Arts and Entertainment", "Photo Galleries", "Theater"]
 tags: ["Drama", "Harry Potter", "Puffs"]
-cover: "/media/potter-parody-preview-image14.jpg"
+cover: "/media/potter-parody-preview/001-potter-parody-preview-image14.jpg"
 draft: false
 review_required: false
 date: 2019-11-15
@@ -16,84 +16,4 @@ Tickets are on sale now and the play runs Nov. 14 through Nov. 16, 2019 at 7 p.m
 
 ### 
 
-> ![](/media/potter-parody-preview-image14.jpg)
-
-![](/media/potter-parody-preview-image30.jpg)
-
-![](/media/potter-parody-preview-image32.jpg)
-
-![](/media/potter-parody-preview-image38.jpg)
-
-![](/media/potter-parody-preview-image9.jpg)
-
-![](/media/potter-parody-preview-image3.jpg)
-
-![](/media/potter-parody-preview-image36.jpg)
-
-![](/media/potter-parody-preview-image24.jpg)
-
-![](/media/potter-parody-preview-image2.jpg)
-
-![](/media/potter-parody-preview-image44.jpg)
-
-![](/media/potter-parody-preview-image19.jpg)
-
-![](/media/potter-parody-preview-image6.jpg)
-
-![](/media/potter-parody-preview-image40.jpg)
-
-![](/media/potter-parody-preview-image11.jpg)
-
-![](/media/potter-parody-preview-image39.jpg)
-
-![](/media/potter-parody-preview-image16.jpg)
-
-![](/media/potter-parody-preview-image15.jpg)
-
-![](/media/potter-parody-preview-image1.jpg)
-
-![](/media/potter-parody-preview-image33.jpg)
-
-![](/media/potter-parody-preview-image13.jpg)
-
-![](/media/potter-parody-preview-image22.jpg)
-
-![](/media/potter-parody-preview-image7.jpg)
-
-![](/media/potter-parody-preview-image18.jpg)
-
-![](/media/potter-parody-preview-image35.jpg)
-
-![](/media/potter-parody-preview-image28.jpg)
-
-![](/media/potter-parody-preview-image21.jpg)
-
-![](/media/potter-parody-preview-image12.jpg)
-
-![](/media/potter-parody-preview-image8.jpg)![](/media/potter-parody-preview-image42.jpg)
-
-![](/media/potter-parody-preview-image34.jpg)
-
-![](/media/potter-parody-preview-image20.jpg)
-
-![](/media/potter-parody-preview-image26.jpg)
-
-![](/media/potter-parody-preview-image4.jpg)
-
-![](/media/potter-parody-preview-image43.jpg)
-
-![](/media/potter-parody-preview-image37.jpg)![](/media/potter-parody-preview-image29.jpg)
-
-![](/media/potter-parody-preview-image5.jpg)
-
-![](/media/potter-parody-preview-image27.jpg)
-
-![](/media/potter-parody-preview-image41.jpg)
-
-![](/media/potter-parody-preview-image10.jpg)
-
-![](/media/potter-parody-preview-image23.jpg)
-
-![](/media/potter-parody-preview-image25.jpg)![](/media/potter-parody-preview-image31.jpg)
-
-![](/media/potter-parody-preview-image17.jpg)
+{{< photostory src=/media/potter-parody-preview/ >}}

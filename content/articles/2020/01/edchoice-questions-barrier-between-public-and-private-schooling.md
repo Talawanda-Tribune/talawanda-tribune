@@ -4,7 +4,7 @@ authors: ["Rita Armitage"]
 nickname: ""
 categories: ["Local", "News", "School"]
 tags: ["Bogan", "Ed Choice", "School funding"]
-cover: "/media/edchoice-questions-barrier-between-public-and-private-schooling-image1.jpg"
+cover: "/media/old-images/edchoice-questions-barrier-between-public-and-private-schooling-image1.jpg"
 draft: false
 review_required: false
 date: 2020-01-31
@@ -14,7 +14,7 @@ EdChoice is a program in Ohio described by the Ohio Department of Education as a
 
 This program currently effects 487 Ohio schools, but none in the Talawanda School District. However, on Feb. 1, 2020, Bogan will become one of the designated schools.
 
-![](/media/edchoice-questions-barrier-between-public-and-private-schooling-image1.jpg)
+![](/media/old-images/edchoice-questions-barrier-between-public-and-private-schooling-image1.jpg)
 
 *Bogan Elementary an EdChoice Designated School*
 

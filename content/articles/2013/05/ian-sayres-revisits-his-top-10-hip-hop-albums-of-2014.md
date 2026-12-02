@@ -4,13 +4,13 @@ authors: ["Ian Sayres"]
 nickname: ""
 categories: [""]
 tags: []
-cover: "/media/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image3.jpg"
+cover: "/media/old-images/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image3.jpg"
 draft: false
 review_required: true
 date: 2014-05-01
 ---
 
-![](/media/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image3.jpg)
+![](/media/old-images/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image3.jpg)
 
 2014 seemed like a quiet year in Hip-Hop. A lack of releases by big name artists like Drake, Kanye West, and Kendrick Lamar left the charts open for the lesser known underground artists to make a name for themselves. Promising young emcees walked into the game with numerous major label debuts alongside a few seasoned veterans making much anticipated comebacks. Needless to say, what this list is lacking in “star-power” is made up for in pure lyricism and creative production.
 
@@ -22,7 +22,7 @@ date: 2014-05-01
 
 *Copper Gone-* Sage Francis
 
-![](/media/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image5.jpg)10. ***Bas, Last Winter***
+![](/media/old-images/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image5.jpg)10. ***Bas, Last Winter***
 
 Fiend Bassy may not have many fans but he’s finally starting to get the recognition he deserves with his first studio album. The **J. Cole Dreamville** signee has been quietly killing it with his ***Quarter Water*** mixtapes and aims high with his iTunes debut.
 
@@ -35,7 +35,7 @@ The combination of Freddie Gibbs’s cigarette-filter voice and Madlibs’ 31st 
 
 Pharoahe makes his return to Hip-Hop after a two year vacation and delivers an aggressive vent session that captures his frustration with rap music. ***PTSD*** allows a break from typical rap stereotypes by attempting to impress the listener with his own creativity. Pharoahe’s smart, nerdy bars make him seem like some kind of unimpressed hipster, but with lyrics as clever as his…that’s okay.
 
-![](/media/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image1.jpg)7. **Open Mike Eagle, *Dark Comedy***
+![](/media/old-images/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image1.jpg)7. **Open Mike Eagle, *Dark Comedy***
 
 Speaking of hipsters, Mike may just be indie-rap’s golden boy. From his beginnings with **Thirsty Fish**, and **Busdriver** Mike has never been afraid to stray from Hip-Hop’s norms and express himself as a “Suburban gangster”. Mike’s newest project, ***Dark Comedy*** journalizes his thoughts, ranging from his distrust of social media to his annoyance with social conformities. Open Mike Eagle puts together a project that has the capability to bring in a new age of artists, and help soften the public view of rap music.
 
@@ -47,7 +47,7 @@ YG had a bit of a coming out party in 2013 with the release of his thug-rap anth
 
 KRIT started his campaign to the throne of underground rap back in 2010 with the release of his mixtape ***K.R.I.T. Wuz Here*** and continued to construct a fanbase with the ***4eva*** mixtapes. In 2012 KRIT decided it was time to make his studio album debut and released a disappointing, mediocre album ***Live from the Underground.*** He doesn’t make the same mistake twice and comes back with a fantasy driven concept LP ***Cadillactica.***
 
-![](/media/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image4.jpg)
+![](/media/old-images/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image4.jpg)
 
 4\. **Step Brothers, *Lord Steppington***
 
@@ -61,7 +61,7 @@ Logic is another young emcee who built up a fan base through a series of mixtape
 
 Jermaine may not have the credibility of rappers like **50 Cent, Killer Mike,** or **YG**, but this doesn’t stop him from trying to connect with his audience and above all. Making quality music. Cole’s first two projects didn’t turn many heads… At least not towards the music. Cole’s ambition and courage caught the attention of many when he released his second LP: ***Born Sinner*** on June 18th of 2013. The same day Kanye West dropped his highly anticipated and critically acclaimed sixth studio album: ***Yeezus***. So when Cole announced ***2014FHD***’s release a week before hand he took the music world overnight. ***FHD*** is Cole finally getting to put together a record that he wanted. This LP is Cole’s story, and by god if he isn’t the guy I want reading it.
 
-![](/media/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image2.jpg)1. **Run The Jewels, *Run The Jewels 2***
+![](/media/old-images/ian-sayres-revisits-his-top-10-hip-hop-albums-of-2014-image2.jpg)1. **Run The Jewels, *Run The Jewels 2***
 
 Killer Mike and El-P’s first collaborative project wasn’t a disappointment, but the recognition the duo gained for their hard work could only be described as such. Mike and El came back this year with a vengeance. Two great friends in the studio just dropping bars, verses, and even hooks. El-P’s menacing beats just set the tone for one of the darkest, grittiest, most awe-inspiring rap albums of this generation. **RTJ2** is a non-stop joyride filled with cruel insults and vicious punchlines.
 

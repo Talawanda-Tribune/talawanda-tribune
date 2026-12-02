@@ -4,13 +4,13 @@ authors: ["Luca Berberich"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/florida-man-releases-snail-plague-image1.png"
+cover: "/media/old-images/florida-man-releases-snail-plague-image1.png"
 draft: false
 review_required: false
 date: 2022-11-29
 ---
 
-![](/media/florida-man-releases-snail-plague-image1.png)
+![](/media/old-images/florida-man-releases-snail-plague-image1.png)
 
 Giant African Land Snail / Photo taken by Sonel.SA
 

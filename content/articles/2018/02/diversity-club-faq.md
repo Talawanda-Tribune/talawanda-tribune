@@ -4,7 +4,7 @@ authors: ["Victoria Dobson"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/diversity-club-faq.jpg"
+cover: "/media/old-images/diversity-club-faq.jpg"
 draft: false
 review_required: false
 date: 2018-02-13

@@ -3,7 +3,7 @@ title: Talawanda Teachers Share Their Homecoming Dance Stories
 authors:
   - M. Hickman
   - MK Huddleston
-cover: "/media/talawanda-teachers-share-their-homecoming-dance-stories.jpg"
+cover: "/media/old-images/talawanda-teachers-share-their-homecoming-dance-stories.jpg"
 draft: false
 date: 2016-09-16
 ---

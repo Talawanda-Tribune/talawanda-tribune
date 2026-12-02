@@ -4,7 +4,7 @@ authors: ["JORDAN GRESHAM"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/best-buddies-goes-trick-or-treating-image1.jpg"
+cover: "/media/old-images/best-buddies-goes-trick-or-treating-image1.jpg"
 draft: false
 review_required: false
 date: 2021-11-16
@@ -18,6 +18,6 @@ This Halloween the turnout was full of new and existing members, including Mary 
 
 If you’re interested in joining the group, the next meeting is Thursday, Nov. 18. If you can’t make it or want to learn more, the head of Talawanda’s chapter is Ms. Sammons.
 
-![](/media/best-buddies-goes-trick-or-treating-image1.jpg)
+![](/media/old-images/best-buddies-goes-trick-or-treating-image1.jpg)
 
 Best Buddies Mary Perkins (left) and Jordan Gresham (right)

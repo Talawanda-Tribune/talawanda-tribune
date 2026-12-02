@@ -4,7 +4,7 @@ authors: ["Eliza Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/canine-on-campus-image12.jpg"
+cover: "/media/canine-on-campus/001-canine-on-campus-image12.jpg"
 draft: false
 review_required: false
 date: 2022-02-08
@@ -28,30 +28,4 @@ When he’s not working, some of Kondo’s favorite things include eating food, 
 
 Overall, according to Ms. Oberlitner, Kondo has had a huge impact on the Talawanda student body. He helps students make it through the day and provides morale boosts for the whole Talawanda population. Kondo is always here to provide unconditional love and support for anyone, Oberlitner says.
 
-> ![](/media/canine-on-campus-image12.jpg)
->
-> ![](/media/canine-on-campus-image11.jpg)
->
-> ![](/media/canine-on-campus-image8.jpg)
->
-> ![](/media/canine-on-campus-image4.jpg)
->
-> ![](/media/canine-on-campus-image10.jpg)
->
-> ![](/media/canine-on-campus-image6.jpg)
->
-> ![](/media/canine-on-campus-image7.jpg)
->
-> ![](/media/canine-on-campus-image13.jpg)
->
-> ![](/media/canine-on-campus-image3.jpg)
->
-> ![](/media/canine-on-campus-image2.png)
->
-> ![](/media/canine-on-campus-image9.jpg)
->
-> ![](/media/canine-on-campus-image14.jpg)
->
-> ![](/media/canine-on-campus-image5.jpg)
->
-> ![](/media/canine-on-campus-image1.jpg)
+{{< photostory src=/media/canine-on-campus/ >}}

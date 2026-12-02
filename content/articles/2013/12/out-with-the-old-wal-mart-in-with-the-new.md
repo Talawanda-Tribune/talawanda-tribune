@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/out-with-the-old-wal-mart-in-with-the-new-image3.jpg"
+cover: "/media/old-images/out-with-the-old-wal-mart-in-with-the-new-image3.jpg"
 draft: false
 review_required: false
 date: 2013-12-21
 ---
 
-![](/media/out-with-the-old-wal-mart-in-with-the-new-image3.jpg)
+![](/media/old-images/out-with-the-old-wal-mart-in-with-the-new-image3.jpg)
 
 If you’ve had the chance to drive through Locust Street in Oxford, you’ve probably noticed that something is a little out of the ordinary recently: the building that used to be the old Wal-Mart is now reduced to a pile of rubble. The plan? To build a multitude of new buildings that will become stores, restaurants, and even the Lane Public Library. It will be known as Bishop Square.
 
@@ -22,4 +22,4 @@ Oxford’s Director of Economic Development, Alan Kyger, is optimistic about the
 
 Community reaction has been largely positive, according to Kyger. “We have tried to encourage redevelopment, that’s been a real conscious effort by the planning committee,” he told me. “The new development is a lot more grass. The community is excited to see more green.”
 
-There are still many uncertainties surrounding the development on Locust Street, but one thing is for sure, Bishop Square is coming to town.![](/media/out-with-the-old-wal-mart-in-with-the-new-image2.jpg)![](/media/out-with-the-old-wal-mart-in-with-the-new-image1.jpg)
+There are still many uncertainties surrounding the development on Locust Street, but one thing is for sure, Bishop Square is coming to town.![](/media/old-images/out-with-the-old-wal-mart-in-with-the-new-image2.jpg)![](/media/old-images/out-with-the-old-wal-mart-in-with-the-new-image1.jpg)

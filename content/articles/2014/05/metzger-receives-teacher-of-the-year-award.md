@@ -4,13 +4,13 @@ authors: ["courtneystone"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/metzger-receives-teacher-of-the-year-award-image1.jpg"
+cover: "/media/old-images/metzger-receives-teacher-of-the-year-award-image1.jpg"
 draft: false
 review_required: false
 date: 2014-05-21
 ---
 
-![](/media/metzger-receives-teacher-of-the-year-award-image1.jpg) On April 9, 2014 Talawanda math teacher Melissa Metzger was named Talawanda School District’s Teacher of the Year. Nominated in the Fall by high school principal Tom York for her excellence, Metzger became Talawanda’s new excellent educator representative. “I was so impressed with her method, her presence, her relationship with the kids,” said York. “She goes above and beyond expectations, attending school events she’s not required to. I also got a few letters from students and parents and I thought, ‘This is the evidence that this is her character. She doesn’t just do it because she has to.’”
+![](/media/old-images/metzger-receives-teacher-of-the-year-award-image1.jpg) On April 9, 2014 Talawanda math teacher Melissa Metzger was named Talawanda School District’s Teacher of the Year. Nominated in the Fall by high school principal Tom York for her excellence, Metzger became Talawanda’s new excellent educator representative. “I was so impressed with her method, her presence, her relationship with the kids,” said York. “She goes above and beyond expectations, attending school events she’s not required to. I also got a few letters from students and parents and I thought, ‘This is the evidence that this is her character. She doesn’t just do it because she has to.’”
 
 One out of five teachers in the district nominated for the award, Metzger’s successful school year led her to be honored with the award. “I was elated, surprised and very humbled,” said Metzger. “It’s a very nice honor to be named Teacher of the Year.” This award further qualifies her for consideration for the Ohio Teacher of the Year award. This is a program to honor, promote and celebrate excellence in teaching and the teaching profession.
 

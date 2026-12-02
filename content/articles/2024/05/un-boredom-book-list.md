@@ -4,7 +4,7 @@ authors: ["Alayna Dallman"]
 nickname: 
 categories: ["Needs Review"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: true
 date: 2025-05-05

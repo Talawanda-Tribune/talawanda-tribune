@@ -4,7 +4,7 @@ authors: ["ELLEN HEYOB"]
 nickname: ""
 categories: ["News", "School"]
 tags: []
-cover: "/media/movember-image5.jpg"
+cover: "/media/old-images/movember-image5.jpg"
 draft: false
 review_required: false
 date: 2018-11-30
@@ -20,28 +20,28 @@ Aerni explained that although support has dwindled in numbers since 2012, teache
 
 The teachers that are participating this year are Matt Aerni, Jay Hunsche, Nate Silberstein, Pete Thomas, Andy Zimmerman, and Principal Tom York. Together they have raised over \$1400 for men’s health. Vote for the best beard below!
 
-![](/media/movember-image5.jpg)
+![](/media/old-images/movember-image5.jpg)
 
 Mr. Aerni, English teacher
 
-![](/media/movember-image7.jpg)
+![](/media/old-images/movember-image7.jpg)
 
 Jay Hunsche, Art teacher
 
-![](/media/movember-image4.jpg)
+![](/media/old-images/movember-image4.jpg)
 
 Mr. Silberstein, ELL teacher
 
-![](/media/movember-image3.jpg)
+![](/media/old-images/movember-image3.jpg)
 
 Pete Thomas, Business teacher
 
-![](/media/movember-image6.jpg)
+![](/media/old-images/movember-image6.jpg)
 
 Mr. Zimmerman, Digital Productions teacher
 
-![](/media/movember-image2.jpg)
+![](/media/old-images/movember-image2.jpg)
 
 Tom York, THS Principal (unfortunately Mr. York had to shave his beard early)
 
-![](/media/movember-image1.png)
+![](/media/old-images/movember-image1.png)

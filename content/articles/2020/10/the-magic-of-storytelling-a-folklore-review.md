@@ -4,7 +4,7 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: ["Arts and Entertainment"]
 tags: ["Taylor Swift"]
-cover: "/media/the-magic-of-storytelling-a-folklore-review-image1.png"
+cover: "/media/old-images/the-magic-of-storytelling-a-folklore-review-image1.png"
 draft: false
 review_required: false
 date: 2020-10-06
@@ -14,7 +14,7 @@ date: 2020-10-06
 
 **By HILEY KRESSE**
 
-![](/media/the-magic-of-storytelling-a-folklore-review-image1.png)
+![](/media/old-images/the-magic-of-storytelling-a-folklore-review-image1.png)
 
 Taylor is back at it again. A short 11 months after the drop of her seventh studio album, *Lover*, Taylor Swift has released her eighth studio album, a surprise drop titled *folklore*. Written over quarantine, the 16 track album was released on July 24, with a less than 24 hour notice to her audience of its existence. The album, which is being classified as alternative/indie, is the first of the genre that Taylor has released, further showing off her incredible musical range, as well as showcasing some of the best storytelling of her career.
 

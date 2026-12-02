@@ -4,7 +4,7 @@ authors: ["Rita Barclay Hart"]
 nickname: ""
 categories: ["News", "School"]
 tags: []
-cover: "/media/ed-theroux-brings-a-hands-on-community-start-to-his-first-months-as-superintendent-image1.jpg"
+cover: "/media/old-images/ed-theroux-brings-a-hands-on-community-start-to-his-first-months-as-superintendent-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-21
@@ -30,6 +30,6 @@ Any student would be able to apply, including those over 18 who are still studen
 
 Theroux, in the few short months he has worked for Talawanda, has worked with the community for new change. It doesn’t look like he plans to stop.
 
-![](/media/ed-theroux-brings-a-hands-on-community-start-to-his-first-months-as-superintendent-image1.jpg)
+![](/media/old-images/ed-theroux-brings-a-hands-on-community-start-to-his-first-months-as-superintendent-image1.jpg)
 
 *Dr. Theroux speaks to student-reporters at Talawanda High School on Nov. 30, 2018*

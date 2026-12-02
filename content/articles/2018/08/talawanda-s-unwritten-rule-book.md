@@ -4,7 +4,7 @@ authors: ["KE FISHER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawandas-unwritten-rule-book.jpg"
+cover: "/media/old-images/talawandas-unwritten-rule-book.jpg"
 draft: false
 review_required: false
 date: 2018-08-29

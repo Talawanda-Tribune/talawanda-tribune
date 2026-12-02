@@ -4,7 +4,7 @@ authors: ["JORDAN GRESHAM"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/reviewing-met-gala-looks-image5.jpg"
+cover: "/media/old-images/reviewing-met-gala-looks-image5.jpg"
 draft: false
 review_required: false
 date: 2021-09-21
@@ -20,7 +20,7 @@ Although by comparison nothing can compare to 2018’s “Heavenly Bodies: Fashi
 
 1\. Rihanna and A\$AP Rocky
 
-![](/media/reviewing-met-gala-looks-image5.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image5.jpg)
 
 *Photo Credit: Mike Coppola/Getty Images*
 
@@ -28,7 +28,7 @@ Rihanna is the queen of the Met Gala. The woman literally came as the Pope in 20
 
 2\. Jennifer Lopez
 
-![](/media/reviewing-met-gala-looks-image3.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image3.jpg)
 
 *Photo Credit: Matt Baron/Shutterstock*
 
@@ -36,7 +36,7 @@ JLo understood the assignment. Her western- inspired look by Ralph Lauren fit th
 
 3\. Timothee Chalamet
 
-![](/media/reviewing-met-gala-looks-image7.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image7.jpg)
 
 *Photo Credit: Mike Coppola/Getty Images*
 
@@ -44,7 +44,7 @@ Timothee was once called “the best dressed man in the world” (which he immed
 
 4\. Kaia Gerber
 
-![](/media/reviewing-met-gala-looks-image9.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image9.jpg)
 
 *Photo Credit: Dimitrios Kambouris/Getty Images*
 
@@ -52,7 +52,7 @@ Kaia Gerber did look beautiful, but her mother Cindy Crawford is an American leg
 
 5\. Yara Shahidi
 
-![](/media/reviewing-met-gala-looks-image2.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image2.jpg)
 
 *Photo Credit: Getty Images*
 
@@ -60,7 +60,7 @@ Yara may always look good, but she looked fantastic on the red carpet. Complete 
 
 6\. Lil Nas X
 
-![](/media/reviewing-met-gala-looks-image1.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image1.jpg)
 
 *Photo Credits: Getty Images*
 
@@ -68,7 +68,7 @@ Lil Nas X pulled a Lady Gaga at this year’s Met Gala. The dramatic appearances
 
 7\. Hunter Schaefer
 
-![](/media/reviewing-met-gala-looks-image6.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image6.jpg)
 
 *Photo Credit: Getty Images*
 
@@ -76,17 +76,17 @@ Dressed in Prada, Hunter Schaefer was in all metal at the Met. It was a serve, a
 
 8\. Kim Kardashian
 
-![](/media/reviewing-met-gala-looks-image10.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image10.jpg)
 
 *Photo Credit: Theo Wargo/Getty Images*
 
 Kim… Girl… what is this. Props to her because no one could go to an A-list party without showing their face and still have people know who they are other than Kim, but this was… something. The all black Balenciaga look was giving Dementor and the memes have been rolling out nonstop. I’ll include a picture below, where people are comparing her to Kendall Jenner’s shadow. Her sister looked amazing, and Kim… looked.
 
-![](/media/reviewing-met-gala-looks-image4.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image4.jpg)
 
 9\. AOC
 
-![](/media/reviewing-met-gala-looks-image11.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image11.jpg)
 
 *Photo Credit: Getty Images*
 
@@ -94,7 +94,7 @@ AOC’s dress caused a lot of noise this year. Some people love it, saying that 
 
 10\. Iman
 
-![](/media/reviewing-met-gala-looks-image8.jpg)
+![](/media/old-images/reviewing-met-gala-looks-image8.jpg)
 
 *Photo Credit: Mike Copolla/Getty Images*
 

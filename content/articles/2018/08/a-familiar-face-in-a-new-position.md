@@ -4,7 +4,7 @@ authors: ["CAMRY W-N"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-familiar-face-in-a-new-position-image3.jpg"
+cover: "/media/old-images/a-familiar-face-in-a-new-position-image3.jpg"
 draft: false
 review_required: false
 date: 2018-08-30
@@ -16,7 +16,7 @@ Mcghehey said: “I grew up in Darrtown, I had a lot of fun, a lot of people say
 
 When asked about how things have changed at Talawanda since he was a student Mcghehey said that the students are still the same, but things are different because of technology. Now Mcghehey’s colleagues are some of his former teachers. Mr. Caudill was his football coach. Mr. Schmid was his homeroom teacher. Mcghehey also had Mr. Meece, Mr. Tincher, and Mrs. Mira while he was a THS student.
 
-![](/media/a-familiar-face-in-a-new-position-image3.jpg)
+![](/media/old-images/a-familiar-face-in-a-new-position-image3.jpg)
 
 Mcghehey said that Talawanda being in the middle of a small college town gives the students more of a sense of what college is going to be like before they even graduate high school.
 
@@ -28,6 +28,6 @@ Mcghehey said: “I knew I was going to be a teacher but I just didn’t know wh
 
 The students at Talawanda hope that Mr.Mcghehey stays here for as long as possible because wherever Mr.Mcghehey is, there’s bound to be a laugh or two.
 
-![](/media/a-familiar-face-in-a-new-position-image1.jpg)
+![](/media/old-images/a-familiar-face-in-a-new-position-image1.jpg)
 
-![](/media/a-familiar-face-in-a-new-position-image2.jpg)
+![](/media/old-images/a-familiar-face-in-a-new-position-image2.jpg)

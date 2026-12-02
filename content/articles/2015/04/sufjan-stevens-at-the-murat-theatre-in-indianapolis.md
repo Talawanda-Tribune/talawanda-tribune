@@ -4,13 +4,13 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image13.jpg"
+cover: "/media/old-images/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image13.jpg"
 draft: false
 review_required: false
 date: 2015-04-19
 ---
 
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image13.jpg)
+![](/media/old-images/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image13.jpg)
 
 - 1
 
@@ -50,7 +50,7 @@ date: 2015-04-19
 
   19
 
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image14.jpg)Sufjan Stevens stopped by the Murat Theatre in Indianapolis on Saturday in support of his new album *[Carrie & Lowell](http://talawandatribune.org/2015/03/30/review-carrie-and-lowell-by-sufjan-stevens/).* The tour features mostly music from the new album, as well as some classic tunes, and marks a return to a sound most fans of Stevens are familiar with.
+![](/media/old-images/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image14.jpg)Sufjan Stevens stopped by the Murat Theatre in Indianapolis on Saturday in support of his new album *[Carrie & Lowell](http://talawandatribune.org/2015/03/30/review-carrie-and-lowell-by-sufjan-stevens/).* The tour features mostly music from the new album, as well as some classic tunes, and marks a return to a sound most fans of Stevens are familiar with.
 
 Stevens is known for his fanfare during live shows. His tour supporting *The Age of Adz* featured huge visuals, outlandish, futuristic costumes, back-up dancers, auto-tuned vocals, a horn section, and lots of bright neons.
 
@@ -64,38 +64,4 @@ For the encore, Stevens pulled from past albums, playing favorites “Concerning
 
 Sufjan Stevens continues his tour in St. Louis tomorrow. [Click here](http://www.carrieandlowell.com/tour/) for a full list of tour dates.
 
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image12.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image1.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image10.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image11.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image9.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image6.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image19.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image18.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image17.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image5.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image15.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image16.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image20.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image7.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image4.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image8.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image2.jpg)
-
-![](/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis-image3.jpg)
+{{< photostory src=/media/sufjan-stevens-at-the-murat-theatre-in-indianapolis/ >}}

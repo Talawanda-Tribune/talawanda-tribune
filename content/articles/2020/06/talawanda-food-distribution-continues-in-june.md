@@ -4,10 +4,10 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-food-distribution-continues-in-june-image1.jpg"
+cover: "/media/old-images/talawanda-food-distribution-continues-in-june-image1.jpg"
 draft: false
 review_required: false
 date: 2020-06-01
 ---
 
-![](/media/talawanda-food-distribution-continues-in-june-image1.jpg)
+![](/media/old-images/talawanda-food-distribution-continues-in-june-image1.jpg)

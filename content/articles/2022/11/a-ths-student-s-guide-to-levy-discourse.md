@@ -4,7 +4,7 @@ authors: ["L. Franks"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-ths-student-s-guide-to-levy-discourse-image1.png"
+cover: "/media/old-images/a-ths-student-s-guide-to-levy-discourse-image1.png"
 draft: false
 review_required: false
 date: 2022-11-07
@@ -16,7 +16,7 @@ At a meeting on May 19th, 2022, the school board [passed a resolution](https://g
 
 This FAQ page began by differentiating between the types of taxes the district has levied in past years, in a pdf titled “[FQA 2: Bond/Levy History](https://www.talawanda.org/media/boe/FQA%202%20Levy_Bond%20History.pdf)”. A [glossary of Ohio school finance terms](https://www.talawanda.org/departments/treasurer---finance-42/glossary-of-ohio-school-finance-terms-409/), also found on the TSD website, lists twelve different types of levies. Most recently passed was a bond levy in 2008 for the construction of a new Talawanda High School. Bond levies, by definition, are specifically issued for construction purposes.
 
-![](/media/a-ths-student-s-guide-to-levy-discourse-image1.png)
+![](/media/old-images/a-ths-student-s-guide-to-levy-discourse-image1.png)
 
 The tax on the ballot this Tuesday is an operating levy, defined simply as “a levy used primarily for district operating purposes, which can be either continuing or limited” (a limited levy is assessed for a specific period of time and must be eventually renewed or replaced, while a continuing levy is assessed indefinitely).
 

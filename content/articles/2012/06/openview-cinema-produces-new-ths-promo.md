@@ -4,15 +4,15 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/openview-cinema-produces-new-ths-promo-image2.png"
+cover: "/media/old-images/openview-cinema-produces-new-ths-promo-image2.png"
 draft: false
 review_required: false
 date: 2012-06-08
 ---
 
-![](/media/openview-cinema-produces-new-ths-promo-image2.png)
+![](/media/old-images/openview-cinema-produces-new-ths-promo-image2.png)
 
-- ![](/media/openview-cinema-produces-new-ths-promo-image1.png)
+- ![](/media/old-images/openview-cinema-produces-new-ths-promo-image1.png)
 
 Openview Cinema (a filmmaking group comprised of former Talawanda students Colton Kidwell, Bryce, Konrad, and Cody Norris) has created a [promotional video](http://youtu.be/lvG2iysgcVI) that highlights the new Talawanda High School (set to open next Fall).
 

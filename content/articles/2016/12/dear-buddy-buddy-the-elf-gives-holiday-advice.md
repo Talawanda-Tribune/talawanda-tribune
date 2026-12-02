@@ -2,7 +2,7 @@
 title: "“Dear Buddy”: Buddy the Elf Gives Holiday Advice"
 authors:
   - Madi
-cover: /media/dear-buddy-buddy-the-elf-gives-holiday-advice-image1.png
+cover: /media/old-images/dear-buddy-buddy-the-elf-gives-holiday-advice-image1.png
 draft: false
 date: 2016-12-21
 ---
@@ -84,4 +84,4 @@ date: 2016-12-21
 
 **Buddy**
 
-![](/media/dear-buddy-buddy-the-elf-gives-holiday-advice-image1.png)Featured Photo from Warner Bros.
+![](/media/old-images/dear-buddy-buddy-the-elf-gives-holiday-advice-image1.png)Featured Photo from Warner Bros.

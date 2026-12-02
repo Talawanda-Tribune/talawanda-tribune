@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-ag-business-class-practices-skills-while-getting-into-the-holiday-spirit-image1.jpg"
+cover: "/media/old-images/ths-ag-business-class-practices-skills-while-getting-into-the-holiday-spirit-image1.jpg"
 draft: false
 review_required: false
 date: 2024-11-18
@@ -18,6 +18,6 @@ The small wooden trees (1 inch) are great as table toppers and will be sold for 
 
 This year, the students are offering the opportunity for those who purchase a tree to also buy one to donate to a local nursing home.
 
-If you would like to order a tree, you can do so [here](https://docs.google.com/forms/d/e/1FAIpQLSdm7c5KCUvZ3R6tGHW1kAbRlZowKESNEVRsCFM4FW9Lh-bxoA/viewform). If you have any questions, you can also contact Ms. Kendel at kendelc@talawanda.org.![](/media/ths-ag-business-class-practices-skills-while-getting-into-the-holiday-spirit-image1.jpg)
+If you would like to order a tree, you can do so [here](https://docs.google.com/forms/d/e/1FAIpQLSdm7c5KCUvZ3R6tGHW1kAbRlZowKESNEVRsCFM4FW9Lh-bxoA/viewform). If you have any questions, you can also contact Ms. Kendel at kendelc@talawanda.org.![](/media/old-images/ths-ag-business-class-practices-skills-while-getting-into-the-holiday-spirit-image1.jpg)
 
-![](/media/ths-ag-business-class-practices-skills-while-getting-into-the-holiday-spirit-image2.jpg)
+![](/media/old-images/ths-ag-business-class-practices-skills-while-getting-into-the-holiday-spirit-image2.jpg)

@@ -4,13 +4,13 @@ authors: ["Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/late-to-the-party-red-dead-redemption-image1.png"
+cover: "/media/old-images/late-to-the-party-red-dead-redemption-image1.png"
 draft: false
 review_required: false
 date: 2023-10-11
 ---
 
-![](/media/late-to-the-party-red-dead-redemption-image1.png)
+![](/media/old-images/late-to-the-party-red-dead-redemption-image1.png)
 
 In 2010, Rockstar Games released their second-ever video game in the Western genre. A spiritual successor from Red Dead Revolver, Red Dead Redemption was released to critical acclaim, winning Game of The Year at The Game Awards. Red Dead Redemption was developed by Rockstar Games and Rockstar San Diego (the same companies that created the critically acclaimed Grand Theft Auto, Max Payne, and L.A. Noire).
 

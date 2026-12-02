@@ -4,7 +4,7 @@ authors: ["Hacker", "Hibbard", "Flag Runner Extraordinaires"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-flag-runners-talk.jpg"
+cover: "/media/old-images/ths-flag-runners-talk.jpg"
 draft: false
 review_required: false
 date: 2016-09-16

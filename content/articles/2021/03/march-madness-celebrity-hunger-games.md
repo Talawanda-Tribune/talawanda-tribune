@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/march-madness-celebrity-hunger-games-image2.png"
+cover: "/media/old-images/march-madness-celebrity-hunger-games-image2.png"
 draft: false
 review_required: false
 date: 2021-03-31
@@ -14,6 +14,6 @@ Who would be the last celebrity standing in an epic Survivor-like competition? W
 
 Artwork by Ethan Bridge
 
-![](/media/march-madness-celebrity-hunger-games-image2.png)
+![](/media/old-images/march-madness-celebrity-hunger-games-image2.png)
 
-![](/media/march-madness-celebrity-hunger-games-image1.png)
+![](/media/old-images/march-madness-celebrity-hunger-games-image1.png)

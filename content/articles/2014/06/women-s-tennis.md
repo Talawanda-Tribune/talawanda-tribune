@@ -4,13 +4,13 @@ authors: ["Morgan McQueen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/women-s-tennis-image1.jpg"
+cover: "/media/old-images/women-s-tennis-image1.jpg"
 draft: false
 review_required: false
 date: 2014-06-04
 ---
 
-![](/media/women-s-tennis-image1.jpg)
+![](/media/old-images/women-s-tennis-image1.jpg)
 
 Talawanda High School has many legacies surrounding its sports teams, some good, some great and others, well, not as great.The 2013-2014 school year was a time of many pivotal changes for THS sports.
 

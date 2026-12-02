@@ -4,12 +4,12 @@ authors: ["Lauren Dysert"]
 nickname: ""
 categories: ["Sustainability", "Local"]
 tags: ["Environment", "Sustainability"]
-cover: "/media/sustainability-in-oxford-image1.jpg"
+cover: "/media/old-images/sustainability-in-oxford-image1.jpg"
 draft: false
 date: 2024-12-05
 ---
 
-![](/media/sustainability-in-oxford-image1.jpg)
+![](/media/old-images/sustainability-in-oxford-image1.jpg)
 
 From the dawn of the Industrial Revolution in the United States to present times, a span of about 150 years, the global average temperature has risen by 1 degree celsius. By 2050, the global average temperature is expected to rise another 1.5 degrees celsius in only 16% of the timespan. This increasing exponential threat due to climbing global temperatures is bringing attention to the urgency of sustainability and slowing (if not completely reversing) the effects of climate change.
 

@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/an-open-letter-to-talawanda-high-school-students-image1.jpg"
+cover: "/media/old-images/an-open-letter-to-talawanda-high-school-students-image1.jpg"
 draft: false
 review_required: false
 date: 2020-08-20
@@ -62,4 +62,4 @@ Sincerely,
 
 Ms. Weatherwax a.k.a Waxy
 
-![](/media/an-open-letter-to-talawanda-high-school-students-image1.jpg)
+![](/media/old-images/an-open-letter-to-talawanda-high-school-students-image1.jpg)

@@ -4,19 +4,19 @@ authors: ["Lauren Flum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-student-starts-her-own-charity-image1.jpg"
+cover: "/media/old-images/talawanda-student-starts-her-own-charity-image1.jpg"
 draft: false
 review_required: false
 date: 2013-09-26
 ---
 
-![](/media/talawanda-student-starts-her-own-charity-image1.jpg)
+![](/media/old-images/talawanda-student-starts-her-own-charity-image1.jpg)
 
 *Making some of the galaxy sunglasses involves spraypainting the glasses with multiple colors, then handpainting details on top.*
 
 - 
 
-![](/media/talawanda-student-starts-her-own-charity-image2.jpg)
+![](/media/old-images/talawanda-student-starts-her-own-charity-image2.jpg)
 
 Metcalf and some of her volunteers
 
@@ -30,7 +30,7 @@ Any money raised from the sales goes towards helping [UNICEF](http://www.unicefu
 
 The idea for “Stars for Syria” came to be during a leadership seminar that Metcalf attended over the summer. “The seminar stressed a lot about doing what you are passionate about; making a goal of your own to help people and help society in any way you can,” said Metcalf.
 
-> ![](/media/talawanda-student-starts-her-own-charity-image5.jpg)
+> ![](/media/old-images/talawanda-student-starts-her-own-charity-image5.jpg)
 >
 > Making some of the galaxy sunglasses involves spray painting the glasses with multiple colors, then hand painting details on top.
 
@@ -40,12 +40,12 @@ Currently, Metcalf is talking to a few boutiques around Oxford. The product has 
 
 “Metcalf says her original goal was to raise a few hundred dollars, but has already surpassed that, raising \$400.”
 
-![](/media/talawanda-student-starts-her-own-charity-image4.jpg)
+![](/media/old-images/talawanda-student-starts-her-own-charity-image4.jpg)
 
 The finished product
 
 In the future, Metcalf hopes to sell other hand crafted goods that are galaxy related that are in season.
 
-![](/media/talawanda-student-starts-her-own-charity-image3.jpg)
+![](/media/old-images/talawanda-student-starts-her-own-charity-image3.jpg)
 
 All of their sunglasses have their own unique design

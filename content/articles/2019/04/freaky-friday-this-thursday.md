@@ -4,7 +4,7 @@ authors: ["Rita Armitage"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/freaky-friday-this-thursday-image1.jpg"
+cover: "/media/old-images/freaky-friday-this-thursday-image1.jpg"
 draft: false
 review_required: false
 date: 2019-04-03
@@ -16,8 +16,8 @@ Freaky Friday’s music and lyrics were written by Tom Kitt and Brian Yorkey wit
 
 The musical opens on Thursday, April 4th, at 7:00 pm. If you can’t make that showing, it will also be showing on April 5th at 7:00, or April 6th at 1:00 pm or 7:00 pm. You can buy tickets in advance at lunch in the cafeteria or from a cast member for \$7 before opening night, or \$8 at the door.
 
-![](/media/freaky-friday-this-thursday-image1.jpg)  
+![](/media/old-images/freaky-friday-this-thursday-image1.jpg)\
 Crew work on the set
 
-![](/media/freaky-friday-this-thursday-image2.jpg)  
+![](/media/old-images/freaky-friday-this-thursday-image2.jpg)\
 Freaky Friday opens April 4 at 7:00 pm

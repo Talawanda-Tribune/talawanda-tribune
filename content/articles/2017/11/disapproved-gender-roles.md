@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/disapproved-gender-roles.jpg"
+cover: "/media/old-images/disapproved-gender-roles.jpg"
 draft: false
 review_required: false
 date: 2017-11-07

@@ -4,13 +4,13 @@ authors: ["Luke Howard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/rock-n-roll-reunion-image1.jpg"
+cover: "/media/old-images/rock-n-roll-reunion-image1.jpg"
 draft: false
 review_required: false
 date: 2012-04-02
 ---
 
-![](/media/rock-n-roll-reunion-image1.jpg)
+![](/media/old-images/rock-n-roll-reunion-image1.jpg)
 
 Saturday, April 14, 2012 has the potential to be one of biggest nights in music history if the original line up for Guns N’ Roses reunite for one one night as they are inducted into the Rock N’ Roll Hall of Fame.
 

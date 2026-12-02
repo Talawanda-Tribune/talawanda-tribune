@@ -4,13 +4,13 @@ authors: ["Abdullah Khan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/why-you-should-attend-the-next-school-board-meeting-image1.png"
+cover: "/media/old-images/why-you-should-attend-the-next-school-board-meeting-image1.png"
 draft: false
 review_required: false
 date: 2022-04-14
 ---
 
-![](/media/why-you-should-attend-the-next-school-board-meeting-image1.png)
+![](/media/old-images/why-you-should-attend-the-next-school-board-meeting-image1.png)
 
 *Feb. 17, 2022 School Board members doing the pledge of allegiance. Film still courtesy of Channel 85 Productions.*
 

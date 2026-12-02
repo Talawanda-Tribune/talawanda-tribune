@@ -4,7 +4,7 @@ authors: ["Lauren Dysert"]
 nickname: ""
 categories: ["Music", "Entertainment"]
 tags: ["Grammy Awards", "Music"]
-cover: "/media/67th-grammy-awards-prediction.png"
+cover: "/media/old-images/67th-grammy-awards-prediction.png"
 draft: false
 date: 2025-02-06
 ---

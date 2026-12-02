@@ -4,13 +4,13 @@ authors: ["Kim Reteguin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/top-10-romance-movies-to-watch-on-valentine-s-day-image1.png"
+cover: "/media/old-images/top-10-romance-movies-to-watch-on-valentine-s-day-image1.png"
 draft: false
 review_required: false
 date: 2023-02-14
 ---
 
-![](/media/top-10-romance-movies-to-watch-on-valentine-s-day-image1.png)**Top 10 Romance Movies to Watch on Valentine’s Day**
+![](/media/old-images/top-10-romance-movies-to-watch-on-valentine-s-day-image1.png)**Top 10 Romance Movies to Watch on Valentine’s Day**
 
 By Kim Reteguin
 

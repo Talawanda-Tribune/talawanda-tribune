@@ -4,13 +4,13 @@ authors: ["waxy"]
 nickname: ""
 categories: ["News", "Opinion", "School"]
 tags: ["coronavirus", "Covid-19", "pandemic"]
-cover: "/media/special-feature-pandemic-lessons-image1.jpg"
+cover: "/media/old-images/special-feature-pandemic-lessons-image1.jpg"
 draft: false
 review_required: false
 date: 2020-05-11
 ---
 
-![](/media/special-feature-pandemic-lessons-image1.jpg)
+![](/media/old-images/special-feature-pandemic-lessons-image1.jpg)
 
 **Pandemic Lessons: THS Students Write About What Their Generation Should be Learning During the Covid-19 Pandemic**
 

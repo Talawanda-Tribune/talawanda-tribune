@@ -4,7 +4,7 @@ authors: ["LOGAN MURRAY"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: []
-cover: "/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image3.jpg"
+cover: "/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years/001-first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image3.jpg"
 draft: false
 review_required: false
 date: 2018-11-09
@@ -22,6 +22,4 @@ Results will be posted at:
 
 **Cross Country Team Smiles on Maddy's Success**
 
-> ![](/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image3.jpg)
->
-> ![](/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image1.jpg)![](/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image6.jpg)![](/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image2.jpg)![](/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image4.jpg)![](/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years-image5.jpg)
+{{< photostory src=/media/first-talawanda-girl-s-cross-country-runner-to-make-it-to-state-in-30-years/ >}}

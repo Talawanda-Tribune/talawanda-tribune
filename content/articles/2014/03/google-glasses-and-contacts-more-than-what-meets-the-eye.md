@@ -4,13 +4,13 @@ authors: ["Morgan McQueen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/google-glasses-and-contacts-more-than-what-meets-the-eye-image2.png"
+cover: "/media/old-images/google-glasses-and-contacts-more-than-what-meets-the-eye-image2.png"
 draft: false
 review_required: false
 date: 2014-03-19
 ---
 
-![](/media/google-glasses-and-contacts-more-than-what-meets-the-eye-image2.png)
+![](/media/old-images/google-glasses-and-contacts-more-than-what-meets-the-eye-image2.png)
 
 What do smart contacts, and a computer you can wear on your head have in common?
 
@@ -72,4 +72,4 @@ Project Glass continues to research and further develop it’s inventions and in
 
 “ Follow us on our journey, and help us shape the future.”
 
-![](/media/google-glasses-and-contacts-more-than-what-meets-the-eye-image3.png)![](/media/google-glasses-and-contacts-more-than-what-meets-the-eye-image4.png)![](/media/google-glasses-and-contacts-more-than-what-meets-the-eye-image1.png)
+![](/media/old-images/google-glasses-and-contacts-more-than-what-meets-the-eye-image3.png)![](/media/old-images/google-glasses-and-contacts-more-than-what-meets-the-eye-image4.png)![](/media/old-images/google-glasses-and-contacts-more-than-what-meets-the-eye-image1.png)

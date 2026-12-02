@@ -4,7 +4,7 @@ authors: ["Austin Hibbard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/belle-fourche-pipeline-leaks-on-same-day-that-dakota-access-pipeline-vetoed-image1.jpg"
+cover: "/media/old-images/belle-fourche-pipeline-leaks-on-same-day-that-dakota-access-pipeline-vetoed-image1.jpg"
 draft: false
 review_required: false
 date: 2016-12-17
@@ -16,6 +16,6 @@ A massive estimated 176,000 gallons of crude oil has been spilled into the Littl
 
 Oil extraction has been taking place recently and is to be continued. People and communities hope to see success throughout the extractions. Some feel that the oil spill is affecting drinking water and harming the environment, but experts say that it will not affect any drinking water and that the oil is 100% contained. However, the cold weather is slowing clean-up progress.
 
-![](/media/belle-fourche-pipeline-leaks-on-same-day-that-dakota-access-pipeline-vetoed-image1.jpg)
+![](/media/old-images/belle-fourche-pipeline-leaks-on-same-day-that-dakota-access-pipeline-vetoed-image1.jpg)
 
 Photo of the Little Missouri River from the National Park Service

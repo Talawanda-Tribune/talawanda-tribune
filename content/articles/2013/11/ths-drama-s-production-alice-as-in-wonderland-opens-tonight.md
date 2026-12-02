@@ -4,13 +4,13 @@ authors: ["Amber Young"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image1.jpg"
+cover: "/media/old-images/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image1.jpg"
 draft: false
 review_required: false
 date: 2013-11-21
 ---
 
-![](/media/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image1.jpg)
+![](/media/old-images/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image1.jpg)
 
 THS Drama’s production, *Alice as in Wonderland*, will run November 21 through 23 in the Performing Arts Center at Talawanda High School.
 
@@ -30,4 +30,4 @@ Lynn said he is excited for the performance, but said he hopes the actors are go
 
 *Alice as in Wonderland* opens tonight and runs through Saturday, November 23 in the Performing Arts Center at Talawanda High School. Showtimes are at 7:30 each night, along with a 3:30 matinee on Saturday. Tickets are \$7 at the door, or in advance from any student in the production.
 
-![](/media/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image3.jpg)![](/media/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image4.jpg)![](/media/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image2.jpg)
+![](/media/old-images/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image3.jpg)![](/media/old-images/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image4.jpg)![](/media/old-images/ths-drama-s-production-alice-as-in-wonderland-opens-tonight-image2.jpg)

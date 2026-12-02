@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/trending-tonight-s-homework-image2.jpg"
+cover: "/media/old-images/trending-tonight-s-homework-image2.jpg"
 draft: false
 review_required: false
 date: 2013-10-21
 ---
 
-![](/media/trending-tonight-s-homework-image2.jpg)
+![](/media/old-images/trending-tonight-s-homework-image2.jpg)
 
 There are a million different reasons to use the social network monster known as Twitter. Those with accounts can use it to talk with their friends, rant about their problems, and keep up with their favorite celebrities. Recently, however, a new role for Twitter has emerged; it has become a way for some teachers to relay class-related information directly to students.
 
@@ -24,4 +24,4 @@ When asked if she followed her teachers on Twitter, Twitter user Lauren Flum sai
 
 Twitter has exploded as a social network in today’s digital age, and teachers have definitely started to catch on. Is it useful or is it a waste of 140 characters? That’s for the students to decide.
 
-![](/media/trending-tonight-s-homework-image1.jpg)
+![](/media/old-images/trending-tonight-s-homework-image1.jpg)

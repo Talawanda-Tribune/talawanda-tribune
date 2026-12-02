@@ -4,13 +4,13 @@ authors: ["Ian Sayres"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/top-rap-albums-of-2015-review-by-ian-sayres-image1.jpg"
+cover: "/media/old-images/top-rap-albums-of-2015-review-by-ian-sayres-image1.jpg"
 draft: false
 review_required: false
 date: 2016-01-04
 ---
 
-![](/media/top-rap-albums-of-2015-review-by-ian-sayres-image1.jpg)
+![](/media/old-images/top-rap-albums-of-2015-review-by-ian-sayres-image1.jpg)
 
 15. **G-Eazy, *When It’s Dark Out***
 

@@ -4,13 +4,13 @@ authors: ["Connor Yezierski"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/clash-of-clans-storms-talawanda-image2.jpg"
+cover: "/media/old-images/clash-of-clans-storms-talawanda-image2.jpg"
 draft: false
 review_required: false
 date: 2013-11-06
 ---
 
-![](/media/clash-of-clans-storms-talawanda-image2.jpg)
+![](/media/old-images/clash-of-clans-storms-talawanda-image2.jpg)
 
 Goblins, archers, and P.E.K.K.A oh my! Multiplayer game for the iPhone, Clash of Clans is spreading through Talawanda High School like a wildfire.
 
@@ -24,4 +24,4 @@ Junior Blake Bolton is in the Talawanda Elite clan and has been playing Clash of
 
 Clans will continue to grow as the game gains popularity in the Talawanda student body.
 
-![](/media/clash-of-clans-storms-talawanda-image1.jpg)
+![](/media/old-images/clash-of-clans-storms-talawanda-image1.jpg)

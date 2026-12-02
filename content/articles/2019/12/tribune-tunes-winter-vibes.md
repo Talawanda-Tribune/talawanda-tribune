@@ -4,7 +4,7 @@ authors: ["Staff"]
 nickname: ""
 categories: ["Arts and Entertainment", "Tribune Tunes"]
 tags: []
-cover: "/media/tribune-tunes-winter-vibes.jpg"
+cover: "/media/old-images/tribune-tunes-winter-vibes.jpg"
 draft: false
 review_required: false
 date: 2019-12-03

@@ -4,7 +4,7 @@ authors: ["Susanna Smith"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/fresh-baked-cookies-delivered-to-your-door-image1.jpg"
+cover: "/media/old-images/fresh-baked-cookies-delivered-to-your-door-image1.jpg"
 draft: false
 review_required: false
 date: 2013-09-20
@@ -26,7 +26,7 @@ Baked Sweets offers seven different options of freshly baked, cookies: Chocolate
 
 When asked what the most popular cookie was, Craney was quick to say chocolate chip. The team conducted a survey for seven cookies, with chocolate chip winning every time.
 
-If you ask Craney he’ll tell you his favorite is the sugar cookie. “It’s made a little different from most Sugar cookies, and has a great texture and taste,“ he said.![](/media/fresh-baked-cookies-delivered-to-your-door-image1.jpg)
+If you ask Craney he’ll tell you his favorite is the sugar cookie. “It’s made a little different from most Sugar cookies, and has a great texture and taste,“ he said.![](/media/old-images/fresh-baked-cookies-delivered-to-your-door-image1.jpg)
 
 “We expect to continue adding products to the menu, and try to make ourselves stand out with our one of a kind products and service.” Craney added. “We will continue to meet customer requests and provide great customer service. “
 

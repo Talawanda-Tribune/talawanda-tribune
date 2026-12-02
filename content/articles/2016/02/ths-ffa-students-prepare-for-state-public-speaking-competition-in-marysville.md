@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-ffa-students-prepare-for-state-public-speaking-competition-in-marysville-image1.jpg"
+cover: "/media/old-images/ths-ffa-students-prepare-for-state-public-speaking-competition-in-marysville-image1.jpg"
 draft: false
 review_required: false
 date: 2016-02-29
 ---
 
-![](/media/ths-ffa-students-prepare-for-state-public-speaking-competition-in-marysville-image1.jpg)![](/media/ths-ffa-students-prepare-for-state-public-speaking-competition-in-marysville-image2.jpg)
+![](/media/old-images/ths-ffa-students-prepare-for-state-public-speaking-competition-in-marysville-image1.jpg)![](/media/old-images/ths-ffa-students-prepare-for-state-public-speaking-competition-in-marysville-image2.jpg)
 
 Last Tuesday, February 23, Talawanda High School’s chapter of Future Farmers of America (FFA) hosted its district’s public speaking competition.
 

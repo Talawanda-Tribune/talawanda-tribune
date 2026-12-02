@@ -4,7 +4,7 @@ authors: ["STAFF"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/friendsgiving-tips-image2.jpg"
+cover: "/media/old-images/friendsgiving-tips-image2.jpg"
 draft: false
 review_required: false
 date: 2021-11-23
@@ -16,15 +16,15 @@ F is for friends who stuff together like host a “Friendsgiving”! The Tribune
 
 You don’t have to be a great cook to nail the potluck dish. In fact, you could just follow Waxy’s tip and bring Halloween leftovers like the candy at the bottom of the plastic jack o’ lantern that no one wants such as pixie sticks, lollipops, and candy corn that surprisingly did not go stale. So cheap!
 
-![](/media/friendsgiving-tips-image2.jpg)![](/media/friendsgiving-tips-image4.jpg)
+![](/media/old-images/friendsgiving-tips-image2.jpg)![](/media/old-images/friendsgiving-tips-image4.jpg)
 
 You could be like Muhammed and get inspired by TikTok to make the chocolate-covered strawberry [turkeys](https://www.youtube.com/watch?v=EhST-X6EFFs) made with strawberries, marshmallows, pretzel sticks, and of course, chocolate. Too cute!
 
-![](/media/friendsgiving-tips-image6.jpg)![](/media/friendsgiving-tips-image3.jpg)
+![](/media/old-images/friendsgiving-tips-image6.jpg)![](/media/old-images/friendsgiving-tips-image3.jpg)
 
 Another option is to commission your grandma to make a dish she is famous for, like Logan conned his nana into making chocolate-peanut butter cookie pizza. YUM!
 
-![](/media/friendsgiving-tips-image5.jpg)
+![](/media/old-images/friendsgiving-tips-image5.jpg)
 
 Or, you could be like the rest of the Tribune staff, and show up to the party empty handed but with a great description of the dish that you would have brought if you had time, money, or a good memory.
 
@@ -42,7 +42,7 @@ When it is okay to listen to **holiday music** and whether or not “Die Hard”
 
 **Political matters** such as: 1. Every American should be given a chinchilla by the government because they’re really fluffy and cute;
 
-![](/media/friendsgiving-tips-image1.jpg)
+![](/media/old-images/friendsgiving-tips-image1.jpg)
 
 2\. Complaints about politicians as long as you don’t complain about specific politicians. Example: “Man, I really hate those politicians, they’re so political, they make so many policies, they pass so many darn laws, they tax me, they’re part of the dumb, stupid, outrageous politics”; 3. Gun rights. Just kidding. That’s a big no-no; 4. Is there actually cheese inside disposable masks, and if so, is that cheese edible and has anybody eaten that cheese yet?
 

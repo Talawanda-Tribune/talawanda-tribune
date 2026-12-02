@@ -4,13 +4,13 @@ authors: ["Katie Johnston"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image4.jpg"
+cover: "/media/old-images/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image4.jpg"
 draft: false
 review_required: false
 date: 2015-09-28
 ---
 
-![](/media/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image4.jpg)
+![](/media/old-images/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image4.jpg)
 
 Graeter’s on High Street in Oxford.
 
@@ -18,7 +18,7 @@ In most towns, ice cream parlors aren’t hard to come by, and Oxford is no exce
 
 A local favorite, Graeter’s, recently opened a new location in uptown Oxford. While some locations feature a bakery, the Oxford location does not. However, it still has a small candy display and, of course, ice cream.
 
-> ![](/media/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image3.jpg)
+> ![](/media/old-images/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image3.jpg)
 >
 > Orange Leaf offers Frozen Yogurt by the Ounce.
 
@@ -28,7 +28,7 @@ Frozen yogurt is a great alternative to ice cream if you’re lactose intolerant
 
 After you’ve chosen from 14 flavors, including peanut butter, salted caramel, chocolate, and cookies and cream, you can finish off your cup with toppings that include crushed Reese’s Cups, cookie dough, peanut butter sauce, and cherries. The froyo goes for \$.49 an ounce. The location itself features a few tables and chairs, and metered parking.
 
-![](/media/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image2.jpg)
+![](/media/old-images/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image2.jpg)
 
 Spring Street Treats on Spring Street includes a drive-thu window.
 
@@ -36,7 +36,7 @@ Spring Street Treats, located on Spring Street near Kroger, is another great opt
 
 The menu ranges from \$.79 for potato chips to \$11.95 for the Colossal Creation which has five mounds of soft serve and five toppings of your choice. Spring Street Treats has no inside seating, but has several picnic benches and swings for outside seating. There is also parking on site and a drive-thru ice cream window. Spring Street Treats closes November 8 and plans to reopen for the 2016 season in February weather permitting.
 
-> ![](/media/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image1.jpg)
+> ![](/media/old-images/oxford-ice-cream-shops-offer-wide-variety-for-all-tastes-image1.jpg)
 >
 > UDF on the corner of High and Beech Streets.
 

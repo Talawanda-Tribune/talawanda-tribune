@@ -4,7 +4,7 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/darian-bolins-oscar-picks.jpg"
+cover: "/media/old-images/darian-bolins-oscar-picks.jpg"
 draft: false
 review_required: false
 date: 2016-02-22

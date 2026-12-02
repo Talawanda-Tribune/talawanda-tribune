@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["cross country"]
-cover: "/media/ths-cross-country-district-meet-results-image3.jpg"
+cover: "/media/old-images/ths-cross-country-district-meet-results-image3.jpg"
 draft: false
 review_required: false
 date: 2020-11-02
@@ -50,6 +50,6 @@ This Saturday, October 31st, the team will be competing in the Regional Meet at 
 
 Photos Below by Jennifer Walter
 
-![](/media/ths-cross-country-district-meet-results-image3.jpg)![](/media/ths-cross-country-district-meet-results-image2.jpg)
+![](/media/old-images/ths-cross-country-district-meet-results-image3.jpg)![](/media/old-images/ths-cross-country-district-meet-results-image2.jpg)
 
-![](/media/ths-cross-country-district-meet-results-image1.jpg)
+![](/media/old-images/ths-cross-country-district-meet-results-image1.jpg)

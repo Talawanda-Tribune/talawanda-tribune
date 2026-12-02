@@ -4,7 +4,7 @@ authors: ["ALYSSA SMITH"]
 nickname: ""
 categories: ["Opinion", "Sports"]
 tags: []
-cover: "/media/pep-rallies-do-they-raise-spirits-image1.png"
+cover: "/media/old-images/pep-rallies-do-they-raise-spirits-image1.png"
 draft: false
 review_required: false
 date: 2018-09-21
@@ -34,4 +34,4 @@ Zimmerman said about students and pep rallies: “Some enjoy them, some don’t 
 
 Talawanda we want your opinion: Do pep rallies raise school spirit?
 
-![](/media/pep-rallies-do-they-raise-spirits-image1.png)
+![](/media/old-images/pep-rallies-do-they-raise-spirits-image1.png)

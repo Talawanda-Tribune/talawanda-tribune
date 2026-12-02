@@ -4,7 +4,7 @@ authors: ["AUSTIN HOWARD"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/braves-snag-first-and-only-win-of-season.jpg"
+cover: "/media/old-images/braves-snag-first-and-only-win-of-season.jpg"
 draft: false
 review_required: false
 date: 2017-11-03

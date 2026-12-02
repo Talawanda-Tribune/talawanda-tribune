@@ -4,7 +4,7 @@ authors: ["Ellen Heyob", "Hallie Endres"]
 nickname: ""
 categories: ["Fashion", "Lifestyle"]
 tags: []
-cover: "/media/bracelets-that-are-making-a-change-image1.jpg"
+cover: "/media/old-images/bracelets-that-are-making-a-change-image1.jpg"
 draft: false
 review_required: false
 date: 2018-09-21
@@ -24,4 +24,4 @@ Pura Vida bracelets help a vast amount of different charities. Recently they hav
 
 ### **Talawanda student shows off Pure Vida bracelets.**
 
-> ![](/media/bracelets-that-are-making-a-change-image1.jpg)
+> ![](/media/old-images/bracelets-that-are-making-a-change-image1.jpg)

@@ -4,7 +4,7 @@ authors: ["K.E. Fisher"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["remote learning", "zoom"]
-cover: "/media/cameras-on-or-cameras-off-image3.png"
+cover: "/media/old-images/cameras-on-or-cameras-off-image3.png"
 draft: false
 review_required: false
 date: 2020-11-18
@@ -54,8 +54,8 @@ Survey breakdown: 300 responses
 
 *Some memes made by Kirk Colyer*
 
-![](/media/cameras-on-or-cameras-off-image3.png)
+![](/media/old-images/cameras-on-or-cameras-off-image3.png)
 
-![](/media/cameras-on-or-cameras-off-image2.png)
+![](/media/old-images/cameras-on-or-cameras-off-image2.png)
 
-![](/media/cameras-on-or-cameras-off-image1.png)
+![](/media/old-images/cameras-on-or-cameras-off-image1.png)

@@ -4,13 +4,13 @@ authors: ["Joseph L.A. Hall"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-straight-account-of-the-happenings-of-kony-2012-image1.jpg"
+cover: "/media/old-images/a-straight-account-of-the-happenings-of-kony-2012-image1.jpg"
 draft: false
 review_required: false
 date: 2012-03-29
 ---
 
-![](/media/a-straight-account-of-the-happenings-of-kony-2012-image1.jpg)The charity known as [Invisible Children](http://www.invisiblechildren.com/) recently created a video surrounding the inhumane deeds of Joseph Kony, an infamous war criminal that has kidnapped around 20,000 children from their families for his so-called Lord’s Resistance Army (LRA).
+![](/media/old-images/a-straight-account-of-the-happenings-of-kony-2012-image1.jpg)The charity known as [Invisible Children](http://www.invisiblechildren.com/) recently created a video surrounding the inhumane deeds of Joseph Kony, an infamous war criminal that has kidnapped around 20,000 children from their families for his so-called Lord’s Resistance Army (LRA).
 
 The thirty minute film became immensely popular almost immediately, developing into the most viral video in history. Facebook and Twitter news feeds lit up with KONY 2012 propaganda, and many YouTube videos were plastered with comments declaring only the campaign’s title. The fact that the video lasts half an hour, rather than two or three minutes is interesting to note as well.
 

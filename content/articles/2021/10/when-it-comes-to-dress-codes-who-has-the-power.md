@@ -4,13 +4,13 @@ authors: ["L. Franks"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/when-it-comes-to-dress-codes-who-has-the-power-image2.jpg"
+cover: "/media/old-images/when-it-comes-to-dress-codes-who-has-the-power-image2.jpg"
 draft: false
 review_required: false
 date: 2021-10-20
 ---
 
-![](/media/when-it-comes-to-dress-codes-who-has-the-power-image2.jpg)
+![](/media/old-images/when-it-comes-to-dress-codes-who-has-the-power-image2.jpg)
 
 **When It Comes to Dress Codes, Who Has the Power?**
 
@@ -42,4 +42,4 @@ According to Principal York, students were beginning to take the first steps tow
 
 [Common Rules in Dress Codes at SWOC Schools PDF](https://drive.google.com/file/d/1bOnGo8_RjEYuQWObL-qPaDyi9R-a024M/view?usp=sharing)
 
-![](/media/when-it-comes-to-dress-codes-who-has-the-power-image1.jpg)
+![](/media/old-images/when-it-comes-to-dress-codes-who-has-the-power-image1.jpg)

@@ -4,13 +4,13 @@ authors: ["Eliza Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/critical-race-theory-a-moral-panic-image1.jpg"
+cover: "/media/old-images/critical-race-theory-a-moral-panic-image1.jpg"
 draft: false
 review_required: false
 date: 2022-04-12
 ---
 
-![](/media/critical-race-theory-a-moral-panic-image1.jpg)
+![](/media/old-images/critical-race-theory-a-moral-panic-image1.jpg)
 
 *Public education has long been the site of political battles and controversy, and Eliza Sullivan plans on bringing insight into some of the recent proposed legislation affecting Ohio’s schools. This is the first piece in her series “Politics in the Schoolhouse.”*
 

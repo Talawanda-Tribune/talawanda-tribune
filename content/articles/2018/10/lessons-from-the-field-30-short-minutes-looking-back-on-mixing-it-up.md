@@ -4,7 +4,7 @@ authors: ["PATRICK GESHAN"]
 nickname: ""
 categories: ["Columns", "Lessons from the Field With Patrick Geshan"]
 tags: []
-cover: "/media/lessons-from-the-field-30-short-minutes-looking-back-on-mixing-it-up-image1.jpg"
+cover: "/media/old-images/lessons-from-the-field-30-short-minutes-looking-back-on-mixing-it-up-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-28
@@ -48,6 +48,6 @@ I just hope next time our school is a little more accepting and open to temporar
 
 *Patrick Geshan hosts “The Final with Patty G” weekdays on Brave TV.*
 
-![](/media/lessons-from-the-field-30-short-minutes-looking-back-on-mixing-it-up-image1.jpg)
+![](/media/old-images/lessons-from-the-field-30-short-minutes-looking-back-on-mixing-it-up-image1.jpg)
 
 To read background information on Mix-it-Up Day see K. Del Vecchio’s article at <http://talawandatribune.org/2018/10/22/mix-it-up-day/>

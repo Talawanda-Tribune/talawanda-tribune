@@ -4,7 +4,7 @@ authors: ["Nik \"Scrooge\" Craig"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ten-ways-to-prepare-for-christmas-image1.jpg"
+cover: "/media/old-images/ten-ways-to-prepare-for-christmas-image1.jpg"
 draft: false
 review_required: false
 date: 2016-12-21
@@ -30,6 +30,6 @@ date: 2016-12-21
 
 1: Suffer the Christmas aftermath depression
 
-![](/media/ten-ways-to-prepare-for-christmas-image1.jpg)
+![](/media/old-images/ten-ways-to-prepare-for-christmas-image1.jpg)
 
 Feature Photo Cred: Madi Hickman

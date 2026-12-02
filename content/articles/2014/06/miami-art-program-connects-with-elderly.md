@@ -4,7 +4,7 @@ authors: ["sylvia"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/miami-art-program-connects-with-elderly-image1.jpg"
+cover: "/media/old-images/miami-art-program-connects-with-elderly-image1.jpg"
 draft: false
 review_required: false
 date: 2014-06-04
@@ -12,7 +12,7 @@ date: 2014-06-04
 
 The first thing you notice about the artwork is the variety. One piece features a mottled blend of pink, cream, and orange watercolor paints, with an overlay of gold glitter. Another is composed of a black background, with a blue-painted leaf and an abstract spattering of red and orange paint at the leaf’s tips. The pieces are beautiful, but their creation is for a purpose that goes beyond aesthetic appeal.
 
-![](/media/miami-art-program-connects-with-elderly-image1.jpg)
+![](/media/old-images/miami-art-program-connects-with-elderly-image1.jpg)
 
 The idea for Opening Minds Through Art, an art program for senior citizens with dementia, came to Elizabeth Lokon while she was working on her Ph.D in Gerontology. “She noticed that many of the activities in long-term were not appropriate for the age or ability levels of people with dementia, and OMA became her thesis,” said Eleni Balli, a student leader of the program, which is now used by eleven elder care facilities in the Southwest Ohio area. “She wanted to give people with dementia choices they don’t get in their everyday lives and promote the autonomy and dignity of people with dementia.”
 

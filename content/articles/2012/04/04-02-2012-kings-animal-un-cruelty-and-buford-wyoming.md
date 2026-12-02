@@ -2,7 +2,7 @@
 title: 04/02/2012 – Kings, Animal (Un)Cruelty, and Buford, Wyoming
 authors:
   - Joseph L.A. Hall
-cover: /media/04-02-2012-kings-animal-un-cruelty-and-buford-wyoming-image1.jpg
+cover: /media/old-images/04-02-2012-kings-animal-un-cruelty-and-buford-wyoming-image1.jpg
 draft: false
 date: 2012-04-02
 ---
@@ -16,7 +16,7 @@ Fast food giant Burger King has been slow to embrace change as its competitors h
 
 Romain Jerry, 31, has come up with lazy pet owners’ answer to an unasked question. Introducing the Dog-O-Matic, a never-before-seen, completely humane, inexpensive, and terribly clever washing machine for your pooch! This iconic blue machine has popped up in various locations across France, and Jerry hopes they can spread to Britain. It costs thirteen euros for a small dog (cats of any size are washed at this price as well), twenty-two euros for a medium dog, and thirty-one euros for a large dog. The inventor insists animals do not suffer.
 
-![](/media/04-02-2012-kings-animal-un-cruelty-and-buford-wyoming-image1.jpg)
+![](/media/old-images/04-02-2012-kings-animal-un-cruelty-and-buford-wyoming-image1.jpg)
 
 Read more here: [http://www.dailymail.co.uk/sciencetech/article-1183016/Is-Dog-o-Matic-owners-best-friend.html](http://www.dailymail.co.uk/sciencetech/article-1183016/Is-Dog-o-Matic-owners-best-friend.html)
 

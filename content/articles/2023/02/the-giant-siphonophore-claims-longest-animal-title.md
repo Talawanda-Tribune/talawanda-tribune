@@ -4,7 +4,7 @@ authors: ["Luca Berberich"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-giant-siphonophore-claims-longest-animal-title-image1.png"
+cover: "/media/old-images/the-giant-siphonophore-claims-longest-animal-title-image1.png"
 draft: false
 review_required: false
 date: 2023-02-14
@@ -12,7 +12,7 @@ date: 2023-02-14
 
 *Luca Berberich’s long standing interest in the natural world is being brought to the Talawanda Tribune in their series: Luca B. the Science G. Their third article focuses on the recently discovered Giant Siphonophore…*
 
-![](/media/the-giant-siphonophore-claims-longest-animal-title-image1.png)
+![](/media/old-images/the-giant-siphonophore-claims-longest-animal-title-image1.png)
 
 Photo Credit: Smithsonian Magazine
 

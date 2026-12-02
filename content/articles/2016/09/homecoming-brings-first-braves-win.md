@@ -4,7 +4,7 @@ authors: ["Austin Howard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/homecoming-brings-first-braves-win.jpg"
+cover: "/media/old-images/homecoming-brings-first-braves-win.jpg"
 draft: false
 review_required: false
 date: 2016-09-28

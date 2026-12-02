@@ -4,7 +4,7 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["cross country states"]
-cover: "/media/ths-cross-country-team-ends-season-strong-at-state-meet-image4.jpg"
+cover: "/media/old-images/ths-cross-country-team-ends-season-strong-at-state-meet-image4.jpg"
 draft: false
 review_required: false
 date: 2020-11-17
@@ -28,12 +28,12 @@ Both teams repeated at SWOC champions. Hannah and Kiefer were SWOC runners of th
 
 ### **xc6**
 
-> ![](/media/ths-cross-country-team-ends-season-strong-at-state-meet-image4.jpg)
+> ![](/media/old-images/ths-cross-country-team-ends-season-strong-at-state-meet-image4.jpg)
 
-# ![](/media/ths-cross-country-team-ends-season-strong-at-state-meet-image5.jpg)
+# ![](/media/old-images/ths-cross-country-team-ends-season-strong-at-state-meet-image5.jpg)
 
-![](/media/ths-cross-country-team-ends-season-strong-at-state-meet-image1.jpg)
+![](/media/old-images/ths-cross-country-team-ends-season-strong-at-state-meet-image1.jpg)
 
-![](/media/ths-cross-country-team-ends-season-strong-at-state-meet-image3.jpg)
+![](/media/old-images/ths-cross-country-team-ends-season-strong-at-state-meet-image3.jpg)
 
-![](/media/ths-cross-country-team-ends-season-strong-at-state-meet-image2.jpg)
+![](/media/old-images/ths-cross-country-team-ends-season-strong-at-state-meet-image2.jpg)

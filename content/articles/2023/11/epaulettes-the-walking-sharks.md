@@ -4,13 +4,13 @@ authors: ["Luca Berberich"]
 nickname: ""
 categories: [""]
 tags: []
-cover: "/media/epaulettes-the-walking-sharks-image1.png"
+cover: "/media/old-images/epaulettes-the-walking-sharks-image1.png"
 draft: false
 review_required: false
 date: 2023-11-02
 ---
 
-![](/media/epaulettes-the-walking-sharks-image1.png)
+![](/media/old-images/epaulettes-the-walking-sharks-image1.png)
 
 Photo credit: Diveplanit
 

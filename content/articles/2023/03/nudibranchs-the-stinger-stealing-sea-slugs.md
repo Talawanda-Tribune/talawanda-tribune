@@ -4,13 +4,13 @@ authors: ["Luca B the Science G"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/nudibranchs-the-stinger-stealing-sea-slugs-image1.png"
+cover: "/media/old-images/nudibranchs-the-stinger-stealing-sea-slugs-image1.png"
 draft: false
 review_required: false
 date: 2023-03-21
 ---
 
-![](/media/nudibranchs-the-stinger-stealing-sea-slugs-image1.png)
+![](/media/old-images/nudibranchs-the-stinger-stealing-sea-slugs-image1.png)
 
 Photo Credit: National Geographic
 

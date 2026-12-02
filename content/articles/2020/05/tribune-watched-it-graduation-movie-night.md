@@ -4,13 +4,13 @@ authors: ["Eleanor Prytherch, Class of 2020"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/tribune-watched-it-graduation-movie-night-image1.jpg"
+cover: "/media/old-images/tribune-watched-it-graduation-movie-night-image1.jpg"
 draft: false
 review_required: false
 date: 2020-05-19
 ---
 
-![](/media/tribune-watched-it-graduation-movie-night-image1.jpg)
+![](/media/old-images/tribune-watched-it-graduation-movie-night-image1.jpg)
 
 THS graduating senior Eleanor Prytherch crowd-sourced some movie recommendations on Instagram for a graduation-themed movie night. Even if you’re not graduating, these coming-of-age films are sure to entertain and give you nostalgia as we end this unprecedented school year.
 

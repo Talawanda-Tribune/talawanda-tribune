@@ -4,7 +4,7 @@ authors: ["Piper Muhlhauser"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/how-not-to-disappoint-on-valentine-s-day-image1.jpg"
+cover: "/media/old-images/how-not-to-disappoint-on-valentine-s-day-image1.jpg"
 draft: false
 review_required: false
 date: 2018-02-14
@@ -16,7 +16,7 @@ Wait! Don’t click away yet considering this may or may not have been by accide
 
 Now I know this isn’t something everyone does, but I do know there are some people who exist who feel obligated to do or get something for others who they consider friends during Valentine’s Day. Now the easiest thing to do here is to not get any of your friends anything so they can all feel left out, but that’s not what this is for! This is so we disappoint fewer people this year. Money can be tight if you don’t have a job or have lots of friends to get stuff for so a good idea of where to start can always be the internet since ideas can come from blogs, YouTube, or Pinterest since it is a fantastic site with millions of crafty things to guide you (not sponsored). Consider what you’re good at and don’t say you’re good at nothing, that’s not an acceptable answer. If you’re good at art, you can draw your friends something or if you’re good at writing, make them little cards. Don’t be down because they’ll probably do something way nicer for you or nothing at all since that’s how it usually works. When in doubt, almost everyone will love you if you give them food.
 
-![](/media/how-not-to-disappoint-on-valentine-s-day-image1.jpg)
+![](/media/old-images/how-not-to-disappoint-on-valentine-s-day-image1.jpg)
 
 **For your family:**
 

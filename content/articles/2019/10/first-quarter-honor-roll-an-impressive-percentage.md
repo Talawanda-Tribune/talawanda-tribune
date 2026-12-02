@@ -4,7 +4,7 @@ authors: ["K.E. Fisher"]
 nickname: ""
 categories: ["News", "School"]
 tags: ["Honor Roll"]
-cover: "/media/first-quarter-honor-roll-an-impressive-percentage.jpg"
+cover: "/media/old-images/first-quarter-honor-roll-an-impressive-percentage.jpg"
 draft: false
 review_required: false
 date: 2019-10-30

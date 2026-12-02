@@ -4,7 +4,7 @@ authors: ["Lauren Flum", "Chelsea Ashdown"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/freedom-summer-commemorating-50-years-image2.jpg"
+cover: "/media/old-images/freedom-summer-commemorating-50-years-image2.jpg"
 draft: false
 review_required: false
 date: 2014-06-04
@@ -14,7 +14,7 @@ Fifty years this June marks the anniversary for the beginning of a vital period 
 
 Freedom summer, also known as the Mississippi Summer Project, was a non-violent civil rights movement that took place in the summer of 1964 in the southern states of the US. College students and other volunteers traveled to the South to register African Americans to vote. However, it was more than a voting campaign.
 
-![](/media/freedom-summer-commemorating-50-years-image2.jpg)
+![](/media/old-images/freedom-summer-commemorating-50-years-image2.jpg)
 
 Volunteers would set up “freedom schools,” where citizens could go to learn how to achieve political, economical and social equality. They attempted to register 17,000 residents to vote from Mississippi, which had the lowest percentage of African American voters registered in the United States. They also built community centers that offered recreation, health care, and support systems.
 
@@ -22,7 +22,7 @@ Groups such as the Student Nonviolent Coordinating Committee (SNCC) and Congress
 
 Volunteers would also hold registration drives, raising voter discrimination awareness to citizens. More than 800 people volunteered to help the effort on Western campus. Miami University’s website stated that each volunteer was required to have \$150 to make bail, the name of their next of kin and a picture taken for identification.
 
-![](/media/freedom-summer-commemorating-50-years-image3.jpg)
+![](/media/old-images/freedom-summer-commemorating-50-years-image3.jpg)
 
 Rick Momeyer, a retired philosophy professor at Miami who had attended college at Allegany in Pennsylvania and graduated in 1964, became aware of the movement and came to Western to help train some of those volunteers. “My contribution was to get beat up. I was the volunteer victim in the simulated play action during training,” Momeyer said. He helped teach students how to handle those violent situations in which many students had been unfortunately put in.
 
@@ -34,7 +34,7 @@ On June 21, 1964, the second week of the training, three men by the names of Mic
 
 After being released, the men headed to Meridian, Mississippi, but never arrived. The charred remains of their car was found in a swamp, and their bodies were found in a dam in Neshoba County, Mississippi.
 
-![](/media/freedom-summer-commemorating-50-years-image1.jpg)
+![](/media/old-images/freedom-summer-commemorating-50-years-image1.jpg)
 
 Because of Miami’s role in Freedom Summer, the university dedicated a memorial on April 7th, 2000 in remembrance of the three men who were murdered in the summer of 1964.
 

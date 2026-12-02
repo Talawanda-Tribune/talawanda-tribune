@@ -4,7 +4,7 @@ authors: ["MK HUDDLESTON"]
 nickname: ""
 categories: ["Sports"]
 tags: []
-cover: "/media/lucky-13-image1.jpg"
+cover: "/media/old-images/lucky-13-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-17
@@ -22,4 +22,4 @@ While the team puts in countless hours of hard work–like any great team–Pasq
 
 You can catch the swim team in action at home on Jan. 5, 10, 19 & 20, and the 25. The SWOC meet will also be held at home in the Miami University Rec Center on Feb. 2, 2019.
 
-![](/media/lucky-13-image1.jpg)
+![](/media/old-images/lucky-13-image1.jpg)

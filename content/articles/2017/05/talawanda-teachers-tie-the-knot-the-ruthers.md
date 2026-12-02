@@ -4,13 +4,13 @@ authors: ["Madi Hickman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-teachers-tie-the-knot-the-ruthers-image1.jpg"
+cover: "/media/old-images/talawanda-teachers-tie-the-knot-the-ruthers-image1.jpg"
 draft: false
 review_required: false
 date: 2017-05-12
 ---
 
-![](/media/talawanda-teachers-tie-the-knot-the-ruthers-image1.jpg)
+![](/media/old-images/talawanda-teachers-tie-the-knot-the-ruthers-image1.jpg)
 
 According to the Census Bureau’s 2014 American Community Survey, people who are in the field of teaching are more likely to marry other teachers. THS is definitely not short on teaching couples and Mr. Ruther and Ms. Ruther are not only both teachers in the same building, but they are even in the same subject area–science. The couple first met at the Hefner Zoology Museum on Miami’s campus. Mrs. Ruther says that she met Mr. Ruther while she was working at Talawanda and he was not. Around the time they decided to get married a spot opened up for him in the science department at THS and lucky for his students, he was hired.
 

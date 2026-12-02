@@ -4,7 +4,7 @@ authors: ["Patrick Geshan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ohio-voters-to-hit-the-polls-in-critical-primary.jpg"
+cover: "/media/old-images/ohio-voters-to-hit-the-polls-in-critical-primary.jpg"
 draft: false
 review_required: false
 date: 2016-03-15

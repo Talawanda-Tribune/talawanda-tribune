@@ -4,7 +4,7 @@ authors: ["Piper Muhlhauser"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/students-sound-off-on-the-election.jpg"
+cover: "/media/old-images/students-sound-off-on-the-election.jpg"
 draft: false
 review_required: false
 date: 2016-11-07

@@ -4,7 +4,7 @@ authors: ["Max Hannum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/five-unconventional-love-songs-image1.jpg"
+cover: "/media/old-images/five-unconventional-love-songs-image1.jpg"
 draft: false
 review_required: false
 date: 2018-02-14
@@ -40,4 +40,4 @@ Galavanting decadence has always been the name of the game for *of Montreal*. St
 
 The way most people inherently think about love is in a romantic sense. Not often spoken about through most platforms is a platonic relationship, but still is just as personal and meaningful. Frontman Will Toledo is acclaimed for his honest wit and tentative perspectives. But here in one of his earliest works, at a younger age, shows him at his most unabashed and vulnerable.
 
-![](/media/five-unconventional-love-songs-image1.jpg)Car Seat Headrest Singer Will Toledo
+![](/media/old-images/five-unconventional-love-songs-image1.jpg)Car Seat Headrest Singer Will Toledo

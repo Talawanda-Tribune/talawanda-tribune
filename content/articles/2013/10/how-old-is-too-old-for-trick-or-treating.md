@@ -4,7 +4,7 @@ authors: ["smith"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/how-old-is-too-old-for-trick-or-treating.jpg"
+cover: "/media/old-images/how-old-is-too-old-for-trick-or-treating.jpg"
 draft: false
 review_required: false
 date: 2013-10-31

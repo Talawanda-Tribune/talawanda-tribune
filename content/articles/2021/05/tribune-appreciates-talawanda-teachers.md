@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/tribune-appreciates-talawanda-teachers.png"
+cover: "/media/old-images/tribune-appreciates-talawanda-teachers.png"
 draft: false
 review_required: false
 date: 2021-05-04

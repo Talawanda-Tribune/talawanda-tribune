@@ -2,11 +2,11 @@
 title: Not Rory Gilmore’s Fall Reading List
 authors:
   - Chloe Jeong
-cover: /media/fall-reads-2026-image1.jpg
+cover: /media/old-images/fall-reads-2026-image1.jpg
 draft: false
 date: 2026-10-09
 ---
-![](/media/fall-reads-2026-image1.jpg)
+![](/media/old-images/fall-reads-2026-image1.jpg)
 
 As the temperature starts to fall and the leaves follow suit, the season of rainy days is just beginning and what better way is there to spend such days then curled up inside with a good book?
 

@@ -4,19 +4,19 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-carrie-and-lowell-by-sufjan-stevens-image1.jpg"
+cover: "/media/old-images/review-carrie-and-lowell-by-sufjan-stevens-image1.jpg"
 draft: false
 review_required: false
 date: 2015-03-30
 ---
 
-![](/media/review-carrie-and-lowell-by-sufjan-stevens-image1.jpg)
+![](/media/old-images/review-carrie-and-lowell-by-sufjan-stevens-image1.jpg)
 
 - 1
 
   2
 
-![](/media/review-carrie-and-lowell-by-sufjan-stevens-image2.jpg)
+![](/media/old-images/review-carrie-and-lowell-by-sufjan-stevens-image2.jpg)
 
 Ah, Sufjan Stevens. Maybe one of these days I’ll figure out the correct pronunciation of your name.
 

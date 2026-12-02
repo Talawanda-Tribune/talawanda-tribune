@@ -4,7 +4,7 @@ authors: ["Ben Phillips"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/vine-is-gone-who-cares.jpg"
+cover: "/media/old-images/vine-is-gone-who-cares.jpg"
 draft: false
 review_required: false
 date: 2016-11-04

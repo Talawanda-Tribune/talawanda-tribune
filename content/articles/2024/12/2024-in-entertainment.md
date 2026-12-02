@@ -4,7 +4,7 @@ authors: ["Garrison Franks"]
 nickname: ""
 categories: ["Entertainment"]
 tags: []
-cover: "/media/2924-in-entertainment.jpg"
+cover: "/media/old-images/2924-in-entertainment.jpg"
 draft: false
 date: 2024-12-22
 ---

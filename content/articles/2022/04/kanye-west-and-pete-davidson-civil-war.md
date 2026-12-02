@@ -4,7 +4,7 @@ authors: ["Muhammed Khan", "L. Franks"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/kanye-west-and-pete-davidson-civil-war-image3.jpg"
+cover: "/media/old-images/kanye-west-and-pete-davidson-civil-war-image3.jpg"
 draft: false
 review_required: false
 date: 2022-04-12
@@ -18,7 +18,7 @@ This beef started when West, with much discontent, divorced from Kim Kardashian,
 
 This unofficial civil war has raised a very important question among fans: who would win?
 
-To help you answer that question, I have compiled a list of the participants along with an analysis of their abilities.![](/media/kanye-west-and-pete-davidson-civil-war-image3.jpg)
+To help you answer that question, I have compiled a list of the participants along with an analysis of their abilities.![](/media/old-images/kanye-west-and-pete-davidson-civil-war-image3.jpg)
 
 ***Team Kanye***
 
@@ -92,13 +92,13 @@ Stats/Facts:
 
 *Pete Davidson is a comedian, actor, and writer who made a name for himself on Saturday Night Live. He is currently in a relationship with Kanye’s ex-wife, Kim Kardashian.*
 
-![](/media/kanye-west-and-pete-davidson-civil-war-image1.jpg)
+![](/media/old-images/kanye-west-and-pete-davidson-civil-war-image1.jpg)
 
 **Kim Kardashian**
 
 Kim Kardashian is a media personality, businesswoman, and model. She is the former spouse of Kanye West.
 
-![](/media/kanye-west-and-pete-davidson-civil-war-image4.jpg)
+![](/media/old-images/kanye-west-and-pete-davidson-civil-war-image4.jpg)
 
 **Kid Cudi**
 
@@ -150,4 +150,4 @@ Stats/Facts:
 
 Kanye has since deleted the post but has continued to take stabs at Pete Davidson. Based on the stats of each participant, I’m not entirely sure which side would win, so please vote:
 
-![](/media/kanye-west-and-pete-davidson-civil-war-image2.png)
+![](/media/old-images/kanye-west-and-pete-davidson-civil-war-image2.png)

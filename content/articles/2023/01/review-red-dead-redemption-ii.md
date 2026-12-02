@@ -4,7 +4,7 @@ authors: ["Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-rdr2.jpg"
+cover: "/media/old-images/review-rdr2.jpg"
 draft: false
 review_required: false
 date: 2023-01-17

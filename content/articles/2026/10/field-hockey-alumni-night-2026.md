@@ -4,13 +4,13 @@ authors: ["Chloe Jeong"]
 nickname: ""
 categories: ["Needs Review"]
 tags: []
-cover: "/media/field-hockey-alumni-night-2026-image1.jpg"
+cover: "/media/old-images/field-hockey-alumni-night-2026-image1.jpg"
 draft: false
 review_required: true
 date: 2026-10-26
 ---
 
-![](/media/field-hockey-alumni-night-2026-image1.jpg)The Oxford Brave Field Hockey team has had an eventful season this year and ended it with a blast with the first ever Annual Alumni Game! On October 7th the event mixed current team members with previous field hockey players to play the most epic games the seasons combined had to offer.
+![](/media/old-images/field-hockey-alumni-night-2026-image1.jpg)The Oxford Brave Field Hockey team has had an eventful season this year and ended it with a blast with the first ever Annual Alumni Game! On October 7th the event mixed current team members with previous field hockey players to play the most epic games the seasons combined had to offer.
 
 Not only was this event so fun but for the first time it reunited the Brave Field Hockey Family! Some Alumni were interviewed and we asked the experienced about their favorite memories playing and their advice for current players of the game.
 

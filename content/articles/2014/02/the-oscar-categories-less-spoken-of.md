@@ -4,7 +4,7 @@ authors: ["sylviadeboer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-oscar-categories-less-spoken-of.jpg"
+cover: "/media/old-images/the-oscar-categories-less-spoken-of.jpg"
 draft: false
 review_required: false
 date: 2014-02-28

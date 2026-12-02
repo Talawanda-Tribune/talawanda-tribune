@@ -4,7 +4,7 @@ authors: ["SKYLER BROWN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/schmid-s-weekly-wardrobe-image1.jpg"
+cover: "/media/old-images/schmid-s-weekly-wardrobe-image1.jpg"
 draft: false
 review_required: false
 date: 2018-11-09
@@ -28,4 +28,4 @@ Most people that go shopping typically take someone with them to help decide wha
 
 Schmid always wears the same pair of shoes with every outfit, no matter what day. Schmid keeps two pairs of the same Sambas in his room, a muddy pair and a just-in-case pair, that he states has holes in the sides of them. And then he has his everyday pair. All three pairs of Sambas are black Adidas with white stripes and a brown sole.
 
-![](/media/schmid-s-weekly-wardrobe-image1.jpg)![](/media/schmid-s-weekly-wardrobe-image2.jpg)
+![](/media/old-images/schmid-s-weekly-wardrobe-image1.jpg)![](/media/old-images/schmid-s-weekly-wardrobe-image2.jpg)

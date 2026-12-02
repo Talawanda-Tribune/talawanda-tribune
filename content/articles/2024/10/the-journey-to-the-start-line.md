@@ -4,7 +4,7 @@ authors: ["Garrison Franks"]
 nickname: ""
 categories: ["Sports"]
 tags: ["Cross Country"]
-cover: "/media/the-journey-to-the-start-line-image2.jpg"
+cover: "/media/old-images/the-journey-to-the-start-line-image2.jpg"
 draft: false
 date: 2024-10-11
 ---
@@ -21,13 +21,13 @@ And with the momentum that both the mens’ and womens’ teams have built up th
 
 The women’s team has dominated over most of the area’s competition, with several team victories among several other impressive placements. Mills and her teammates are determined to progress through the ranks of the post season and ultimately run together at Ohio’s state meet.
 
-![](/media/the-journey-to-the-start-line-image2.jpg)
+![](/media/old-images/the-journey-to-the-start-line-image2.jpg)
 
 *THS Girl’s XC, Photo Credit: Instagram @ths_boosters*
 
 Prospects for the mens’ team look fairly hopeful as well. The team is ranked third in their race at the district meet, meaning if they perform as predicted they will secure a spot at the regional meet as well — from there, a state qualification may be in the cards but is certainly not guaranteed.
 
-![](/media/the-journey-to-the-start-line-image1.jpg)
+![](/media/old-images/the-journey-to-the-start-line-image1.jpg)
 
 *THS Boy’s XC, Photo Credit: Instagram @ths_boosters*
 

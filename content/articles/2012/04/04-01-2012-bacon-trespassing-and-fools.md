@@ -2,7 +2,7 @@
 title: 04/01/2012 – Bacon, Trespassing, and Fools
 authors:
   - Joseph L.A. Hall
-cover: /media/noImage.png
+cover: /media/old-images/noImage.png
 draft: false
 date: 2012-04-02
 ---

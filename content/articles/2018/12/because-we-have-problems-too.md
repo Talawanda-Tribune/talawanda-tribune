@@ -4,7 +4,7 @@ authors: ["ABBY ZMUDA"]
 nickname: ""
 categories: ["Arts and Entertainment"]
 tags: []
-cover: "/media/because-we-have-problems-too-image1.jpg"
+cover: "/media/old-images/because-we-have-problems-too-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-18
@@ -20,4 +20,4 @@ As many starting podcasts are, not all of it is perfect. Although the laid-back 
 
 You can listen to *Teenager Therapy* on Spotify, YouTube, and iTunes.
 
-![](/media/because-we-have-problems-too-image1.jpg)
+![](/media/old-images/because-we-have-problems-too-image1.jpg)

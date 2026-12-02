@@ -4,7 +4,7 @@ authors: ["Rita Barclay-Hart"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-new-reef.png"
+cover: "/media/old-images/a-new-reef.png"
 draft: false
 review_required: false
 date: 2020-11-06

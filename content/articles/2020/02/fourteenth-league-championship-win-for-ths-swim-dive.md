@@ -4,7 +4,7 @@ authors: ["Kei Brown"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["swimming"]
-cover: "/media/fourteenth-league-championship-win-for-ths-swim-dive-image1.jpg"
+cover: "/media/old-images/fourteenth-league-championship-win-for-ths-swim-dive-image1.jpg"
 draft: false
 review_required: false
 date: 2020-02-05
@@ -12,7 +12,7 @@ date: 2020-02-05
 
 ### **SWOC Championship**
 
-> ![](/media/fourteenth-league-championship-win-for-ths-swim-dive-image1.jpg)
+> ![](/media/old-images/fourteenth-league-championship-win-for-ths-swim-dive-image1.jpg)
 
 Listen to an interview with Coach Pasquale here:
 

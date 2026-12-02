@@ -4,7 +4,7 @@ authors: ["SOUR STAFF"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-lemon-endorses-candidates-for-student-government.jpg"
+cover: "/media/old-images/the-lemon-endorses-candidates-for-student-government.jpg"
 draft: false
 review_required: false
 date: 2018-08-29

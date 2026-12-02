@@ -3,7 +3,7 @@ title: "“A Highly Motivated Bunch”: Talawanda’s Field Hockey Team Remains
   Resilient in Its First Season as a Club Team"
 authors:
   - Lily Franks
-cover: /media/a-highly-motivated-bunch-talawanda-s-field-hockey-team-remains-resilient-in-its-first-season-as-a-club-team-image1.jpg
+cover: /media/old-images/a-highly-motivated-bunch-talawanda-s-field-hockey-team-remains-resilient-in-its-first-season-as-a-club-team-image1.jpg
 draft: false
 date: 2023-10-10
 ---
@@ -87,6 +87,6 @@ In addition, the Brave plan to increase exposure to the sport prior to high scho
 
 The team will return this month for their senior night. Those interested in supporting the Brave can do so by attending the game, which will take place at the [Miami University Field Hockey Field](https://www.google.com/maps/place/Miami+University+Field+Hockey+Field/@39.519299,-84.7346161,17.35z/data=!4m6!3m5!1s0x88403d76ffb29f0d:0xc19d569d57f54e22!8m2!3d39.5198878!4d-84.735077!16s%2Fg%2F11bzscm4j4?entry=ttu) on Wednesday, October 11th at 6 PM. Admission will be free of charge, with donations accepted at the gate.
 
-![](/media/a-highly-motivated-bunch-talawanda-s-field-hockey-team-remains-resilient-in-its-first-season-as-a-club-team-image1.jpg)
+![](/media/old-images/a-highly-motivated-bunch-talawanda-s-field-hockey-team-remains-resilient-in-its-first-season-as-a-club-team-image1.jpg)
 
 *Brave Field Hockey at 2023 Talawanda Homecoming Parade.*

@@ -4,7 +4,7 @@ authors: ["MUHAMMED KHAN"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: false
 date: 2021-09-14

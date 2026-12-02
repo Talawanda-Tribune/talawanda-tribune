@@ -4,13 +4,13 @@ authors: ["Brianna Nixon"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-varsity-softball-image1.jpg"
+cover: "/media/old-images/ths-varsity-softball-image1.jpg"
 draft: false
 review_required: false
 date: 2012-04-02
 ---
 
-![](/media/ths-varsity-softball-image1.jpg)
+![](/media/old-images/ths-varsity-softball-image1.jpg)
 
 - 
 
@@ -26,12 +26,12 @@ While the team is very successful in playing outfield, the batting could still u
 
 Come see the team in action at a game this Spring.
 
-![](/media/ths-varsity-softball-image5.jpg)
+![](/media/old-images/ths-varsity-softball-image5.jpg)
 
-![](/media/ths-varsity-softball-image2.jpg)
+![](/media/old-images/ths-varsity-softball-image2.jpg)
 
-![](/media/ths-varsity-softball-image6.jpg)
+![](/media/old-images/ths-varsity-softball-image6.jpg)
 
-![](/media/ths-varsity-softball-image3.jpg)
+![](/media/old-images/ths-varsity-softball-image3.jpg)
 
-![](/media/ths-varsity-softball-image4.jpg)
+![](/media/old-images/ths-varsity-softball-image4.jpg)

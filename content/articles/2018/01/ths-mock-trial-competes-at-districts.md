@@ -4,13 +4,13 @@ authors: ["Staff"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-mock-trial-competes-at-districts-image1.jpg"
+cover: "/media/old-images/ths-mock-trial-competes-at-districts-image1.jpg"
 draft: false
 review_required: false
 date: 2018-01-31
 ---
 
-![](/media/ths-mock-trial-competes-at-districts-image1.jpg)
+![](/media/old-images/ths-mock-trial-competes-at-districts-image1.jpg)
 
 HAMILTON, Ohio — On Friday, Jan. 26, 2018 two Talawanda Mock Trial teams tried the case of State of Buckeye v. Adam Smith at the Butler County Courthouse. Talawanda Team Sith competed against Kings Edible Arraignments and Lakota East Thunder. Sophomore Kei Brown won Outstanding Attorney and senior Amily Zhou Wang won Outstanding Witness for the prosecution while freshman Madeline Moser won Outstanding Attorney for the defense. Team Jedi competed against Ross and Kings Don’t Mock Us. Sophomore Shr Hua Moore won Outstanding Witness for the prosecution.
 

@@ -4,7 +4,7 @@ authors: ["Connor Yezierski"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/to-shave-or-not-to-shave.jpg"
+cover: "/media/old-images/to-shave-or-not-to-shave.jpg"
 draft: false
 review_required: false
 date: 2013-12-11

@@ -4,13 +4,13 @@ authors: ["Muhammed Khan"]
 nickname: ""
 categories: ["News"]
 tags: ["holiday plans", "pandemic"]
-cover: "/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image6.png"
+cover: "/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image6.png"
 draft: false
 review_required: false
 date: 2020-11-25
 ---
 
-![](/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image6.png)By Muhammed Khan
+![](/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image6.png)By Muhammed Khan
 
 Due to the COVID-19 pandemic, many people have had to change their holiday plans this year. This includes not being able to travel or have people visit them, which is a big disappointment for a lot of people. The CDC has made some recommendations for celebrating the holidays. They stated that travel would increase your risk of infection, so it is better to stay home. If you decide to travel, you should take precautions such as social distancing, checking travel restrictions, and getting your flu shot. Also, wear a mask during gatherings. More information can be found at these links:
 
@@ -20,23 +20,23 @@ Due to the COVID-19 pandemic, many people have had to change their holiday plans
 
 A survey was responded to by 142 people at Talawanda High School ( 38 teachers and 104 students). The survey asked about holiday plans for Thanksgiving and Christmas. The results are detailed below:
 
-![](/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image2.png)
+![](/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image2.png)
 
 As shown in the chart, the majority of people ( 58.5%) chose a rating of 4-5 and agree that the pandemic has had a big impact on their holiday plans.
 
-![](/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image4.png)
+![](/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image4.png)
 
 As shown in the chart, the percentage of people who are planning to have people over or visit others (43.7%) is almost equal to that of people who are not (42.3%). So, there really isn’t something that a significant majority of people agree on here. Basically, people are very divided regarding Thanksgivings plans. Nevertheless, there is still a large amount of people who changed their plans and can not have people over or visit others this year.
 
-![](/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image3.png)
+![](/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image3.png)
 
 As shown in the chart, people are again very divided. Most people (42.3%) are still planning on having people over or visiting others on Christmas. However, a large number of people are still not having people over (25.4%) or are not sure about their plans (32.4%).
 
-![](/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image1.png)
+![](/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image1.png)
 
 As shown in the chart, the majority of people (52.8%) agree that they do not feel safe traveling during the pandemic. However, this is by a very small margin.
 
-![](/media/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image5.png)
+![](/media/old-images/how-the-covid-19-pandemic-has-affected-the-2020-holiday-season-image5.png)
 
 As shown in the chart, most people (90.2%) are going to shop either only online or both online and in stores.
 

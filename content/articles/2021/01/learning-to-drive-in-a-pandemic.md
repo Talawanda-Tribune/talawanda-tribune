@@ -4,13 +4,13 @@ authors: ["K.E. Fisher"]
 nickname: ""
 categories: ["Local", "News"]
 tags: ["driving"]
-cover: "/media/learning-to-drive-in-a-pandemic-image1.jpg"
+cover: "/media/old-images/learning-to-drive-in-a-pandemic-image1.jpg"
 draft: false
 review_required: false
 date: 2021-01-27
 ---
 
-![](/media/learning-to-drive-in-a-pandemic-image1.jpg)
+![](/media/old-images/learning-to-drive-in-a-pandemic-image1.jpg)
 
 **By K.E. Fisher**
 

@@ -4,13 +4,13 @@ authors: ["Morgan McQueen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/dakota-s-roadhouse-image1.jpg"
+cover: "/media/old-images/dakota-s-roadhouse-image1.jpg"
 draft: false
 review_required: false
 date: 2013-11-20
 ---
 
-![](/media/dakota-s-roadhouse-image1.jpg)
+![](/media/old-images/dakota-s-roadhouse-image1.jpg)
 
 A new restaurant has become the only roadhouse in Oxford.
 

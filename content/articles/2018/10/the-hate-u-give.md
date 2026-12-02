@@ -4,7 +4,7 @@ authors: ["VICKIE STURGILL"]
 nickname: ""
 categories: ["Arts and Entertainment", "Tribune Read It"]
 tags: []
-cover: "/media/the-hate-u-give-image1.jpg"
+cover: "/media/old-images/the-hate-u-give-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-25
@@ -28,6 +28,6 @@ Books are timeless, and this book could help be a piece of the puzzle of putting
 
 “The Hate U Give” is available to check out in the THS Media Center and in many English teacher’s classrooms.
 
-![](/media/the-hate-u-give-image1.jpg)
+![](/media/old-images/the-hate-u-give-image1.jpg)
 
 *Infographic created by V. Sturgill using Canva. Photo from Angie Thomas’ website and credited to Anissa Photography.*

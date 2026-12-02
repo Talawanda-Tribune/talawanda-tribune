@@ -4,13 +4,13 @@ authors: ["Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-star-wars-the-book-of-boba-fett-image1.jpg"
+cover: "/media/old-images/review-star-wars-the-book-of-boba-fett-image1.jpg"
 draft: false
 review_required: false
 date: 2022-10-04
 ---
 
-### ![](/media/review-star-wars-the-book-of-boba-fett-image1.jpg)**Formerly a cold calculated bounty hunter, now a kind gentle respectable crime boss?** 
+### ![](/media/old-images/review-star-wars-the-book-of-boba-fett-image1.jpg)**Formerly a cold calculated bounty hunter, now a kind gentle respectable crime boss?**
 
 Boba Fett is a former bounty hunter who worked for many criminal organizations such as The Hutts and the Galactic Empire. After capturing his arch nemesis, Han Solo, Boba Fett celebrates by throwing a party on Jabba The Hutt’s yacht. On the yacht, Han Solo and Boba Fett finally fight. After a quick battle, Boba Fett is thrown off of the yacht and plummets into the jaws of the Sarlacc Pit, a sand beast that digests its prey for a thousand years.
 

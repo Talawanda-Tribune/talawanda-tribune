@@ -4,7 +4,7 @@ authors: ["Ella Prytherch"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/analyzing-the-vsco-girl-image1.jpg"
+cover: "/media/old-images/analyzing-the-vsco-girl-image1.jpg"
 draft: false
 review_required: false
 date: 2019-09-25
@@ -24,6 +24,6 @@ However, there are a couple of things that critics of the trend don’t give it 
 
 Regardless of the many differing opinions on the VSCO girl style, it’s clear that it is an excellent indicator of the influences on our generation and the factors that are shaping it, especially for girls. As the first generation to grow up with social media, we have learned to be hyper-conscious of our brand both on and off the internet. With so many different products more readily available to us than ever, we have created specific cultures around certain brands and items. The trend represents both the results of modern feminist values and lingering double standards. As with any craze, the concept of the VSCO girl should be taken with a grain of salt, but credit should also be given where it’s due, and if girls are going to be mocked for everything they do, we might as well do what makes us feel good.
 
-![](/media/analyzing-the-vsco-girl-image1.jpg)
+![](/media/old-images/analyzing-the-vsco-girl-image1.jpg)
 
 Photo Cred: Kei Brown

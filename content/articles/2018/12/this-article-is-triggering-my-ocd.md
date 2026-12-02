@@ -4,7 +4,7 @@ authors: ["KIERAN DELVECCHIO"]
 nickname: ""
 categories: ["News", "School"]
 tags: []
-cover: "/media/this-article-is-triggering-my-ocd-image1.jpg"
+cover: "/media/old-images/this-article-is-triggering-my-ocd-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-26
@@ -14,7 +14,7 @@ A strange movement has reared its head in popular culture and seems to have trav
 
 This is said as if OCD is a simple annoyance that flares up from time to time when something is uneven, out of place, or generally not to someone’s liking. The same disorder that wreaks havoc in the lives of sufferers has been boiled down to a trendy issue in which the irritation experienced by someone with a green Skittle in a pile of yellow ones is equal to someone who is unable to leave the bathroom for hours because they haven’t been able to get their hand washing just right.
 
-![](/media/this-article-is-triggering-my-ocd-image1.jpg)
+![](/media/old-images/this-article-is-triggering-my-ocd-image1.jpg)
 
 Obsessive Compulsive Disorder is classified in the Fifth Edition of the Diagnostic and Statistical Manual as the presence of obsessions, compulsions, or both. Obsessions are defined as recurrent or persistent thoughts, urges, or impulses that are experienced as intrusive and unwanted and cause an intense level of anxiety or distress. Compulsions are the actions that a person takes to relieve the distress caused by the obsessive thought. The individual suffering from OCD feels driven to perform these behaviors according to rules that must be applied correctly, even though they don’t always logically make sense or change the actual situation. People who do not suffer from OCD will also experience things that aggravate and annoy them, but a person who truly has OCD will find themselves engaged in this cycle of thought-anxiety-distress-compulsion to an extent that interferes with their ability to function normally.
 

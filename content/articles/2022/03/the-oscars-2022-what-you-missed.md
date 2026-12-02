@@ -4,13 +4,13 @@ authors: ["JORDAN GRESHAM"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-oscars-2022-what-you-missed-image5.jpg"
+cover: "/media/old-images/the-oscars-2022-what-you-missed-image5.jpg"
 draft: false
 review_required: false
 date: 2022-03-30
 ---
 
-![](/media/the-oscars-2022-what-you-missed-image5.jpg)
+![](/media/old-images/the-oscars-2022-what-you-missed-image5.jpg)
 
 Credit: Ariana DeBose, Troy Kotsur and Jessica Chastain — Getty Images
 
@@ -26,7 +26,7 @@ The other incredibly important speech of the night was made by Troy Kotsur, the 
 
 In case you live under a rock (no pun intended) and haven’t seen it on social media, here’s what happened. Chris Rock, a well known comedian was announcing an award and did a bit before showing the nominees. In this joke, he targets Jada Pinkett Smith saying “Jada, I love you, ‘G.I. Jane 2,’ can’t wait to see it,” which was a comment on her shaved head. Now while this would be an issue in any circumstance, Pinkett Smith has Alopecia, a disease that makes you suddenly lose your hair in patches. Due to her medical condition, she made the bold and powerful decision to shave her head, and she pulls it off wonderfully. However, making a joke about a disease someone has is incredibly out of pocket and disrespectful, and you could see how Jada felt on her face. When her husband, the incredibly famous Will Smith saw her disapproval, he got up and slapped Chris Rock in the face (pictured below). Rock held it together and maintained professionality for the rest of his time on stage after Smith yelling twice “Keep my wife’s name out your f\*\*\*\*\*g mouth!” The reviews and opinions on the situation vary greatly. Some feel that Rock is in the wrong and deserved it for making the “joke” that he did. Others feel strongly against Smith, saying that the reaction was taken way too far than it needed to be. Others can see both sides, but regardless of your opinion it is undeniably the most notable event of the night.
 
-![](/media/the-oscars-2022-what-you-missed-image4.jpg)
+![](/media/old-images/the-oscars-2022-what-you-missed-image4.jpg)
 
 Credit: Robyn Beck /*Getty Images*
 
@@ -42,29 +42,29 @@ With this years Oscar’s being so productive, it was only fitting that the nigh
 
 Any night with celebrities designed by the most notable designers is likely to be a big headline. You can go on Vogue or a variety of other websites to see a full list of every outfit from the night, but here are, in my opinion, the most notable ones.
 
-![](/media/the-oscars-2022-what-you-missed-image7.jpg)  
+![](/media/old-images/the-oscars-2022-what-you-missed-image7.jpg)\
 **Timothee Chalamet** (Photo Credit: *Getty Images)*
 
 Styled in Louis Vuitton, Timothee has made a fashion statement at the Oscars every year that he’s gone, but this one is especially recognizable. People all over are still praising the look, and in contrast to the average black and white suit from the male attendees, he certainly made his mark on the event.
 
-![](/media/the-oscars-2022-what-you-missed-image1.jpg)  
+![](/media/old-images/the-oscars-2022-what-you-missed-image1.jpg)\
 **Zendaya** (Photo Credit: *Getty Images*)
 
 As the definition of beauty and class, Zendaya could have shown up in rags and would look absolutely stunning. However in this look by ​​Valentino Haute Couture, she turned heads all night. Her hair, makeup and outfit were all perfectly tied together by the most beautiful Bvlgari jewelry that was simple but still made a statement that put her on the list of some of the best looks of the night.
 
-![](/media/the-oscars-2022-what-you-missed-image2.jpg)
+![](/media/old-images/the-oscars-2022-what-you-missed-image2.jpg)
 
 **Ariana DeBose** (Photo Credit: *Getty Images*)
 
 The star won the Oscar for “Best Supporting Actress” which was a major step forward for a variety of groups of people, but for now let’s focus on her outfit. Debose came to the Oscars dressed to the nines in Valentino Haute Couture and left a variety of marks on the night. This look is perfect for her, with a pantsuit and a cape perfectly pushing the lines between femininity and masculinity and creating an image for herself perfect for the Oscars.
 
-![](/media/the-oscars-2022-what-you-missed-image3.jpg)
+![](/media/old-images/the-oscars-2022-what-you-missed-image3.jpg)
 
 **Simu Liu** (Photo Credit: *Getty Images*)
 
 In another all-red look, Liu wore another statement look that made him stick out in an amazing way. This Versace look was fitted perfectly and gave such a lasting impression on viewers with the interesting accessories and silhouette. And with his raging success in movies including nominees and winners of Oscars, he deserves an outfit that stands out.
 
-![](/media/the-oscars-2022-what-you-missed-image6.jpg)
+![](/media/old-images/the-oscars-2022-what-you-missed-image6.jpg)
 
 **Lupita Nyongo’o** (Photo Credit: *Getty Images*)
 

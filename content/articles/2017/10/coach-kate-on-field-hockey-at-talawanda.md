@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/coach-kate-on-field-hockey-at-talawanda.jpg"
+cover: "/media/old-images/coach-kate-on-field-hockey-at-talawanda.jpg"
 draft: false
 review_required: false
 date: 2017-10-19

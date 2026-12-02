@@ -4,13 +4,13 @@ authors: ["Adarsha Shah"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/academic-challenge-team-advisor-scott-schmid-prepares-for-a-new-year-image1.jpg"
+cover: "/media/old-images/academic-challenge-team-advisor-scott-schmid-prepares-for-a-new-year-image1.jpg"
 draft: false
 review_required: false
 date: 2015-10-07
 ---
 
-![](/media/academic-challenge-team-advisor-scott-schmid-prepares-for-a-new-year-image1.jpg)
+![](/media/old-images/academic-challenge-team-advisor-scott-schmid-prepares-for-a-new-year-image1.jpg)
 
 Schmid (left) with Jesse DiSabatino (former coach of Northwest High School) at a meet last year.
 

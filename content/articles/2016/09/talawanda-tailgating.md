@@ -4,7 +4,7 @@ authors: ["Hacker", "Hickman"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-tailgating.jpg"
+cover: "/media/old-images/talawanda-tailgating.jpg"
 draft: false
 review_required: false
 date: 2016-09-12

@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/unsolicited-advice-to-freshmen-starting-high-school-or-if-i-had-a-time-machine.jpg"
+cover: "/media/old-images/unsolicited-advice-to-freshmen-starting-high-school-or-if-i-had-a-time-machine.jpg"
 draft: false
 review_required: false
 date: 2016-09-07

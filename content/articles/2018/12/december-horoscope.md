@@ -4,7 +4,7 @@ authors: ["VICTORIA DOBSON"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/december-horoscope-image1.jpg"
+cover: "/media/old-images/december-horoscope-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-18
@@ -58,6 +58,6 @@ Strong and positive energies are coming your way, if you put your mind to it you
 PISCES  
 Your worries have been overwhelming you this month, but you can finally take a break from their stronghold on you. The future will be kinder to you than the past, but you still hold the power to make it even better. Use your powerful mind to make your dreams come to fruition.
 
-![](/media/december-horoscope-image1.jpg)
+![](/media/old-images/december-horoscope-image1.jpg)
 
 *Photo credit: A. Weatherwax*

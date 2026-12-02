@@ -4,13 +4,13 @@ authors: ["Lily Franks"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-bus-garage-set-for-completion-in-june-image1.png"
+cover: "/media/old-images/ths-bus-garage-set-for-completion-in-june-image1.png"
 draft: false
 review_required: false
 date: 2022-11-29
 ---
 
-![](/media/ths-bus-garage-set-for-completion-in-june-image1.png)
+![](/media/old-images/ths-bus-garage-set-for-completion-in-june-image1.png)
 
 There’s an eye-catching new development at the foot of the Talawanda High School grounds. Upon returning to school in August, students most likely took notice to the large, fenced off piece of land that can be seen out the left window on their morning drives to school. The recent project in question is a new bus garage under construction; an endeavor that raises the question: why?
 

@@ -4,7 +4,7 @@ authors: ["laureltilton"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/wear-and-tear-the-progressive-decay-of-schools.jpg"
+cover: "/media/old-images/wear-and-tear-the-progressive-decay-of-schools.jpg"
 draft: false
 review_required: false
 date: 2014-03-28

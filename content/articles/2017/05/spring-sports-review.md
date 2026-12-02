@@ -4,7 +4,7 @@ authors: ["Austin Howard"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/spring-sports-preview-archive.jpg"
+cover: "/media/old-images/spring-sports-preview-archive.jpg"
 draft: false
 review_required: false
 date: 2017-05-12

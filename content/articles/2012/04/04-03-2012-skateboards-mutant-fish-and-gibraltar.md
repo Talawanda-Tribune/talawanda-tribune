@@ -2,7 +2,7 @@
 title: 04/03/2012 – Skateboards, Mutant Fish, and Gibraltar
 authors:
   - Joseph L.A. Hall
-cover: /media/noImage.png
+cover: /media/old-images/noImage.png
 draft: false
 date: 2012-04-05
 ---

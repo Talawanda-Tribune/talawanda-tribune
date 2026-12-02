@@ -4,7 +4,7 @@ authors: ["Caleb Cooper", "Ian Sayres"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-big-sean-s-dark-sky-paradise-image1.jpg"
+cover: "/media/old-images/review-big-sean-s-dark-sky-paradise-image1.jpg"
 draft: false
 review_required: false
 date: 2015-02-26
@@ -12,7 +12,7 @@ date: 2015-02-26
 
 - 
 
-![](/media/review-big-sean-s-dark-sky-paradise-image1.jpg)**After his second sub par studio album *Hall Of Fame,* it appeared that we had seen exactly what Big Sean was destined to be: another young artist who feasts off of radio singles and gimicky hooks…it couldn’t be so.**
+![](/media/old-images/review-big-sean-s-dark-sky-paradise-image1.jpg)**After his second sub par studio album *Hall Of Fame,* it appeared that we had seen exactly what Big Sean was destined to be: another young artist who feasts off of radio singles and gimicky hooks…it couldn’t be so.**
 
 **Kanye West obviously saw something in his new apprentice. And, after listening to the deluxe version of Sean’s third studio album *Dark Sky Paradise* (executively produced by Mr. West himself), I too see something in the young, self-proclaimed “Don.”**
 

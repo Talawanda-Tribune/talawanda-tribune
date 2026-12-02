@@ -4,7 +4,7 @@ authors: ["Nik Craig"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ten-things-to-expect-at-the-end-of-the-election.jpg"
+cover: "/media/old-images/ten-things-to-expect-at-the-end-of-the-election.jpg"
 draft: false
 review_required: false
 date: 2016-11-07

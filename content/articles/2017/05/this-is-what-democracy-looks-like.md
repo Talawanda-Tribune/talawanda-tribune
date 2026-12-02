@@ -4,7 +4,7 @@ authors: ["ELLA COPE"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/this-is-what-democracy-looks-like-image1.png"
+cover: "/media/old-images/this-is-what-democracy-looks-like-image1.png"
 draft: false
 review_required: false
 date: 2017-05-12
@@ -12,7 +12,7 @@ date: 2017-05-12
 
 On January 21st, 2017 the world witnessed something truly historic–the largest protest in United States history.
 
-![](/media/this-is-what-democracy-looks-like-image1.png)
+![](/media/old-images/this-is-what-democracy-looks-like-image1.png)
 
 An estimated 4.2 million people across the US marched in harmony with the Women’s March on Washington; sister marches took place in over 500 cities and drew–political scientists claim–1 out of every 100 Americans to march in support of women’s rights. If these statistics aren’t impressive enough, there were also marches on all 7 continents–yes, even *Antarctica*! This global phenomenon was intended to not only shine a spotlight on women’s issues, but to resist certain administrations that threaten to roll back hard-won policies of the past that still protect women today.
 

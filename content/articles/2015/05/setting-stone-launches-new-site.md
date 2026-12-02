@@ -2,13 +2,13 @@
 title: Setting Stone Launches New Site
 authors:
   - Staff
-cover: /media/setting-stone-launches-new-site-image2.png
+cover: /media/old-images/setting-stone-launches-new-site-image2.png
 draft: false
 date: 2015-05-29
 ---
-![](/media/setting-stone-launches-new-site-image2.png)
+![](/media/old-images/setting-stone-launches-new-site-image2.png)
 
-![](/media/setting-stone-launches-new-site-image1.png)*Setting Stone Liberal Arts Magazine* has launched a new website to feature student writing and artwork, as well as images from their popular Coffee House event.
+![](/media/old-images/setting-stone-launches-new-site-image1.png)*Setting Stone Liberal Arts Magazine* has launched a new website to feature student writing and artwork, as well as images from their popular Coffee House event.
 
 While the site is in its infancy, Setting Stone advisor Clare Squance said the group hopes it will bring more attention to the magazine and student work. “Setting Stone has always been about publishing the best, original student work,” she said. “This site just offers another platform for that work to be seen.”
 

@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["The Lemon"]
 tags: ["Santa Claus"]
-cover: "/media/the-tea-on-santa-c.jpg"
+cover: "/media/old-images/the-tea-on-santa-c.jpg"
 draft: false
 review_required: false
 date: 2019-12-17

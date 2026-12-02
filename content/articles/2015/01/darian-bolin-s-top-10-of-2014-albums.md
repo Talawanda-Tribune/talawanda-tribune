@@ -4,13 +4,13 @@ authors: ["Darian Bolin"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/darian-bolin-s-top-10-of-2014-albums-image1.jpg"
+cover: "/media/old-images/darian-bolin-s-top-10-of-2014-albums-image1.jpg"
 draft: false
 review_required: false
 date: 2015-01-30
 ---
 
-![](/media/darian-bolin-s-top-10-of-2014-albums-image1.jpg)2014 was an interesting year for music. Weezer and Weird Al made grand comebacks, Taylor Swift became the only platinum-selling album of the year, classic albums like *Funeral* by Arcade Fire and Weezer’s Blue Album turned ten years old and twenty years old, respectively, and The Wrens announced that they **finally** finished their 12-years-in-the-making 4th album. To commemorate this interesting year, here is a list of the top 10 albums of 2014.
+![](/media/old-images/darian-bolin-s-top-10-of-2014-albums-image1.jpg)2014 was an interesting year for music. Weezer and Weird Al made grand comebacks, Taylor Swift became the only platinum-selling album of the year, classic albums like *Funeral* by Arcade Fire and Weezer’s Blue Album turned ten years old and twenty years old, respectively, and The Wrens announced that they **finally** finished their 12-years-in-the-making 4th album. To commemorate this interesting year, here is a list of the top 10 albums of 2014.
 
 \*\*Please note that this list is all opinion, and, as such, is subjective\*\*
 

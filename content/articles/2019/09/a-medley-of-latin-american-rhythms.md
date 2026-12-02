@@ -4,7 +4,7 @@ authors: ["K. Fears"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/a-medley-of-latin-american-rhythms-image5.jpg"
+cover: "/media/a-medley-of-latin-american-rhythms/001-a-medley-of-latin-american-rhythms-image5.jpg"
 draft: false
 review_required: false
 date: 2019-09-13
@@ -28,14 +28,4 @@ Sponsored by the Center for American and World Cultures, Global Initiatives with
 
 *Photos below by K. Fears*
 
-> ![](/media/a-medley-of-latin-american-rhythms-image5.jpg)
->
-> ![](/media/a-medley-of-latin-american-rhythms-image1.jpg)
->
-> ![](/media/a-medley-of-latin-american-rhythms-image4.jpg)
->
-> ![](/media/a-medley-of-latin-american-rhythms-image6.jpg)
->
-> ![](/media/a-medley-of-latin-american-rhythms-image2.jpg)
->
-> ![](/media/a-medley-of-latin-american-rhythms-image3.jpg)
+{{< photostory src=/media/a-medley-of-latin-american-rhythms/ >}}

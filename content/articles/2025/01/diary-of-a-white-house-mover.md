@@ -4,12 +4,12 @@ authors: ["The Lemon"]
 nickname: ""
 categories: ["The Lemon", "Opinion"]
 tags: []
-cover: "/media/diary-of-a-white-house-mover-image1.png"
+cover: "/media/old-images/diary-of-a-white-house-mover-image1.png"
 draft: false
 date: 2025-01-20
 ---
 
-![](/media/diary-of-a-white-house-mover-image1.png)
+![](/media/old-images/diary-of-a-white-house-mover-image1.png)
 
 
 **MOVING IN**

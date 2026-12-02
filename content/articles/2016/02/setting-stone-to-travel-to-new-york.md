@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/setting-stone-to-travel-to-new-york-image1.jpg"
+cover: "/media/old-images/setting-stone-to-travel-to-new-york-image1.jpg"
 draft: false
 review_required: false
 date: 2016-02-23
 ---
 
-- ![](/media/setting-stone-to-travel-to-new-york-image1.jpg)
+- ![](/media/old-images/setting-stone-to-travel-to-new-york-image1.jpg)
 
 This March, members of Setting Stone, THS’s literary and creative arts club, will take a four-day trip to New York City to attend the Columbia Scholastic Press Association’s 92nd Annual Scholastic Convention.
 

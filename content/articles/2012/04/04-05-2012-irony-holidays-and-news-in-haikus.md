@@ -2,7 +2,7 @@
 title: 04/05/2012 – Irony, Holidays, and News in Haikus
 authors:
   - Joseph L.A. Hall
-cover: /media/noImage.png
+cover: /media/old-images/noImage.png
 draft: false
 date: 2012-04-05
 ---

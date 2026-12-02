@@ -4,13 +4,13 @@ authors: ["Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/late-to-the-party-memento-image1.png"
+cover: "/media/old-images/late-to-the-party-memento-image1.png"
 draft: false
 review_required: false
 date: 2024-04-18
 ---
 
-![](/media/late-to-the-party-memento-image1.png)
+![](/media/old-images/late-to-the-party-memento-image1.png)
 
 You know everything he knows, and you see everything he sees. I give Memento a 10/10. One of my favorite movies of all time. The movie is incredibly satisfying to watch and people still argue about what the ending means.
 

@@ -4,13 +4,13 @@ authors: ["Muhammed Khan", "Will Salzarulo"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/seven-ways-to-turn-down-a-hoco-proposal-image1.jpg"
+cover: "/media/old-images/seven-ways-to-turn-down-a-hoco-proposal-image1.jpg"
 draft: false
 review_required: false
 date: 2022-09-13
 ---
 
-![](/media/seven-ways-to-turn-down-a-hoco-proposal-image1.jpg)
+![](/media/old-images/seven-ways-to-turn-down-a-hoco-proposal-image1.jpg)
 
 1.  Take their HoCo Proposal sign and walk up to it, rip it in half, then stomp up and down on it while yelling “Ew! Gross! No!”
 

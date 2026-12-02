@@ -4,7 +4,7 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/alabama-shakes-in-indianapolis-image1.jpg"
+cover: "/media/alabama-shakes-in-indianapolis/alabama-shakes-in-indianapolis-image1.jpg"
 draft: false
 review_required: false
 date: 2015-06-03

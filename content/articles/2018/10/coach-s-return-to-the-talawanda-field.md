@@ -4,7 +4,7 @@ authors: ["HILEY KRESSE"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/coachs-return-to-the-talawanda-field.jpg"
+cover: "/media/old-images/coachs-return-to-the-talawanda-field.jpg"
 draft: false
 review_required: false
 date: 2018-10-07

@@ -4,7 +4,7 @@ authors: ["Cameron Gieske"]
 nickname: "Cameron “Never Rejected” Gieske"
 categories: ["Homecoming"]
 tags: ["Homecoming", "Proposals", "Rejection"]
-cover: "/media/how-to-handle-hoco-proposal-rejection-image1.jpg"
+cover: "/media/old-images/how-to-handle-hoco-proposal-rejection-image1.jpg"
 draft: false
 date: 2024-09-16
 ---
@@ -23,6 +23,6 @@ date: 2024-09-16
 
 7.  Realize that in 5 years none of this will matter because everyone around you will forget about high school entirely.
 
-![](/media/how-to-handle-hoco-proposal-rejection-image1.jpg)
+![](/media/old-images/how-to-handle-hoco-proposal-rejection-image1.jpg)
 
 Photo of Tribune co-editor Thomas Harper taken by co-editor Lauren Dysert after co-editor Thomas Harper’s Homecoming proposal was rejected by co-editor Lauren Dysert.

@@ -4,13 +4,13 @@ authors: ["Lauren Flum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/miami-holds-human-rights-and-social-justice-program-image2.jpg"
+cover: "/media/old-images/miami-holds-human-rights-and-social-justice-program-image2.jpg"
 draft: false
 review_required: false
 date: 2013-11-22
 ---
 
-![](/media/miami-holds-human-rights-and-social-justice-program-image2.jpg)
+![](/media/old-images/miami-holds-human-rights-and-social-justice-program-image2.jpg)
 
 On the week of November 18-21, Miami University held their 10th annual Human Rights and Social Justice program.
 
@@ -22,4 +22,4 @@ Talawanda Junior Chandler Metcalf attended the program to present her charity, S
 
 “Even though it was a pretty small event, I feel as though I had the great opportunity to spread my message to a more diverse audience,” said Metcalf, “It was a good experience and I got a lot of support from it.”
 
-Other booths that were there included, “Threads of Hope”, a relief fund for women and children in the Philippines, and “Empowering Women”, a group at Miami focused on informing local women about worldwide issues.![](/media/miami-holds-human-rights-and-social-justice-program-image1.jpg)
+Other booths that were there included, “Threads of Hope”, a relief fund for women and children in the Philippines, and “Empowering Women”, a group at Miami focused on informing local women about worldwide issues.![](/media/old-images/miami-holds-human-rights-and-social-justice-program-image1.jpg)

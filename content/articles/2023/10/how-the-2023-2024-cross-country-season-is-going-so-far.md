@@ -4,7 +4,7 @@ authors: ["Sadie Abbitt"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/how-the-2023-2024-cross-country-season-is-going-so-far-image1.jpg"
+cover: "/media/old-images/how-the-2023-2024-cross-country-season-is-going-so-far-image1.jpg"
 draft: false
 review_required: false
 date: 2023-10-13
@@ -28,6 +28,6 @@ There are still multiple more meets left to go this season — but so far — it
 
 Overall, the season has been going great with many personal bests and the team demonstrates a strong connection with each other and their commitment to their sport. Coming up, the team will be competing in the SWOC championship at Talawanda High School on October 14. Following this race, the top 7 runners from each team will compete at Voice of America for the District meet on October 21st. The team is looking forward to seeing more accomplishments in the last couple weeks of the season!
 
-![](/media/how-the-2023-2024-cross-country-season-is-going-so-far-image1.jpg)
+![](/media/old-images/how-the-2023-2024-cross-country-season-is-going-so-far-image1.jpg)
 
 *Photo from Brave Invitational, Saturday Oct. 7, 2023 Talawanda Athletics*

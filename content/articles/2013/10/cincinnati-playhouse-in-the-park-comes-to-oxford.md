@@ -4,13 +4,13 @@ authors: ["Amber Young"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/cincinnati-playhouse-in-the-park-comes-to-oxford-image1.jpg"
+cover: "/media/old-images/cincinnati-playhouse-in-the-park-comes-to-oxford-image1.jpg"
 draft: false
 review_required: false
 date: 2013-10-18
 ---
 
-![](/media/cincinnati-playhouse-in-the-park-comes-to-oxford-image1.jpg)
+![](/media/old-images/cincinnati-playhouse-in-the-park-comes-to-oxford-image1.jpg)
 
 The cast of “Fake Flowers Don’t Die.”  
 Image from Cincinnati Playhouse in the Park website.

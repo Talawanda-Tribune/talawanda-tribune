@@ -4,7 +4,7 @@ authors: ["RITA ARMITAGE"]
 nickname: ""
 categories: ["National & Global", "News"]
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: false
 date: 2018-11-27

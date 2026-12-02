@@ -4,13 +4,13 @@ authors: ["Morgan McQueen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image4.jpg"
+cover: "/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image4.jpg"
 draft: false
 review_required: false
 date: 2014-06-04
 ---
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image4.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image4.jpg)
 
 It’s the constant struggle in the life of your average high school student: deciding what to wear. It can be stressful trying to balance edgy new fashion with practicality and comfort. But don’t fear! Here, the Tribune has compiled all the latest in spring and summer fashion.
 
@@ -98,50 +98,50 @@ Perfect for giving off that summer-y, recently vacationed vibe, tropical print e
 
 Similar to the art inspired trend, tropical prints look amazing on any type of clothing, from crop tops to flip flops. But here’s where the differences end: tropical print can be worn on multiple articles of clothing at the same time. Yes, that’s the truth. Provided the prints are in the same color family, mixing and matching the same print has never looked so good. (Oh, actually, that’s just you)
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image12.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image12.jpg)
 
 Sylvia’s printed pants and clashing colors make for the perfect cool-girl summer outfit.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image9.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image9.jpg)
 
 Sylvia pairs the basic crop top with a tropical jungle print skirt for a perfect summer style.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image2.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image2.jpg)
 
 Sylvia’s striped crop top and faded jeans give endless outfit opportunities.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image10.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image10.jpg)
 
 The chunky sandals give the right amount of interest to the outfit to make it summer chic.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image11.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image11.jpg)
 
 Lauren has the perfect balance of wild edge and classic pieces with shortalls and a striped crop top.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image8.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image8.jpg)
 
 This pared down outfit allows subtly chic details to come through the leather texture of the shorts.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image1.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image1.jpg)
 
 Lauren pairs high-waisted shorts and a casual crop top for a look that’s laid back and cute.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image6.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image6.jpg)
 
 The tribal print and brown fringe create an adventurously chic style.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image13.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image13.jpg)
 
 Lauren shows off three of the season’s most popular trends- high-waisted shorts, a crop top, and fringe.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image3.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image3.jpg)
 
 Morgan uses basic colors in one of the endless variations of the crop top and skirt style.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image5.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image5.jpg)
 
 Polka dots and a black pencil skirt perfectly couple with red accessories in Morgan’s outfit.
 
-![](/media/wtwtbtf-what-to-wear-to-be-totally-fashionable-image7.jpg)
+![](/media/old-images/wtwtbtf-what-to-wear-to-be-totally-fashionable-image7.jpg)
 
 Morgan goes for the laid back look of a backwards hat and a denim crop top.

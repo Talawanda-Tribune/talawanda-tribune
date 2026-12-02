@@ -4,7 +4,7 @@ authors: ["HILEY KRESSE"]
 nickname: ""
 categories: ["Lifestyle"]
 tags: []
-cover: "/media/more-tattoos-at-talawanda-image1.jpg"
+cover: "/media/old-images/more-tattoos-at-talawanda-image1.jpg"
 draft: false
 review_required: false
 date: 2018-12-26
@@ -14,7 +14,7 @@ OXFORD — If you look closely around the halls of Talawanda, you will see many 
 
 Sophomore, Alexis H. got her first tattoo, a colon cancer ribbon, in seventh grade. She got it to remember her great grandma, who died of cancer. “Whenever I think about my great grandma, it’s good for me to know that she knows that I did something for her.”
 
-![](/media/more-tattoos-at-talawanda-image1.jpg)
+![](/media/old-images/more-tattoos-at-talawanda-image1.jpg)
 
 Freshman English teacher, Heather Cole, has a series of tattoos dedicated to her family. She has a hummingbird for her grandma, an anchor for her grandpa, dog paws for her dogs, and a collection of stars that represent different family members like her son and husband. The anchor tattoo was one of her most recent ones, and she got it about a year and a half ago.
 

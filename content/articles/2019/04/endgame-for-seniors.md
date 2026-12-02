@@ -4,7 +4,7 @@ authors: ["ALYSSA SMITH"]
 nickname: ""
 categories: ["News", "School"]
 tags: []
-cover: "/media/endgame-for-seniors-image3.jpg"
+cover: "/media/old-images/endgame-for-seniors-image3.jpg"
 draft: false
 review_required: false
 date: 2019-04-18
@@ -37,14 +37,14 @@ Well Seniors…it was a pleasure. A pleasure to learn with you, laugh with you, 
 
 **Welcome to the Endgame.**
 
-![](/media/endgame-for-seniors-image3.jpg)**  **
+![](/media/old-images/endgame-for-seniors-image3.jpg)**  **
 *Emmi Marks and Maddie Hubber giving big smiles about Spring Break.*
 
-![](/media/endgame-for-seniors-image2.jpg)*  
+![](/media/old-images/endgame-for-seniors-image2.jpg)*\
 Rory Adrian, Stevie Walczy and Olivia Baker ready to work hard before Spring Break.*
 
-![](/media/endgame-for-seniors-image4.jpg)*  
+![](/media/old-images/endgame-for-seniors-image4.jpg)*\
 Connor Woodin working so hard he couldn’t give a smile as bright as Maya Meade’s.*
 
-![](/media/endgame-for-seniors-image1.jpg)*  
+![](/media/old-images/endgame-for-seniors-image1.jpg)*\
 Alyssa Smith and Emma Steigerwald being cute AP Lit buddies.*

@@ -4,13 +4,13 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/review-chvrches-every-open-eye-image1.jpg"
+cover: "/media/old-images/review-chvrches-every-open-eye-image1.jpg"
 draft: false
 review_required: false
 date: 2015-09-25
 ---
 
-![](/media/review-chvrches-every-open-eye-image1.jpg)
+![](/media/old-images/review-chvrches-every-open-eye-image1.jpg)
 
 Cover art for *Every Open Eye*
 

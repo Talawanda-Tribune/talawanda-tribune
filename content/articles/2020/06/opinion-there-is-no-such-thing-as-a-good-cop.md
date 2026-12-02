@@ -4,7 +4,7 @@ authors: ["JEAN R. PATEMAN"]
 nickname: ""
 categories: ["Opinion"]
 tags: ["Opinion", "Police"]
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: true
 date: 2020-06-18

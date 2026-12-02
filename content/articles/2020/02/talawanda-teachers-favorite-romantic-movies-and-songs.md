@@ -4,7 +4,7 @@ authors: ["Rita Barclay-Hart", "Carly Goodman"]
 nickname: ""
 categories: ["Arts and Entertainment"]
 tags: []
-cover: "/media/talawanda-teachers-favorite-romantic-movies-and-songs.jpg"
+cover: "/media/old-images/talawanda-teachers-favorite-romantic-movies-and-songs.jpg"
 draft: false
 review_required: false
 date: 2020-02-18

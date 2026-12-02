@@ -4,7 +4,7 @@ authors: ["VICKIE STURGILL"]
 nickname: ""
 categories: ["Local", "News"]
 tags: []
-cover: "/media/drug-addiction-in-ohio-image1.jpg"
+cover: "/media/old-images/drug-addiction-in-ohio-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-28
@@ -16,7 +16,7 @@ Heroin is sometimes mixed with fentanyl, a synthetic and short-acting opioid ana
 
 Overdoses have increased dramatically since 1999 to 2017 with opioids being one of the main causes of overdoses.
 
-![](/media/drug-addiction-in-ohio-image1.jpg)
+![](/media/old-images/drug-addiction-in-ohio-image1.jpg)
 
 **Graph Source: CDC Wonder**
 

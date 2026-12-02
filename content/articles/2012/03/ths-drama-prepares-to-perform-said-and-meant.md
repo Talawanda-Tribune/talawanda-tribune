@@ -4,15 +4,15 @@ authors: ["maggiecollins"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/ths-drama-prepares-to-perform-said-and-meant-image2.jpg"
+cover: "/media/old-images/ths-drama-prepares-to-perform-said-and-meant-image2.jpg"
 draft: false
 review_required: false
 date: 2012-03-30
 ---
 
-![](/media/ths-drama-prepares-to-perform-said-and-meant-image2.jpg)
+![](/media/old-images/ths-drama-prepares-to-perform-said-and-meant-image2.jpg)
 
-- ![](/media/ths-drama-prepares-to-perform-said-and-meant-image1.jpg)
+- ![](/media/old-images/ths-drama-prepares-to-perform-said-and-meant-image1.jpg)
 
 THS’s spring Drama production has caused a lot of buzz due to the content in the risky choice for the Spring play.
 

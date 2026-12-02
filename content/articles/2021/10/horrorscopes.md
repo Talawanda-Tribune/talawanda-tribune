@@ -7,7 +7,7 @@ nickname:
   - Logan “Not-an-Astrologist” Murray
 categories: []
 tags: []
-cover: /media/noImage.png
+cover: /media/old-images/noImage.png
 draft: false
 date: 2021-10-05
 ---

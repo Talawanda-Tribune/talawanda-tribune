@@ -4,7 +4,7 @@ authors: ["Liv Mcgownd"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/tribune-tries-it-starbucks-in-the-fall-image2.png"
+cover: "/media/old-images/tribune-tries-it-starbucks-in-the-fall-image2.png"
 draft: false
 review_required: false
 date: 2023-10-31
@@ -64,4 +64,4 @@ Honorable quotes while eating:
 
 Overall, Tribune members’ favorite drink was the Iced Pumpkin Cream Chai tea and their favorite food was the Pumpkin Cream Cheese Muffin. Spice up your fall season by trying this with your friends!
 
-![](/media/tribune-tries-it-starbucks-in-the-fall-image2.png)
+![](/media/old-images/tribune-tries-it-starbucks-in-the-fall-image2.png)

@@ -4,13 +4,13 @@ authors: ["Sylvia de Boer"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/9-hours-nightly-high-school-students-still-sleep-deprived-image2.jpg"
+cover: "/media/old-images/9-hours-nightly-high-school-students-still-sleep-deprived-image2.jpg"
 draft: false
 review_required: false
 date: 2014-02-26
 ---
 
-![](/media/9-hours-nightly-high-school-students-still-sleep-deprived-image2.jpg)
+![](/media/old-images/9-hours-nightly-high-school-students-still-sleep-deprived-image2.jpg)
 
 You know it when it happens. Your brain consumes way too much time wrestling listlessly with simple tasks. Your eyes threaten to drop shut with every lull in a conversation. You become irritable and you don’t enjoy life as much as you should. If you haven’t already guessed, it’s a condition extraordinarily common in young people – sleep deprivation.
 
@@ -18,7 +18,7 @@ In 2010, the Center for Disease Control and Prevention surveyed 12,000 U.S. high
 
 The reasons for this lack of sleep are heavily debated. Articles in the New York Times and on kidshealth.org blamed social events and virtual conversations with friends late into the night as the cause. However, Amy Macechko, Health and Wellness Coordinator at Talawanda High School, identified a wider variety of sources for the problem.
 
-![](/media/9-hours-nightly-high-school-students-still-sleep-deprived-image1.jpg)
+![](/media/old-images/9-hours-nightly-high-school-students-still-sleep-deprived-image1.jpg)
 
 “Students are involved in so many activities after school, including sports, work, and clubs, that it is tough to squeeze everything in at night and still make it to bed on time,” she said. “Students have to balance time with family, friends and homework in the evenings as well. I hear from students that time management is something that is truly a struggle at times.”
 

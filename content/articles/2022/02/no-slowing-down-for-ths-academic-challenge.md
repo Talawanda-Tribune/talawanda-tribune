@@ -4,7 +4,7 @@ authors: ["Luke West Poley"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/noImage.png"
+cover: "/media/old-images/noImage.png"
 draft: false
 review_required: false
 date: 2022-02-16

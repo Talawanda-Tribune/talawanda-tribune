@@ -4,13 +4,13 @@ authors: ["Hiley Kresse"]
 nickname: ""
 categories: ["Arts and Entertainment", "Musical Arts"]
 tags: ["best albums 2020", "Music"]
-cover: "/media/top-10-albums-of-2020-image1.jpg"
+cover: "/media/old-images/top-10-albums-of-2020-image1.jpg"
 draft: false
 review_required: false
 date: 2021-01-12
 ---
 
-![](/media/top-10-albums-of-2020-image1.jpg)
+![](/media/old-images/top-10-albums-of-2020-image1.jpg)
 
 By Hiley Kresse
 

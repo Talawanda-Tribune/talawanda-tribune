@@ -4,7 +4,7 @@ authors: ["STAFF"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/no-hoco-bro.jpg"
+cover: "/media/old-images/no-hoco-bro.jpg"
 draft: false
 review_required: false
 date: 2018-09-06

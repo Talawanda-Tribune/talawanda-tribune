@@ -4,12 +4,12 @@ authors: ["Staff"]
 nickname: ""
 categories: ["Tribune Tries It"]
 tags: ["Fall", "Local"]
-cover: "/media/tribune-tries-it-fall-treats-image2.jpg"
+cover: "/media/old-images/tribune-tries-it-fall-treats-image2.jpg"
 draft: false
 date: 2024-09-09
 ---
 
-![](/media/tribune-tries-it-fall-treats-image2.jpg)
+![](/media/old-images/tribune-tries-it-fall-treats-image2.jpg)
 
 Oxford, OH–With autumn only weeks away, fall-themed treats have hit the grocery store shelves. Tribune tried and rated four seasonal goodies: Kroger caramel apple donuts, Brach’s Autumn Mix, M&M’s Milk Chocolate Pumpkin Pie, and Pumpkin Spice Cookies with White Chocolate Chips from Tate’s Bake Shop.
 
@@ -25,4 +25,4 @@ Interestingly, the fall treat we thought was least worth it was the Pumpkin Pie 
 
 So next time you’re at the Oxford Kroger and in the mood for a sweet fall treat, Tribune recommends you grab the Caramel Apple Donuts. Not only are there six in a box making each donut less than .50¢ each, but most of us also gave them 4 or 5 leaves for fall aesthetic.
 
-![](/media/tribune-tries-it-fall-treats-image1.png)
+![](/media/old-images/tribune-tries-it-fall-treats-image1.png)

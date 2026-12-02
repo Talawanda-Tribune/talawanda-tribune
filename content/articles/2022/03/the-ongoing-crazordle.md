@@ -4,13 +4,13 @@ authors: ["Morgan Sly"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/the-ongoing-crazordle-image1.png"
+cover: "/media/old-images/the-ongoing-crazordle-image1.png"
 draft: false
 review_required: false
 date: 2022-03-01
 ---
 
-![](/media/the-ongoing-crazordle-image1.png)
+![](/media/old-images/the-ongoing-crazordle-image1.png)
 
 If you haven’t been living under a rock for the past month and a half, you’ve heard of the ever-popular word game and a new way of life for many: [Wordle](https://www.nytimes.com/games/wordle/index.html). Whether you’re the purist who strongly disagrees with the font change with the new ownership (Times New Roman is basic) or the one just along for the ride, Wordle has grabbed your attention and isn’t letting go.
 

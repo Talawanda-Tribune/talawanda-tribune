@@ -4,7 +4,7 @@ authors: ["K.E. FISHER"]
 nickname: ""
 categories: ["Foodie", "Tribune Tries It"]
 tags: []
-cover: "/media/tribune-tries-it-veganism-image1.jpg"
+cover: "/media/old-images/tribune-tries-it-veganism-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-30
@@ -36,7 +36,7 @@ If any of this information has intrigued you, or if you’re just interested in 
 
 **High-Key Great Vegan Brownies** (via Chocolate Covered Katie)
 
-![](/media/tribune-tries-it-veganism-image1.jpg)
+![](/media/old-images/tribune-tries-it-veganism-image1.jpg)
 
 - 1 cup + 2 tbsp milk of choice
 
@@ -66,7 +66,7 @@ Whisk together the first three ingredients, then set aside. If using flax, whisk
 
 **Oven-Fry Potatoes**
 
-![](/media/tribune-tries-it-veganism-image2.jpg)
+![](/media/old-images/tribune-tries-it-veganism-image2.jpg)
 
 - 3-4 medium potatoes (of any variety)
 
@@ -86,7 +86,7 @@ Preheat oven to 420 degrees F. Place tin foil over a baking sheet (ideally one w
 
 **Waxy’s One Pot Spicy Vegan Chili**
 
-![](/media/tribune-tries-it-veganism-image3.jpg)
+![](/media/old-images/tribune-tries-it-veganism-image3.jpg)
 
 - 1 can black beans (do not drain)
 
@@ -136,4 +136,4 @@ You can also cook the whole shebang in a slow cooker. Soften veg in skillet firs
 
 **Side Note: OREOS ARE VEGAN!!!!!**
 
-![](/media/tribune-tries-it-veganism-image4.jpg)
+![](/media/old-images/tribune-tries-it-veganism-image4.jpg)

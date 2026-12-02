@@ -4,7 +4,7 @@ authors: ["Cassidy Edwards", "Max Hannum"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/love-and-honor-for-all-miami-university-marches-against-white-supremacy-image1.jpg"
+cover: "/media/old-images/love-and-honor-for-all-miami-university-marches-against-white-supremacy-image1.jpg"
 draft: false
 review_required: false
 date: 2017-09-08
@@ -16,6 +16,6 @@ On August 30, 2017 a recorded 288 students gathered in Central Quad at an event 
 
 Many of the groups who spoke were social justice groups affiliated with the University of Cincinnati and Miami University, and a conversation came up about whether Talawanda would benefit from a group like that. “I feel like there would certainly be controversy within the school and between students but I do feel like it would have an impact for the better. Students tend to follow their parents mindset and beliefs so once they see real problems that are currently happening in the U.S today, even though they may not admit that their views have changed, I do feel like they see things a little differently and for the better,” said a Talawanda Senior on the subject. This brings back the importance of events like this, and hopefully by bringing attention to issues we’re facing as a community a seed will be planted and people will start to see that change is crucial.
 
-![](/media/love-and-honor-for-all-miami-university-marches-against-white-supremacy-image1.jpg)
+![](/media/old-images/love-and-honor-for-all-miami-university-marches-against-white-supremacy-image1.jpg)
 
 Rally attendees beginning their march across town.

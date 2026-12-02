@@ -4,15 +4,15 @@ authors: ["m. aerni"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/musicnow-2012-image1.jpg"
+cover: "/media/old-images/musicnow-2012-image1.jpg"
 draft: false
 review_required: false
 date: 2012-03-31
 ---
 
-![](/media/musicnow-2012-image1.jpg)
+![](/media/old-images/musicnow-2012-image1.jpg)
 
-> ![](/media/musicnow-2012-image2.jpg)
+> ![](/media/old-images/musicnow-2012-image2.jpg)
 
 The MusicNOW contemporary music festival has been taking place in Cincinnati since 2006. In that time, renowned artists such as [Glenn Kotche](http://glennkotche.com/), [Andrew Bird](http://www.andrewbird.net/), and [Justin Vernon](http://boniver.org/) have showcased new material to small audiences of dedicated and interested fans.
 

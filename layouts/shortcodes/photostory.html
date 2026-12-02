@@ -3,7 +3,7 @@
 {{- if $src -}}
   {{- $page := .Page -}}
   <div class="photostory">
-    {{- range resources.Match (printf "%s/*" $src) -}}
+    {{- range sort (resources.Match (printf "%s/*" $src)) "Name" -}}
       {{- if or (strings.HasSuffix .Name ".jpg") (strings.HasSuffix .Name ".jpeg") (strings.HasSuffix .Name ".png") (strings.HasSuffix .Name ".webp") -}}
         {{- $page.RenderString (printf "![](%s)" .RelPermalink) -}}
       {{- end -}}

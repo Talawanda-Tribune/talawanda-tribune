@@ -4,13 +4,13 @@ authors: ["De’Asia Owens"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/root-yoga-opens-in-uptown-oxford-image1.jpg"
+cover: "/media/old-images/root-yoga-opens-in-uptown-oxford-image1.jpg"
 draft: false
 review_required: false
 date: 2015-10-02
 ---
 
-![](/media/root-yoga-opens-in-uptown-oxford-image1.jpg)
+![](/media/old-images/root-yoga-opens-in-uptown-oxford-image1.jpg)
 
 For Katie Noble, head instructor and manager of Oxford’s new Root Yoga studio, yoga is more than just a practice, it’s a way of living. “It’s been a wild journey, but I’m loving every minute of it,” she said
 

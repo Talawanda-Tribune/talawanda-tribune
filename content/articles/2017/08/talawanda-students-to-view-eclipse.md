@@ -4,7 +4,7 @@ authors: ["Charis Whalen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-students-to-view-eclipse.jpg"
+cover: "/media/old-images/talawanda-students-to-view-eclipse.jpg"
 draft: false
 review_required: false
 date: 2017-08-21

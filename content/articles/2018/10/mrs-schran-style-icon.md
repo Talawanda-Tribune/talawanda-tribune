@@ -4,7 +4,7 @@ authors: ["SARAH CLARKE"]
 nickname: ""
 categories: ["Fashion", "Lifestyle"]
 tags: ["Schran", "style icon"]
-cover: "/media/mrs-schran-style-icon-image1.jpg"
+cover: "/media/old-images/mrs-schran-style-icon-image1.jpg"
 draft: false
 review_required: false
 date: 2018-10-02
@@ -36,4 +36,4 @@ I had one final question. ¨If you could give one piece of fashion advice to any
 
 Heidi Schran might be the most kind, humble, and genuine style icon that I’ve ever encountered. Her unique style isn’t inspired by anything but nature and her own creativity. I was so glad she could teach me about such easy ways that I can help the environment when I’m shopping, and gave such great advice about being true to yourself.
 
-![](/media/mrs-schran-style-icon-image1.jpg)
+![](/media/old-images/mrs-schran-style-icon-image1.jpg)

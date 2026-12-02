@@ -4,7 +4,7 @@ authors: ["Sadie Abbitt"]
 nickname: ""
 categories: ["Sports", "Talawanda Braves"]
 tags: []
-cover: "/media/spring-sports-preview.jpg"
+cover: "/media/old-images/spring-sports-preview.jpg"
 draft: false
 date: 2025-03-09
 ---

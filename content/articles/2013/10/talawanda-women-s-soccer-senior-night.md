@@ -4,13 +4,13 @@ authors: ["Morgan McQueen"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/talawanda-women-s-soccer-senior-night-image1.jpg"
+cover: "/media/old-images/talawanda-women-s-soccer-senior-night-image1.jpg"
 draft: false
 review_required: false
 date: 2013-10-08
 ---
 
-![](/media/talawanda-women-s-soccer-senior-night-image1.jpg)
+![](/media/old-images/talawanda-women-s-soccer-senior-night-image1.jpg)
 
 On Tuesday, October 8th, the Talawanda High School Women’s Soccer Team will host their annual senior night game.
 

@@ -4,7 +4,7 @@ authors: ["Luke West Poley"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["Hockey"]
-cover: "/media/ths-ice-hockey-looks-to-build-on-best-year-in-recent-memory-image1.png"
+cover: "/media/old-images/ths-ice-hockey-looks-to-build-on-best-year-in-recent-memory-image1.png"
 draft: false
 review_required: false
 date: 2020-11-17
@@ -20,7 +20,7 @@ There is no lack of talent this year on the Brave squad, with all three of the t
 
 Perhaps what Sens is most excited about for the year is the amount of buy in his team has, embodied through an award given after each game this year. The player of the game belt is passed around the team by being delivered each game to a deserving player, who passes it on the following time. It has long been a favorite post game ritual for Sens and his teams. “I love it. It’s a fun tradition I’ve had on all the team’s I’ve coached.” After using a plastic WWE belt for years, the team finally invested in a custom one, just in time for perhaps their most promising year in a very long time. “The belt isn’t about who scores all the goals or makes all the saves, it makes players think about who did the little things right for a game and that’s what we’re all about.”
 
-![](/media/ths-ice-hockey-looks-to-build-on-best-year-in-recent-memory-image1.png)
+![](/media/old-images/ths-ice-hockey-looks-to-build-on-best-year-in-recent-memory-image1.png)
 
 *The “Belt” given out after each game. Photo Cred: Ben Shrider*
 

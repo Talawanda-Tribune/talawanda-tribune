@@ -4,7 +4,7 @@ authors: ["RZW"]
 nickname: ""
 categories: ["News"]
 tags: ["Swole Beetle"]
-cover: "/media/super-swole-beetle-can-survive-getting-run-over-by-car-image1.png"
+cover: "/media/old-images/super-swole-beetle-can-survive-getting-run-over-by-car-image1.png"
 draft: false
 review_required: false
 date: 2020-11-02
@@ -24,6 +24,6 @@ Sources:
 
 <https://www.sciencenews.org/article/diabolical-ironclad-beetle-exoskeleton-armor-impossible-squish>
 
-![](/media/super-swole-beetle-can-survive-getting-run-over-by-car-image1.png)
+![](/media/old-images/super-swole-beetle-can-survive-getting-run-over-by-car-image1.png)
 
 Image Source: <https://www.nature.com/articles/d41586-020-02840-1>

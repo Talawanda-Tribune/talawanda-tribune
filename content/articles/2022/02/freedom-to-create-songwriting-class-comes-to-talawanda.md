@@ -4,7 +4,7 @@ authors: ["Eliza Sullivan"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/freedom-to-create-songwriting-class-comes-to-talawanda-image1.jpg"
+cover: "/media/old-images/freedom-to-create-songwriting-class-comes-to-talawanda-image1.jpg"
 draft: false
 review_required: false
 date: 2022-02-16
@@ -54,4 +54,4 @@ Did you notice a new course on your scheduling sheet this year? The Topical Lite
 
 See your counselor to sign up for Aerni’s songwriting class if you haven’t already done so.
 
-![](/media/freedom-to-create-songwriting-class-comes-to-talawanda-image1.jpg)
+![](/media/old-images/freedom-to-create-songwriting-class-comes-to-talawanda-image1.jpg)

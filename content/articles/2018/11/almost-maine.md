@@ -4,13 +4,13 @@ authors: ["CAMRY W-N"]
 nickname: ""
 categories: ["Arts and Entertainment", "News", "School", "Theater"]
 tags: []
-cover: "/media/almost-maine-image1.jpg"
+cover: "/media/old-images/almost-maine-image1.jpg"
 draft: false
 review_required: false
 date: 2018-11-09
 ---
 
-![](/media/almost-maine-image1.jpg)
+![](/media/old-images/almost-maine-image1.jpg)
 
 OXFORD,OH– “ I’m very excited about directing this play since it’s my debut play it really means a lot to me,” said Cate Hudson, Director of Talawanda High School’s fall production of “Almost, Maine.”
 
@@ -22,4 +22,4 @@ Once you walk out onto the stage you’ll see strips of black platforms lined wi
 
 Tickets for the show are on sale now at all three lunches or you can also buy tickets from Ms. Hudson, a cast or crew member, or former drama director Mr. Steffen. Remember tickets are limited so you have to be quick to get your ticket, or you might miss your opportunity to watch a cool and exciting show!
 
-![](/media/almost-maine-image2.jpg)
+![](/media/old-images/almost-maine-image2.jpg)

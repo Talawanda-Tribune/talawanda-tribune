@@ -4,7 +4,7 @@ authors: ["chelseaashdown"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/history-of-setting-stone-image1.jpg"
+cover: "/media/old-images/history-of-setting-stone-image1.jpg"
 draft: false
 review_required: false
 date: 2014-06-04
@@ -14,7 +14,7 @@ What is Setting Stone? This student run group advised by Matt Aerni and Clare Sq
 
 Setting Stone originally began in 2001 when Brooks Vostal, a Creative Writing and English teacher at Talawanda High School, put in the time and energy to build the club and magazine. Vostal said he decided to create the club because there was no vehicle for students to share their work in the school community at that time. “I envisioned a place for writers to share their work among the school community,” he said.
 
-![](/media/history-of-setting-stone-image1.jpg)
+![](/media/old-images/history-of-setting-stone-image1.jpg)
 
 Matt Lykins, English teacher at THS, originally teamed up with Vostal to act out this vision. In 2002 Vostal passed the club on to Aerni, where he and Lykins worked together to keep the group moving.
 

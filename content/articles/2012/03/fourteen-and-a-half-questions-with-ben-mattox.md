@@ -4,7 +4,7 @@ authors: ["Joseph DeVaughn"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/fourteen-and-a-half-questions-with-ben-mattox-image1.jpg"
+cover: "/media/old-images/fourteen-and-a-half-questions-with-ben-mattox-image1.jpg"
 draft: false
 review_required: false
 date: 2012-03-26
@@ -12,7 +12,7 @@ date: 2012-03-26
 
 - 
 
-![](/media/fourteen-and-a-half-questions-with-ben-mattox-image1.jpg)
+![](/media/old-images/fourteen-and-a-half-questions-with-ben-mattox-image1.jpg)
 
 *Mr. Mattox has been teaching science at THS for 23 years, currently teaching both Botany and Biology. In addition to his love of poop talk and boobys (species S. dactylatra) Mattox is an excellent educator who really sets himself aside from other teachers. Recently, I had the opportunity to sit down with him and ask 14 and a half questions.*
 

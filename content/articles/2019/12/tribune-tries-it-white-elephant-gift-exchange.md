@@ -4,7 +4,7 @@ authors: ["waxy"]
 nickname: ""
 categories: ["Columns", "Tribune Tries It"]
 tags: ["Christmas", "White Elephant"]
-cover: "/media/tribune-tries-it-white-elephant-gift-exchange-image1.jpg"
+cover: "/media/old-images/tribune-tries-it-white-elephant-gift-exchange-image1.jpg"
 draft: false
 review_required: false
 date: 2019-12-18
@@ -24,7 +24,7 @@ There are also various themes that you and your friends/family can use. We at th
 
 ### 
 
-> ![](/media/tribune-tries-it-white-elephant-gift-exchange-image1.jpg)
+> ![](/media/old-images/tribune-tries-it-white-elephant-gift-exchange-image1.jpg)
 
 Other Ideas:
 

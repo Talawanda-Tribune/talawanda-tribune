@@ -4,7 +4,7 @@ authors: ["LOGAN MURRAY"]
 nickname: ""
 categories: []
 tags: []
-cover: "/media/six-ths-places-freshmen-should-know-about-image1.png"
+cover: "/media/old-images/six-ths-places-freshmen-should-know-about-image1.png"
 draft: false
 review_required: false
 date: 2021-09-21
@@ -18,7 +18,7 @@ With the school year getting into full swing, It’s important that our new addi
 
 3 The pool: One of the lesser known locations in the school, we actually have a pool on the roof of the PAC. In order to get up to it you have to get into the rafters, then there is a ladder that will bring you up to the roof.
 
-![](/media/six-ths-places-freshmen-should-know-about-image1.png)
+![](/media/old-images/six-ths-places-freshmen-should-know-about-image1.png)
 
 4 The gym: If you don’t already know where it is, the gym is located next to the cafeteria. It’s used for assemblies, some sports games, as well as the annual pie eating contest. When going into the gym it’s important to remember: YOU HAVE TO AVOID EVERY THIRD STEP.
 

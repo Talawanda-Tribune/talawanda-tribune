@@ -4,14 +4,14 @@ authors: ["Ian Sullivan"]
 nickname: "Ian \"No Gravy\" Sullivan"
 categories: []
 tags: ["Thanksgiving"]
-cover: "/media/top-3-conversation-topics-for-thanksgiving-dinner-image1.png"
+cover: "/media/old-images/top-3-conversation-topics-for-thanksgiving-dinner-image1.png"
 draft: false
 date: 2024-11-21
 ---
 
 *Who’d you vote for? Just kidding! I’m sure you’ve been at thanksgiving with your relatives and found yourself in an awkward conversation. Well this year that won’t happen. With our top 3 topics that won’t upset your uncle you won’t ever have to sit in silence while they senselessly ramble.*
 
-![](/media/top-3-conversation-topics-for-thanksgiving-dinner-image1.png)
+![](/media/old-images/top-3-conversation-topics-for-thanksgiving-dinner-image1.png)
 
 **No. 1:** **Do you know how heavy clouds are?**
 

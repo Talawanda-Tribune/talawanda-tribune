@@ -4,7 +4,7 @@ authors: ["Rita Barclay Hart"]
 nickname: ""
 categories: ["News", "School", "Sports"]
 tags: ["academic challenge"]
-cover: "/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image19.jpg"
+cover: "/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge/001-talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image19.jpg"
 draft: false
 review_required: false
 date: 2020-01-31
@@ -16,16 +16,4 @@ Photo Credit: Rita Armitage
 
 ### **Talawanda Academic Challenge 1.15.20**
 
-> ![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image19.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image5.jpg)
->
-> ![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image1.jpg)
->
-> ![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image14.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image4.jpg)
->
-> ![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image3.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image6.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image17.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image11.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image21.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image12.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image13.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image22.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image18.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image20.jpg)
-
-![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image15.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image2.jpg)
-
-![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image9.jpg)
-
-![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image7.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image8.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image10.jpg)![](/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge-image16.jpg)
+{{< photostory src=/media/talawanda-upsets-little-miami-to-lead-the-swoc-in-academic-challenge/ >}}
