@@ -4,8 +4,11 @@ title: Fall Sports Alert
 authors:
   - Ryan El Abbassi
 nickname: ""
-categories: []
-tags: []
+categories:
+  - Sports
+tags:
+  - Fall
+  - Football
 cover: /media/old-images/fall-sports-alert-image1.png
 draft: false
 date: 2026-10-05
