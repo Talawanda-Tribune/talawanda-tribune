@@ -252,6 +252,7 @@ jobs:
           slug_name=$(slugify "$base_name")
           [ -z "$slug_name" ] && slug_name="article-$(date +%s)-$RANDOM"
           FINAL_FILE="$(dirname "$docx_file")/$slug_name.md"
+          ARTICLE_ASSET_DIR="$HUGO_ASSET_DIR/$slug_name"
           if [ -e "$FINAL_FILE" ]; then
               echo "Error: refusing to overwrite existing article '$FINAL_FILE'" >&2
               exit 1
@@ -426,6 +427,7 @@ jobs:
           # Handle static/media images and update text strings
           COVER_PATH="$PLACEHOLDER_COVER"
           if [ -d "$MEDIA_TMP/media" ]; then
+              mkdir -p "$ARTICLE_ASSET_DIR"
               # First web-friendly image in document order (ignores .emf/.wmf etc.)
               FIRST_IMG_FILE=$(grep -oEi '[^"(]*_media_tmp/media/[^")[:space:]]+\.(png|jpe?g|gif|webp|svg)' "$TEMP_MD" | head -n 1 | xargs -r basename)
 
@@ -437,12 +439,12 @@ jobs:
 
                       # The first image doubles as the cover (same file, same folder)
                       if [ -n "$FIRST_IMG_FILE" ] && [ "$(basename "$img")" = "$FIRST_IMG_FILE" ]; then
-                          COVER_PATH="/media/$new_img_name"
+                          COVER_PATH="/media/$slug_name/$new_img_name"
                       fi
 
-                      mv "$img" "$HUGO_ASSET_DIR/$new_img_name"
+                      mv "$img" "$ARTICLE_ASSET_DIR/$new_img_name"
                       OLD_PATH=$(regex_escape "_media_tmp/media/${img_base}.${img_ext}")
-                      sed -E -i "s|(\./)?${OLD_PATH}|/media/${new_img_name}|g" "$TEMP_MD"
+                      sed -E -i "s|(\./)?${OLD_PATH}|/media/${slug_name}/${new_img_name}|g" "$TEMP_MD"
                   fi
               done
           fi
