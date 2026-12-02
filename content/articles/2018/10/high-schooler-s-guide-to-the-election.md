@@ -10,12 +10,6 @@ review_required: true
 date: 2018-10-30
 ---
 
-# **High Schooler’s Guide to the Election**
-
-Added by [By RITA ARMITAGE](http://talawandatribune.org/author/waxy/) on October 30, 2018. · 1 Comment · [Share this Post](http://talawandatribune.org/2018/10/30/high-schoolers-guide-to-the-election/#sconnected)
-
-Filed under [All Posts](http://talawandatribune.org/category/archives/uncategorized/), [Archives](http://talawandatribune.org/category/archives/), [Local](http://talawandatribune.org/category/news/local/), [National & Global](http://talawandatribune.org/category/news/national/), [News](http://talawandatribune.org/category/news/)
-
 I started to write this article after I surveyed two of my classes, and of the people I surveyed, only about 4% could name two candidates for Governor. I was worried by this result; some of these people could already vote, and most would be able to in two short years at the latest. So, I’ve racked my brain to come up with a way to get people more interested – or at least lessen the work of voting – and this is what I’ve come up with. I’ve tried to base this of of what teens would be most interested in and affected by. This is a high schooler’s guide to the election.
 
 The issues I have picked are based off of what would affect teens most, what they care about ( as based upon a survey I took of one of my classes) and what are the most pressing issues for Ohioans. My research included campaign websites, Ohio newspaper stories, candidate statements and past bills.
