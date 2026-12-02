@@ -19,7 +19,6 @@ concurrency:
 
 env:
   INBOX: content/articles
-  TZ: America/New_York   # "today" means today in Ohio, not UTC
 
 jobs:
   import:
@@ -49,7 +48,6 @@ jobs:
 
           # Paths can be overridden with environment variables (the GitHub Action does this).
           HUGO_CONTENT_BASE="${HUGO_CONTENT_BASE:-/home/aquahonoredhi/sites/testhugo/content}"
-          HUGO_CONTENT_ROOT="$HUGO_CONTENT_BASE/articles"
           # All authors live here. Each has an `active` flag (toggle in the CMS); generated authors start inactive.
           HUGO_STAFF_DIR="$HUGO_CONTENT_BASE/staff"
           # Front matter key for the author taxonomy: the PLURAL name from your Hugo [taxonomies] config
@@ -73,12 +71,8 @@ jobs:
           # Remove the "Added by ... Saved under ..." line from the article body after extracting it
           STRIP_META_LINE=true
 
-          # Environment switches (defaults keep the normal behaviour):
-          #   ARTICLE_DRAFT=true  -> front matter gets "draft: true"
-          #   FORCE_TODAY=true    -> file the article under today's YYYY/MM and use today's date,
-          #                          instead of the date found in the byline
+          # ARTICLE_DRAFT=true -> front matter gets "draft: true"
           ARTICLE_DRAFT="${ARTICLE_DRAFT:-false}"
-          FORCE_TODAY="${FORCE_TODAY:-false}"
 
           # Used when an article has no usable image. Place this file in $HUGO_ASSET_DIR yourself.
           PLACEHOLDER_COVER="/media/old-images/noImage.png"
@@ -106,7 +100,6 @@ jobs:
               fi
           done
 
-          TODAY=$(date +%Y-%m-%d)
           MONTHS="Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|January|February|March|April|May|June|July|August|September|October|November|December"
           DATE_REGEX="\b([0-9]{1,4}[-/][0-9]{1,2}[-/][0-9]{1,4}|([0-9]{1,2}[[:space:]]+)?($MONTHS)[[:space:]]+[0-9]{1,2}([[:space:]]*,[[:space:]]*[0-9]{4})?|($MONTHS)[[:space:]]+[0-9]{1,2}[[:space:]]+[0-9]{4})\b"
 
@@ -253,10 +246,16 @@ jobs:
               pandoc "$docx" -f docx -t gfm --extract-media="$MEDIA_TMP" --wrap=none "$@" -o "$TEMP_MD"
           }
 
-          base_name=$(basename "$docx_file" .docx)
+          base_name=$(basename "$docx_file")
+          base_name="${base_name%.*}"
           # Safe slug: lowercase letters/digits/hyphens only (apostrophes, &, colons, parentheses removed)
           slug_name=$(slugify "$base_name")
           [ -z "$slug_name" ] && slug_name="article-$(date +%s)-$RANDOM"
+          FINAL_FILE="$(dirname "$docx_file")/$slug_name.md"
+          if [ -e "$FINAL_FILE" ]; then
+              echo "Error: refusing to overwrite existing article '$FINAL_FILE'" >&2
+              exit 1
+          fi
           MEDIA_TMP="./_media_tmp"   # fixed, special-character-free so pandoc's image paths are predictable
 
           echo "Processing: $base_name..."
@@ -351,8 +350,7 @@ jobs:
           if [ -n "$FINAL_AUTHOR" ]; then
               PARSED_DATE=""
               [ -n "$RAW_DATE" ] && PARSED_DATE=$(date -d "$RAW_DATE" +%Y-%m-%d 2>/dev/null)
-              [ "$FORCE_TODAY" = true ] && PARSED_DATE="$TODAY"
-              FINAL_DATE=${PARSED_DATE:-$TODAY}
+              FINAL_DATE="$PARSED_DATE"
               FLAG_STATUS="false"
               if [ -z "$PARSED_DATE" ]; then
                   FLAG_STATUS="true"
@@ -420,17 +418,10 @@ jobs:
               FINAL_AUTHOR="PENDING REVIEW"
               AUTHORS_YAML='["PENDING REVIEW"]'
               RAW_MATCH=$(grep -oEi "$DATE_REGEX" "$TEMP_MD" | head -n 1)
-              PARSED_DATE=$(date -d "$RAW_MATCH" +%Y-%m-%d 2>/dev/null)
-              FINAL_DATE=${PARSED_DATE:-$TODAY}
-              [ "$FORCE_TODAY" = true ] && FINAL_DATE="$TODAY"
+              FINAL_DATE=""
+              [ -n "$RAW_MATCH" ] && FINAL_DATE=$(date -d "$RAW_MATCH" +%Y-%m-%d 2>/dev/null)
               echo "   ⚠️ Pattern Missing! Flagged document for manual validation."
           fi
-
-          # 📅 CALCULATE TARGET YEAR & MONTH SUBFOLDERS
-          YEAR=$(date -d "$FINAL_DATE" +%Y)
-          MONTH=$(date -d "$FINAL_DATE" +%m)
-          TARGET_CONTENT_DIR="$HUGO_CONTENT_ROOT/$YEAR/$MONTH"
-          mkdir -p "$TARGET_CONTENT_DIR"
 
           # Handle static/media images and update text strings
           COVER_PATH="$PLACEHOLDER_COVER"
@@ -497,7 +488,10 @@ jobs:
               echo "   🚩 Needs review: ${REVIEW_REASONS%; }"
           fi
 
-          FINAL_FILE="$TARGET_CONTENT_DIR/$slug_name.md"
+          DATE_FRONT_MATTER=""
+          if [ -n "$FINAL_DATE" ]; then
+              DATE_FRONT_MATTER="date: ${FINAL_DATE}"
+          fi
 
           cat <<EOF > "$FINAL_FILE"
           ---
@@ -509,7 +503,7 @@ jobs:
           cover: "${COVER_PATH}"
           draft: ${ARTICLE_DRAFT}
           review_required: ${FLAG_STATUS}
-          date: ${FINAL_DATE}
+          ${DATE_FRONT_MATTER}
           ---
 
           EOF
@@ -534,7 +528,7 @@ jobs:
           if [[ -n "$CTX_ABS" && "$CTX_ABS" == "$INBOX_ABS/"* && "$CTX_ABS" =~ \.[dD][oO][cC][xX]$ && -f "$CTX_ABS" ]]; then
             realpath --relative-to="$GITHUB_WORKSPACE" "$CTX_ABS" > "$LIST"
           else
-            find "$INBOX" -maxdepth 1 -type f -iname '*.docx' | sort > "$LIST"
+            find "$INBOX" -type f -iname '*.docx' | sort > "$LIST"
           fi
           echo "count=$(wc -l < "$LIST" | tr -d ' ')" >> "$GITHUB_OUTPUT"
           echo "Files to import:"; cat "$LIST"
@@ -545,7 +539,6 @@ jobs:
           HUGO_CONTENT_BASE: ${{ github.workspace }}/content
           HUGO_ASSET_DIR: ${{ github.workspace }}/static/media
           ARTICLE_DRAFT: "true"
-          FORCE_TODAY: "true"
         run: |
           SCRIPT="$RUNNER_TEMP/tribconvert-one.sh"
           while IFS= read -r f; do
