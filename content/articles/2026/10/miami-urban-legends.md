@@ -1,15 +1,16 @@
 ---
-title: "Miami Urban Legends"
-authors: ["Miriam El Abbassi"]
-nickname: ["Miriam \"Spooky n' Sassy\" El Abbassi"]
-categories: ["Needs Review"]
-tags: []
-cover: "/media/old-images/miami-urban-legends-image1.png"
-draft: false
 review_required: true
+title: Miami Urban Legends
+authors:
+  - Miriam El Abbassi
+nickname:
+  - Miriam "Spooky n' Sassy" El Abbassi
+categories: []
+tags: []
+cover: /media/old-images/miami-urban-legends-image1.png
+draft: false
 date: 2026-10-26
 ---
-
 There are many different ghost stories and urban legends that take place in the small college town of Oxford, OH. Many would debate that this town is a very nice quiet peaceful town based off of the nice scenery but the town’s urban legends beg to differ.
 
 One of the most famous is the ghost biker. One night a man on a motorcycle was in a bit of a hurry, he was on his way to propose to his girlfriend who was living on Earhart Road. As most people about to propose you feel mixed feelings of terror and excitement and doubt whether or not your significant other will say yes or no, you might even think that this might not be the right thing right now, so considering that you can imagine the type of emotions this man was feeling. On his way to her house he missed a sharp turn and he flew off the road and was decapitated by a barbed-wire fence. Today it is said that death did not deter the man, and that he is still trying to reach his girlfriend. The legend is that if you want to see him you have to drive to the girlfriend's old Earhart road home, currently owned by Mr. Falk, and park facing south, then flash your headlights three times, then you may see the headlights of the man’s motorcycle focusing straight ahead, only to disappear when he approaches the fatal curve. If the headlight does not disappear you are recommended to drive away quickly in the opposite direction.
