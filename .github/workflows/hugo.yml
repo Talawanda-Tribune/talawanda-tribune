@@ -78,6 +78,23 @@ jobs:
         with:
           path: ./public
 
+        
+      - name: Build Hugo for mirror domain
+        run: hugo --minify --baseURL "https://hugo.aquahonoredhi.pp.ua.org" -d public-mirror
+       
+      - name: Generate Search Index
+        run: npx pagefind --site "public-mirror"
+
+      - name: Deploy mirror to site-mirror repo
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.MIRROR_DEPLOY_TOKEN }}
+          external_repository: aquahonoredhi/trib-mirror
+          publish_branch: gh-pages
+          publish_dir: ./public-mirror
+          cname: hugo.aquahonoredhi.pp.ua
+
+
   deploy:
     environment:
       name: github-pages
@@ -88,26 +105,4 @@ jobs:
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
-      - name: Build Hugo for mirror domain
-        run: hugo --minify --baseURL "https://domain.org" -d public-mirror
-
-      - name: Deploy mirror to site-mirror repo
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          personal_token: ${{ secrets.MIRROR_DEPLOY_TOKEN }}
-          external_repository: <your-username-or-org>/site-mirror
-          publish_branch: gh-pages
-          publish_dir: ./public-mirror
-          cname: new.domain.org
-
-      - name: Build Hugo for mirror domain
-        run: hugo --minify --baseURL "https://hugo.aquahonoredhi.pp.ua.org" -d public-mirror
-
-      - name: Deploy mirror to site-mirror repo
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          personal_token: ${{ secrets.MIRROR_DEPLOY_TOKEN }}
-          external_repository: aquahonoredhi/trib-mirror
-          publish_branch: gh-pages
-          publish_dir: ./public-mirror
-          cname: new.domain.org
+    
