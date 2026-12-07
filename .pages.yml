@@ -5,9 +5,9 @@ media:
     output: /media
     category: images
     actions:
-      - name: convert-heic
+      - name: image-convert
         label: Convert media images to PNG
-        workflow: convert-heic.yml
+        workflow: image-convert.yml
         ref: current
         confirm:
           title: Convert media images to PNG?
