@@ -1,6 +1,9 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    {{ with resources.Get "media/favicon.ico" }}
+    <link rel="icon" href="{{ .RelPermalink }}" type="image/x-icon">
+    {{ end }}
     {{ $styles := resources.Match "css/*.css" }}
     {{ $style := $styles | resources.Concat "css/main.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ $style.RelPermalink | relURL }}" integrity="{{ $style.Data.Integrity }}" media="screen">
