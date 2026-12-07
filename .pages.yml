@@ -4,15 +4,15 @@ media:
     input: assets/media
     output: /media
     category: images
-    actions:
-      - name: image-convert
-        label: Convert media images to PNG
-        workflow: image-convert.yml
-        ref: current
-        confirm:
-          title: Convert media images to PNG?
-          message: Convert every image except JPEG, PNG, and WebP in this folder to PNG. Original files will be kept.
-          button: Convert
+#    actions:
+#      - name: image-convert
+#        label: Convert media images to PNG
+#        workflow: image-convert.yml
+#        ref: current
+#        confirm:
+#          title: Convert media images to PNG?
+#          message: Convert every image except JPEG, PNG, and WebP in this folder to PNG. Original files will be kept.
+#          button: Convert
   - name: article_uploads
     label: Article DOCX
     input: content/articles
