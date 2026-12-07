@@ -22,7 +22,4 @@ summaryLength = 30
   taxonomy = ['HTML', 'RSS']
   term = ['HTML']
 
-[module]
-  [[module.mounts]]
-    source = 'assets/media'
-    target = 'static/media'
+
